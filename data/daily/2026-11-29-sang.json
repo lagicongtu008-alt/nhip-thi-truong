@@ -3,10 +3,10 @@
  "label": "Sáng 29/11/2026 (Chủ nhật)",
  "date": "2026-11-29",
  "session": "sang",
- "updatedAt": "2026-11-29T10:56:23+07:00",
+ "updatedAt": "2026-11-29T15:46:41+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 4 nguồn (12:00 28/11 – 10:56 29/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 4 nguồn (12:00 28/11 – 12:00 29/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -152,7 +152,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 18 bài về chứng khoán từ 5 nguồn (12:00 28/11 – 10:56 29/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 20 bài về chứng khoán từ 5 nguồn (12:00 28/11 – 12:00 29/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -187,6 +187,18 @@
    }
   ],
   "articles": [
+   {
+    "title": "Tổng thống Trump: Ủy ban chứng khoán Mỹ đang lên kế hoạch dùng thuật ngữ \"Siêu trí tuệ\"",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/tong-thong-trump-uy-ban-chung-khoan-my-dang-len-ke-hoach-dung-thuat-ngu-sieu-tri-tue-20261129105613481.htm",
+    "time": "29/11 12:02"
+   },
+   {
+    "title": "REE bị xử phạt vi phạm hành chính về thuế",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ree-bi-xu-phat-vi-pham-hanh-chinh-ve-thue-188261129114531916.chn",
+    "time": "29/11 11:45"
+   },
    {
     "title": "Xu thế dòng tiền: Thị trường sẽ sớm vượt qua cú sốc thuế quan mới",
     "source": "VnEconomy",
@@ -379,10 +391,16 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 6 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+   "reason": "11 bài trong khung giờ, từ 6 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/du-bao-gia-vang-sau-tuan-phuc-hoi-manh-20261129103450708.htm",
    "articles": [
+    {
+     "title": "Dự báo giá vàng sau tuần phục hồi mạnh",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/du-bao-gia-vang-sau-tuan-phuc-hoi-manh-20261129103450708.htm",
+     "time": "29/11 11:30"
+    },
     {
      "title": "Giá vàng hôm nay 29/11: Trụ vững trên ngưỡng 3.600 USD/ounce",
      "source": "CafeF",
@@ -448,8 +466,8 @@
   {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
-   "heat": 3,
-   "reason": "9 bài trong khung giờ, từ 3 nguồn.",
+   "heat": 4,
+   "reason": "10 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/bo-cong-an-can-lam-ro-muc-do-vi-pham-tai-tung-goi-thau-san-bay-long-thanh-188261129094811567.chn",
    "articles": [
@@ -458,6 +476,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/bo-cong-an-can-lam-ro-muc-do-vi-pham-tai-tung-goi-thau-san-bay-long-thanh-188261129094811567.chn",
      "time": "29/11 10:30"
+    },
+    {
+     "title": "Lấy ý kiến Bộ Xây dựng về tiêu chuẩn kỹ thuật của metro số 2 Thủ Dầu Một - TP.HCM",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/lay-y-kien-bo-xay-dung-ve-tieu-chuan-ky-thuat-cua-metro-so-2-thu-dau-mot-tphcm-10026112818305038.htm",
+     "time": "29/11 09:49"
     },
     {
      "title": "Cận cảnh thi công ngày đêm cầu trên cao tốc kết nối sân bay Long Thành",
@@ -565,10 +589,16 @@
    "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 2 nguồn.",
+   "reason": "7 bài trong khung giờ, từ 2 nguồn.",
    "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/lang-son-ban-chuyen-thong-duong-cho-trai-cay-tuoi-viet-sang-trung-quoc-100261128202131361.htm",
+   "url": "https://tuoitre.vn/ca-phe-phin-va-cold-brew-hai-cach-cho-doi-cua-hai-the-he-100261127135628213.htm",
    "articles": [
+    {
+     "title": "Cà phê phin và cold brew: hai cách chờ đợi của hai thế hệ",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/ca-phe-phin-va-cold-brew-hai-cach-cho-doi-cua-hai-the-he-100261127135628213.htm",
+     "time": "29/11 09:52"
+    },
     {
      "title": "Lạng Sơn bàn chuyện ‘thông đường’ cho trái cây tươi Việt sang Trung Quốc",
      "source": "Tuổi Trẻ",
@@ -611,15 +641,15 @@
  "rss": {
   "window": [
    "2026-11-28T12:00:00+07:00",
-   "2026-11-29T10:56:23+07:00"
+   "2026-11-29T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 45,
-   "Tuổi Trẻ": 9,
+   "CafeF": 46,
+   "Tuổi Trẻ": 11,
    "VietnamNet": 9,
+   "Dân trí": 8,
    "VnExpress": 8,
    "Thanh Niên": 7,
-   "Dân trí": 6,
    "Vietstock": 3,
    "VnEconomy": 3
   },
