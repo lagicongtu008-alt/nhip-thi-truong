@@ -3,10 +3,10 @@
  "label": "Chiều 30/11/2026 (thứ Hai)",
  "date": "2026-11-30",
  "session": "chieu",
- "updatedAt": "2026-11-30T01:15:36+07:00",
+ "updatedAt": "2026-11-30T02:13:45+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 30/11 – 01:15 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 30/11 – 02:13 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -102,7 +102,7 @@
  "rss": {
   "window": [
    "2026-11-30T00:00:00+07:00",
-   "2026-11-30T01:15:36+07:00"
+   "2026-11-30T02:13:45+07:00"
   ],
   "sources": {
    "CafeF": 3,
