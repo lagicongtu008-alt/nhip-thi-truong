@@ -3,10 +3,10 @@
  "label": "Sáng 30/11/2026 (thứ Hai)",
  "date": "2026-11-30",
  "session": "sang",
- "updatedAt": "2026-11-30T16:51:30+07:00",
+ "updatedAt": "2026-11-30T21:01:47+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 29/11 – 12:00 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 17 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 29/11 – 12:00 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -82,12 +82,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/vib-6-nam-lien-tiep-trong-top-50-cong-ty-kinh-doanh-hieu-qua-nhat-viet-nam-188261129223252227.chn",
     "time": "30/11 07:30"
-   },
-   {
-    "title": "Lãi suất hạ nhiệt, nhà đầu tư tính toán phân bổ dòng tiền sang BĐS bởi quy luật giá thường không giảm quá nhiều khi thị trường xấu, nhưng lại tăng nhanh khi thị trường tốt",
-    "source": "CafeF",
-    "url": "https://cafef.vn/lai-suat-ha-nhiet-nha-nha-dau-tu-tinh-toan-phan-bo-dong-tien-sang-bds-boi-quy-luat-gia-thuong-khong-giam-qua-nhieu-khi-thi-truong-xau-nhung-lai-tang-rat-nhanh-khi-thi-truong-tot-188261130071608724.chn",
-    "time": "30/11 07:15"
    },
    {
     "title": "Nhân viên ngân hàng làm TikToker huy động vốn",
@@ -333,7 +327,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/bo-xay-dung-muon-phan-dau-den-2028-co-100-xe-cong-cong-duoi-8-cho-xe-may-dich-vu-la-xe-dien-100261130101815176.htm",
    "articles": [
@@ -372,12 +366,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/ha-tang-chi-phi-tang-suc-canh-tranh-bat-dong-san-cong-nghiep-5150407.html",
      "time": "30/11 10:00"
-    },
-    {
-     "title": "Vị trí thuận lợi, hạ tầng bền vững: “Cặp bài trùng” hút vốn FDI của Gilimex Industrial Park",
-     "source": "CafeF",
-     "url": "https://cafef.vn/vi-tri-thuan-loi-ha-tang-ben-vung-cap-bai-trung-hut-von-fdi-cua-gilimex-industrial-park-188261126184648358.chn",
-     "time": "30/11 08:00"
     },
     {
      "title": "Có nên nâng tốc độ cao tốc Biên Hòa - Vũng Tàu?",
@@ -450,8 +438,8 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 5,
-   "reason": "15 bài trong khung giờ, từ 5 nguồn.",
+   "heat": 4,
+   "reason": "12 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/nhat-ban-thuc-day-kiem-soat-dau-co-bat-dong-san-100261130113732703.htm",
    "articles": [
@@ -480,12 +468,6 @@
      "time": "30/11 09:22"
     },
     {
-     "title": "79 căn nhà trong vụ 'đại gia điếu cày' Lê Thanh Thản được bồi thường bao nhiêu?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/79-can-nha-trong-vu-dai-gia-dieu-cay-le-thanh-than-duoc-boi-thuong-bao-nhieu-188261130082304258.chn",
-     "time": "30/11 09:22"
-    },
-    {
      "title": "Sạc xe điện trong chung cư phải có hệ thống chữa cháy tự động, camera giám sát 24/24 giờ",
      "source": "CafeF",
      "url": "https://cafef.vn/sac-xe-dien-trong-chung-cu-phai-co-he-thong-chua-chay-tu-dong-camera-giam-sat-24-24-gio-188261130082321562.chn",
@@ -496,18 +478,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/dai-gia-bat-dong-san-singapore-muon-day-nhanh-ban-tai-san-o-trung-quoc-ky-9-du-an-tai-viet-nam-trong-nua-nam-188261130085359468.chn",
      "time": "30/11 08:53"
-    },
-    {
-     "title": "Lãi suất hạ nhiệt, nhà đầu tư tính toán phân bổ dòng tiền sang BĐS bởi quy luật giá thường không giảm quá nhiều khi thị trường xấu, nhưng lại tăng nhanh khi thị trường tốt",
-     "source": "CafeF",
-     "url": "https://cafef.vn/lai-suat-ha-nhiet-nha-nha-dau-tu-tinh-toan-phan-bo-dong-tien-sang-bds-boi-quy-luat-gia-thuong-khong-giam-qua-nhieu-khi-thi-truong-xau-nhung-lai-tang-rat-nhanh-khi-thi-truong-tot-188261130071608724.chn",
-     "time": "30/11 07:15"
-    },
-    {
-     "title": "Bảng giá đất được xây dựng theo tiêu chí nào từ 1/7/2027?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/bang-gia-dat-duoc-xay-dung-theo-tieu-chi-nao-tu-1-7-2027-188261130065915177.chn",
-     "time": "30/11 07:09"
     },
     {
      "title": "Nhiều shop khối đế chung cư vắng khách thuê",
@@ -758,7 +728,7 @@
    "2026-11-30T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 46,
+   "CafeF": 42,
    "Tuổi Trẻ": 16,
    "Dân trí": 11,
    "VietnamNet": 10,
