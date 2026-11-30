@@ -3,10 +3,10 @@
  "label": "Sáng 30/11/2026 (thứ Hai)",
  "date": "2026-11-30",
  "session": "sang",
- "updatedAt": "2026-11-30T11:30:20+07:00",
+ "updatedAt": "2026-11-30T16:51:30+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 17 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 29/11 – 11:30 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 29/11 – 12:00 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -41,6 +41,12 @@
    }
   ],
   "articles": [
+   {
+    "title": "VIB 6 năm liên tiếp trong Top 50 công ty kinh doanh hiệu quả nhất Việt Nam",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vib-6-nam-lien-tiep-trong-top-50-cong-ty-kinh-doanh-hieu-qua-nhat-viet-nam.htm",
+    "time": "30/11 11:50"
+   },
    {
     "title": "Các ngân hàng trung ương lớn được dự báo tiếp tục tăng lãi suất",
     "source": "VnEconomy",
@@ -146,9 +152,15 @@
   ]
  },
  "securities": {
-  "summary": "Có 20 bài về chứng khoán từ 7 nguồn (12:00 29/11 – 11:30 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 23 bài về chứng khoán từ 7 nguồn (12:00 29/11 – 12:00 30/11). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "VN-Index đỏ vì cổ phiếu trụ, thanh khoản tiếp tục rất kém",
+    "impact": "trung-tinh",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vn-index-do-vi-co-phieu-tru-thanh-khoan-tiep-tuc-rat-kem.htm"
+   },
    {
     "title": "Thanh khoản khớp lệnh bình quân dưới 11.000 tỷ/phiên, khối ngoại lại bán ròng hơn 5.600 tỷ tuần qua",
     "impact": "trung-tinh",
@@ -162,25 +174,31 @@
     "url": "https://vneconomy.vn/chung-khoan-kb-viet-nam-phat-hanh-20-ma-chung-quyen-co-bao-dam-moi.htm"
    },
    {
+    "title": "Khối ngoại bán ròng kỷ lục, yếu tố nào để chứng khoán Việt đảo chiều?",
+    "impact": "tich-cuc",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/khoi-ngoai-ban-rong-ky-luc-yeu-to-nao-de-chung-khoan-viet-dao-chieu-20261130095605571.htm"
+   },
+   {
     "title": "Đúng 28 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/dung-28-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261130101431788.chn"
-   },
-   {
-    "title": "HAGL Invest dự kiến chào bán gần 13 triệu cổ phiếu cho cổ đông",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/hagl-invest-du-kien-chao-ban-gan-13-trieu-co-phieu-cho-co-dong-188261130065429666.chn"
-   },
-   {
-    "title": "Chứng khoán tuần mới: Kỳ vọng VN-Index lấy lại mốc 1.700 điểm",
-    "impact": "trung-tinh",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/chung-khoan-tuan-moi-ky-vong-vn-index-lay-lai-moc-1700-diem-100261130071336198.htm"
    }
   ],
   "articles": [
+   {
+    "title": "VN-Index đỏ vì cổ phiếu trụ, thanh khoản tiếp tục rất kém",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vn-index-do-vi-co-phieu-tru-thanh-khoan-tiep-tuc-rat-kem.htm",
+    "time": "30/11 12:06"
+   },
+   {
+    "title": "Khối ngoại bán ròng kỷ lục, yếu tố nào để chứng khoán Việt đảo chiều?",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/khoi-ngoai-ban-rong-ky-luc-yeu-to-nao-de-chung-khoan-viet-dao-chieu-20261130095605571.htm",
+    "time": "30/11 11:17"
+   },
    {
     "title": "Cuộc đua giành “màn hình điện thoại” của nhà đầu tư: Các công ty chứng khoán đang cạnh tranh điều gì?",
     "source": "CafeF",
@@ -227,6 +245,12 @@
     "title": "Top cổ phiếu đáng chú ý đầu phiên 30/11",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/11/top-co-phieu-dang-chu-y-dau-phien-3011-830-1518694.htm",
+    "time": "30/11 08:00"
+   },
+   {
+    "title": "Tổng giám đốc SHS: Việt Nam có tiềm năng trở thành trung tâm quản lý gia sản năng động hàng đầu châu Á",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/tong-giam-doc-shs-viet-nam-co-tiem-nang-tro-thanh-trung-tam-quan-ly-gia-san-nang-dong-hang-dau-chau-a.htm",
     "time": "30/11 08:00"
    },
    {
@@ -309,7 +333,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "18 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/bo-xay-dung-muon-phan-dau-den-2028-co-100-xe-cong-cong-duoi-8-cho-xe-may-dich-vu-la-xe-dien-100261130101815176.htm",
    "articles": [
@@ -374,12 +398,6 @@
      "time": "30/11 05:52"
     },
     {
-     "title": "Bộ Xây dựng yêu cầu chủ động ứng phó mưa lũ tại Nam Trung Bộ - Tây Nguyên",
-     "source": "CafeF",
-     "url": "https://cafef.vn/bo-xay-dung-yeu-cau-chu-dong-ung-pho-mua-lu-tai-nam-trung-bo-tay-nguyen-188261129204659382.chn",
-     "time": "29/11 21:46"
-    },
-    {
      "title": "Thông tuyến đường sắt Bắc - Nam qua điểm sạt lở ở Gia Lai",
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/thong-tuyen-duong-sat-bac-nam-qua-diem-sat-lo-o-gia-lai-100261129200805563.htm",
@@ -410,28 +428,22 @@
      "time": "29/11 15:19"
     },
     {
-     "title": "Toàn cảnh hai cầu vượt đang gấp rút hoàn thiện trên Vành đai 1 Hà Nội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/toan-canh-hai-cau-vuot-dang-gap-rut-hoan-thien-tren-vanh-dai-1-ha-noi-188261129133416152.chn",
-     "time": "29/11 15:12"
-    },
-    {
-     "title": "Khởi công Cụm công nghiệp làng nghề Tân Hòa (xã Hưng Đạo) quy mô gần 13ha",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khoi-cong-cum-cong-nghiep-lang-nghe-tan-hoa-xa-hung-dao-quy-mo-gan-13ha-18826112914563566.chn",
-     "time": "29/11 14:56"
-    },
-    {
      "title": "Người dân Hà Nội tham gia sự kiện lần đầu tổ chức tại công trình top 10 thế giới: Không dùng tiền mặt",
      "source": "CafeF",
      "url": "https://cafef.vn/nguoi-dan-ha-noi-tham-gia-su-kien-lan-dau-to-chuc-tai-cong-trinh-top-10-the-gioi-khong-dung-tien-mat-188261129143152263.chn",
      "time": "29/11 14:55"
     },
     {
-     "title": "Đẩy nhanh điều tra sai phạm tại Dự án sân bay Long Thành",
+     "title": "Phát hiện 'mỏ vàng' ngay tại sân bay Nội Bài, thành phố gần 9 triệu dân tìm cách khai thác",
      "source": "CafeF",
-     "url": "https://cafef.vn/day-nhanh-dieu-tra-sai-pham-tai-du-an-san-bay-long-thanh-188261129131308263.chn",
-     "time": "29/11 14:18"
+     "url": "https://cafef.vn/phat-hien-mo-vang-ngay-tai-san-bay-noi-bai-thanh-pho-gan-9-trieu-dan-tim-cach-khai-thac-188261129132422659.chn",
+     "time": "29/11 13:24"
+    },
+    {
+     "title": "Quy hoạch siêu đô thị TPHCM 100 năm: Khơi thông dòng vốn tỷ USD vào hạ tầng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/quy-hoach-sieu-do-thi-tphcm-100-nam-khoi-thong-dong-von-ty-usd-vao-ha-tang-20261128112609775.htm",
+     "time": "29/11 12:31"
     }
    ]
   },
@@ -439,10 +451,22 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "16 bài trong khung giờ, từ 5 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/nhan-dien-5-thay-doi-lon-dang-dinh-hinh-thi-truong-bat-dong-san-188261130110115166.chn",
+   "reason": "15 bài trong khung giờ, từ 5 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/nhat-ban-thuc-day-kiem-soat-dau-co-bat-dong-san-100261130113732703.htm",
    "articles": [
+    {
+     "title": "Nhật Bản thúc đẩy kiểm soát đầu cơ bất động sản",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nhat-ban-thuc-day-kiem-soat-dau-co-bat-dong-san-100261130113732703.htm",
+     "time": "30/11 11:49"
+    },
+    {
+     "title": "Giá đất quá cao, chủ đầu tư ở Bắc Ninh muốn trả lại dự án dù đã giải phóng mặt bằng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-dat-qua-cao-chu-dau-tu-o-bac-ninh-muon-tra-lai-du-an-du-da-giai-phong-mat-bang-188261130113711542.chn",
+     "time": "30/11 11:37"
+    },
     {
      "title": "Nhận diện 5 thay đổi lớn đang định hình thị trường bất động sản",
      "source": "CafeF",
@@ -492,12 +516,6 @@
      "time": "30/11 06:00"
     },
     {
-     "title": "“Thuê nhà ở ghép cho đỡ tiền hay ở 1 mình cho sướng?”: Người có kinh nghiệm khẳng định ở ghép chưa chắc đã rẻ hơn",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thue-nha-o-ghep-cho-do-tien-hay-o-1-minh-cho-suong-nguoi-co-kinh-nghiem-khang-dinh-o-ghep-chua-chac-da-re-hon-188261129204437934.chn",
-     "time": "30/11 05:44"
-    },
-    {
      "title": "Bất chấp mưa lớn, hơn 1.000 lượt tham quan căn hộ mẫu Happy One Elite",
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/bat-chap-mua-lon-hon-1000-luot-tham-quan-can-ho-mau-happy-one-elite-185261129190602497.htm",
@@ -516,22 +534,10 @@
      "time": "29/11 14:24"
     },
     {
-     "title": "Thị trường bất động sản 2026 trước 5 điểm nghẽn lớn: Cần đổi tư duy phát triển",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thi-truong-bat-dong-san-2026-truoc-5-diem-nghen-lon-can-doi-tu-duy-phat-trien-188261129141350695.chn",
-     "time": "29/11 14:13"
-    },
-    {
      "title": "Dư nợ cho vay bất động sản ở 5 ngân hàng tư nhân đạt gần một triệu tỷ đồng",
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/du-no-cho-vay-bat-dong-san-o-5-ngan-hang-tu-nhan-dat-gan-mot-trieu-ty-dong-20261129130349071.htm",
      "time": "29/11 14:00"
-    },
-    {
-     "title": "Mua bất động sản cuối năm 2026, nhà đầu tư cần lưu ý gì?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mua-bat-dong-san-cuoi-nam-2026-nha-dau-tu-can-luu-y-gi-188261129131445218.chn",
-     "time": "29/11 13:30"
     },
     {
      "title": "Hoàn thành 723 căn nhà ở xã hội trong khu đô thị cao cấp ở Huế",
@@ -542,89 +548,19 @@
    ]
   },
   {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 6 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-bac-30-11-bat-tang-manh-phu-quy-sjc-doji-btmc-dang-ban-gia-the-nao-188261130104915927.chn",
-   "articles": [
-    {
-     "title": "Giá vàng bạc 30/11 bật tăng mạnh: Phú Quý, SJC, Doji, BTMC đang bán giá thế nào?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-bac-30-11-bat-tang-manh-phu-quy-sjc-doji-btmc-dang-ban-gia-the-nao-188261130104915927.chn",
-     "time": "30/11 10:55"
-    },
-    {
-     "title": "Giá vàng hôm nay 30/11: Loạt thương hiệu đồng loạt đi ngang, riêng Mi Hồng tăng giá",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-hom-nay-30-11-loat-thuong-hieu-dong-loat-di-ngang-rieng-mi-hong-tang-gia-188261130104636861.chn",
-     "time": "30/11 10:47"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 30/11 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-11-tai-sjc-pnj-doji-bao-tin-manh-hai-bao-tin-minh-chau-188261129220944052.chn",
-     "time": "30/11 10:03"
-    },
-    {
-     "title": "Giá vàng hôm nay 30/11: Sau tuần tăng 2,5 triệu, SJC giữ mốc 136 triệu",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-30-11-du-bao-tang-vang-mieng-sjc-di-len-2579966.html",
-     "time": "30/11 09:21"
-    },
-    {
-     "title": "Giá vàng bật gần 230 USD từ đáy 15 tháng, đà hồi phục có bền?",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-bat-gan-230-usd-tu-day-15-thang-da-hoi-phuc-co-ben-2579654.html",
-     "time": "30/11 09:21"
-    },
-    {
-     "title": "Giá vàng thế giới khởi sắc đầu tuần, liệu đã đi lên từ vùng đáy?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-the-gioi-khoi-sac-dau-tuan-lieu-da-di-len-tu-vung-day-188261130081447037.chn",
-     "time": "30/11 09:14"
-    },
-    {
-     "title": "Giá vàng 9999 SJC hôm nay 30/11/2026 bao nhiêu 1 chỉ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-30-11-2026-bao-nhieu-1-chi-188261130084255526.chn",
-     "time": "30/11 08:59"
-    },
-    {
-     "title": "Giá vàng hôm nay 30.11.2026: Vừa mua đã lỗ 6 triệu đồng/lượng",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/gia-vang-hom-nay-30112026-vua-mua-da-lo-6-trieu-dong-luong-185261130085312283.htm",
-     "time": "30/11 08:57"
-    },
-    {
-     "title": "Giới phân tích giữ quan điểm thận trọng dù giá vàng giữ đà phục hồi mạnh",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/gioi-phan-tich-giu-quan-diem-than-trong-du-gia-vang-giu-da-phuc-hoi-manh.htm",
-     "time": "30/11 08:38"
-    },
-    {
-     "title": "Giá vàng hôm nay 30-11: Vàng thế giới tăng mạnh đầu tuần, có lúc vượt 3.700 USD/ounce",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-hom-nay-30-11-vang-the-gioi-tang-manh-dau-tuan-co-luc-vuot-3700-usd-ounce-100261130063459946.htm",
-     "time": "30/11 07:30"
-    },
-    {
-     "title": "Vì sao cách biệt giá mua - bán vàng trong nước lên 5-6 triệu đồng/lượng?",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/vi-sao-cach-biet-gia-mua-ban-vang-trong-nuoc-len-5-6-trieu-dongluong-20261130003645025.htm",
-     "time": "30/11 07:30"
-    }
-   ]
-  },
-  {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 4,
    "reason": "10 bài trong khung giờ, từ 4 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/tan-tong-giam-doc-sunshine-group-tien-si-cong-nghe-dinh-chi-hieu-kien-toan-bo-may-dieu-hanh-cho-chien-luoc-sunshine-20-188261130102301092.chn",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/de-xuat-uu-dai-thue-5-cho-du-an-cong-nghe-cao-100261130093432522.htm",
    "articles": [
+    {
+     "title": "Đề xuất ưu đãi thuế 5% cho dự án công nghệ cao",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/de-xuat-uu-dai-thue-5-cho-du-an-cong-nghe-cao-100261130093432522.htm",
+     "time": "30/11 11:51"
+    },
     {
      "title": "Tân Tổng giám đốc Sunshine Group – Tiến sĩ công nghệ Đinh Chí Hiếu: Kiện toàn bộ máy điều hành cho chiến lược Sunshine 2.0",
      "source": "CafeF",
@@ -678,12 +614,76 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/dua-dac-san-ocop-vuot-khoi-gioi-han-dia-ly-nho-chuyen-doi-so-100261129135942619.htm",
      "time": "29/11 16:29"
+    }
+   ]
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "10 bài trong khung giờ, từ 6 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/gia-vang-sjc-dung-im-3-phien-trong-khi-gia-the-gioi-tang.htm",
+   "articles": [
+    {
+     "title": "Giá vàng SJC “đứng im” 3 phiên trong khi giá thế giới tăng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-sjc-dung-im-3-phien-trong-khi-gia-the-gioi-tang.htm",
+     "time": "30/11 11:45"
     },
     {
-     "title": "Khuyến khích Tập đoàn Chery mở rộng đầu tư công nghệ cao tại Việt Nam",
+     "title": "Giá vàng bạc 30/11 bật tăng mạnh: Phú Quý, SJC, Doji, BTMC đang bán giá thế nào?",
      "source": "CafeF",
-     "url": "https://cafef.vn/khuyen-khich-tap-doan-chery-mo-rong-dau-tu-cong-nghe-cao-tai-viet-nam-188261129150442361.chn",
-     "time": "29/11 15:17"
+     "url": "https://cafef.vn/gia-vang-bac-30-11-bat-tang-manh-phu-quy-sjc-doji-btmc-dang-ban-gia-the-nao-188261130104915927.chn",
+     "time": "30/11 10:55"
+    },
+    {
+     "title": "Giá vàng hôm nay 30/11: Loạt thương hiệu đồng loạt đi ngang, riêng Mi Hồng tăng giá",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-30-11-loat-thuong-hieu-dong-loat-di-ngang-rieng-mi-hong-tang-gia-188261130104636861.chn",
+     "time": "30/11 10:47"
+    },
+    {
+     "title": "Giá vàng bật gần 230 USD từ đáy 15 tháng, đà hồi phục có bền?",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-bat-gan-230-usd-tu-day-15-thang-da-hoi-phuc-co-ben-2579654.html",
+     "time": "30/11 09:21"
+    },
+    {
+     "title": "Giá vàng thế giới khởi sắc đầu tuần, liệu đã đi lên từ vùng đáy?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-the-gioi-khoi-sac-dau-tuan-lieu-da-di-len-tu-vung-day-188261130081447037.chn",
+     "time": "30/11 09:14"
+    },
+    {
+     "title": "Giá vàng 9999 SJC hôm nay 30/11/2026 bao nhiêu 1 chỉ?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-30-11-2026-bao-nhieu-1-chi-188261130084255526.chn",
+     "time": "30/11 08:59"
+    },
+    {
+     "title": "Giá vàng hôm nay 30.11.2026: Vừa mua đã lỗ 6 triệu đồng/lượng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-hom-nay-30112026-vua-mua-da-lo-6-trieu-dong-luong-185261130085312283.htm",
+     "time": "30/11 08:57"
+    },
+    {
+     "title": "Giới phân tích giữ quan điểm thận trọng dù giá vàng giữ đà phục hồi mạnh",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gioi-phan-tich-giu-quan-diem-than-trong-du-gia-vang-giu-da-phuc-hoi-manh.htm",
+     "time": "30/11 08:38"
+    },
+    {
+     "title": "Giá vàng hôm nay 30-11: Vàng thế giới tăng mạnh đầu tuần, có lúc vượt 3.700 USD/ounce",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-hom-nay-30-11-vang-the-gioi-tang-manh-dau-tuan-co-luc-vuot-3700-usd-ounce-100261130063459946.htm",
+     "time": "30/11 07:30"
+    },
+    {
+     "title": "Vì sao cách biệt giá mua - bán vàng trong nước lên 5-6 triệu đồng/lượng?",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vi-sao-cach-biet-gia-mua-ban-vang-trong-nuoc-len-5-6-trieu-dongluong-20261130003645025.htm",
+     "time": "30/11 07:30"
     }
    ]
   },
@@ -691,10 +691,16 @@
    "name": "Tiêu dùng – bán lẻ",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "9 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/gia-ca-dau-ngay-ga-ta-130000-dong-kg-chanh-vang-trung-quoc-giam-gia-hang-uc-dua-khuyen-mai-100261130110256054.htm",
+   "url": "https://tuoitre.vn/tu-xu-huong-dai-chung-den-trai-nghiem-mua-sam-giai-tri-tren-shopee-100261127010016441.htm",
    "articles": [
+    {
+     "title": "Từ xu hướng đại chúng đến trải nghiệm mua sắm giải trí trên Shopee",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tu-xu-huong-dai-chung-den-trai-nghiem-mua-sam-giai-tri-tren-shopee-100261127010016441.htm",
+     "time": "30/11 12:00"
+    },
     {
      "title": "Giá cả đầu ngày: Gà ta 130.000 đồng/kg, chanh vàng Trung Quốc giảm giá, hàng Úc đua khuyến mãi",
      "source": "Tuổi Trẻ",
@@ -749,17 +755,17 @@
  "rss": {
   "window": [
    "2026-11-29T12:00:00+07:00",
-   "2026-11-30T11:30:20+07:00"
+   "2026-11-30T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 54,
-   "Tuổi Trẻ": 13,
-   "VietnamNet": 11,
-   "Dân trí": 10,
+   "CafeF": 46,
+   "Tuổi Trẻ": 16,
+   "Dân trí": 11,
+   "VietnamNet": 10,
    "Thanh Niên": 9,
+   "VnEconomy": 8,
    "VnExpress": 7,
-   "Vietstock": 4,
-   "VnEconomy": 4
+   "Vietstock": 4
   },
   "failed": []
  }
