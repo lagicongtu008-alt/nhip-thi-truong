@@ -1,0 +1,176 @@
+{
+ "key": "2026-12-01-chieu",
+ "label": "Chiều 1/12/2026 (thứ Ba)",
+ "date": "2026-12-01",
+ "session": "chieu",
+ "updatedAt": "2026-12-01T05:52:47+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/12 – 05:52 01/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Fed tăng lãi suất tháng 12: Vì sao thị trường lo ngại?",
+    "impact": "trung-tinh",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/fed-tang-lai-suat-thang-12-vi-sao-thi-truong-lo-ngai-2580424.html"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Fed tăng lãi suất tháng 12: Vì sao thị trường lo ngại?",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/fed-tang-lai-suat-thang-12-vi-sao-thi-truong-lo-ngai-2580424.html",
+    "time": "01/12 05:36"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 6 bài về chứng khoán từ 2 nguồn (00:00 01/12 – 05:52 01/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Chứng khoán sắp bước qua “mùa đông thanh khoản”, CTCK gọi tên 2 nhóm cổ phiếu đón nhịp phục hồi cuối năm",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chung-khoan-sap-buoc-qua-mua-dong-thanh-khoan-ctck-goi-ten-2-nhom-co-phieu-don-nhip-phuc-hoi-cuoi-nam-188261130102729131.chn"
+   },
+   {
+    "title": "120.000 tỷ từ các quỹ chỉ đổ vào 50 mã cổ phiếu, thị trường đang quá thiếu hàng?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/120000-ty-tu-cac-quy-chi-do-vao-50-ma-co-phieu-thi-truong-dang-qua-thieu-hang-188261130220735863.chn"
+   },
+   {
+    "title": "Thống kê 10 năm hé lộ xác suất tăng điểm của VN-Index trong tháng 12",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/thong-ke-10-nam-he-lo-xac-suat-tang-diem-cua-vn-index-trong-thang-12-188261130102457577.chn"
+   },
+   {
+    "title": "Cổ phiếu bia giá gần 600.000 đồng bất ngờ xuất hiện giao dịch đột biến trước thềm xây nhà máy 300 triệu lít/năm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-bia-gia-gan-600000-dong-bat-ngo-xuat-hien-giao-dich-dot-bien-truoc-them-xay-nha-may-300-trieu-lit-nam-188261130225416362.chn"
+   },
+   {
+    "title": "Chuyên gia: Đã đến lúc dừng bán cổ phiếu, 3 nhóm ngành đang phát tín hiệu hồi phục",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chuyen-gia-da-den-luc-dung-ban-co-phieu-3-nhom-nganh-dang-phat-tin-hieu-hoi-phuc-18826113011155636.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Chứng khoán sắp bước qua “mùa đông thanh khoản”, CTCK gọi tên 2 nhóm cổ phiếu đón nhịp phục hồi cuối năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chung-khoan-sap-buoc-qua-mua-dong-thanh-khoan-ctck-goi-ten-2-nhom-co-phieu-don-nhip-phuc-hoi-cuoi-nam-188261130102729131.chn",
+    "time": "01/12 00:04"
+   },
+   {
+    "title": "Thống kê 10 năm hé lộ xác suất tăng điểm của VN-Index trong tháng 12",
+    "source": "CafeF",
+    "url": "https://cafef.vn/thong-ke-10-nam-he-lo-xac-suat-tang-diem-cua-vn-index-trong-thang-12-188261130102457577.chn",
+    "time": "01/12 00:03"
+   },
+   {
+    "title": "Cổ phiếu bia giá gần 600.000 đồng bất ngờ xuất hiện giao dịch đột biến trước thềm xây nhà máy 300 triệu lít/năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-bia-gia-gan-600000-dong-bat-ngo-xuat-hien-giao-dich-dot-bien-truoc-them-xay-nha-may-300-trieu-lit-nam-188261130225416362.chn",
+    "time": "01/12 00:03"
+   },
+   {
+    "title": "Chuyên gia: Đã đến lúc dừng bán cổ phiếu, 3 nhóm ngành đang phát tín hiệu hồi phục",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chuyen-gia-da-den-luc-dung-ban-co-phieu-3-nhom-nganh-dang-phat-tin-hieu-hoi-phuc-18826113011155636.chn",
+    "time": "01/12 00:02"
+   },
+   {
+    "title": "120.000 tỷ từ các quỹ chỉ đổ vào 50 mã cổ phiếu, thị trường đang quá thiếu hàng?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/120000-ty-tu-cac-quy-chi-do-vao-50-ma-co-phieu-thi-truong-dang-qua-thieu-hang-188261130220735863.chn",
+    "time": "01/12 00:01"
+   },
+   {
+    "title": "Đầu tư chứng khoán: Kiếm lợi nhuận nhanh hay kiên trì đi đường dài?",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/dt360/dau-tu-chung-khoan-kiem-loi-nhuan-nhanh-hay-kien-tri-di-duong-dai-20261130154535579.htm",
+    "time": "01/12 00:00"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-1-12-the-gioi-lao-doc-sjc-bien-dong-trai-chieu-2580463.html",
+   "articles": [
+    {
+     "title": "Giá vàng hôm nay 1/12: Thế giới lại lao dốc, SJC biến động trái chiều",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-1-12-the-gioi-lao-doc-sjc-bien-dong-trai-chieu-2580463.html",
+     "time": "01/12 05:00"
+    },
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn ngày 1/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-1-12-tai-sjc-pnj-doji-bao-tin-manh-hai-bao-tin-minh-chau-188261130233856014.chn",
+     "time": "01/12 03:38"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/tinh-nho-nhat-nuoc-ta-sap-dau-tu-tuyen-cao-toc-hon-13700-ty-dong-dai-gan-20km-ket-noi-toi-sieu-san-bay-lon-nhat-mien-bac-188261130223330475.chn",
+   "articles": [
+    {
+     "title": "Tỉnh nhỏ nhất nước ta sắp đầu tư tuyến cao tốc hơn 13.700 tỷ đồng, dài gần 20km kết nối tới siêu sân bay lớn nhất miền Bắc",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tinh-nho-nhat-nuoc-ta-sap-dau-tu-tuyen-cao-toc-hon-13700-ty-dong-dai-gan-20km-ket-noi-toi-sieu-san-bay-lon-nhat-mien-bac-188261130223330475.chn",
+     "time": "01/12 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-01T00:00:00+07:00",
+   "2026-12-01T05:52:47+07:00"
+  ],
+  "sources": {
+   "CafeF": 7,
+   "VietnamNet": 2,
+   "Dân trí": 1
+  },
+  "failed": []
+ }
+}
