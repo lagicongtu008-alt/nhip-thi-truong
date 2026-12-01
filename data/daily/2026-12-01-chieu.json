@@ -3,12 +3,24 @@
  "label": "Chiều 1/12/2026 (thứ Ba)",
  "date": "2026-12-01",
  "session": "chieu",
- "updatedAt": "2026-12-01T05:52:47+07:00",
+ "updatedAt": "2026-12-01T07:04:43+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/12 – 05:52 01/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 01/12 – 07:04 01/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn"
+   },
+   {
+    "title": "Công ty bảo hiểm có trở thành \"gà đẻ trứng vàng\" mới cho các ngân hàng như chứng khoán, tài chính tiêu dùng?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/cong-ty-bao-hiem-co-tro-thanh-ga-de-trung-vang-moi-cho-cac-ngan-hang-nhu-chung-khoan-tai-chinh-tieu-dung-188261130162252302.chn"
+   },
    {
     "title": "Fed tăng lãi suất tháng 12: Vì sao thị trường lo ngại?",
     "impact": "trung-tinh",
@@ -18,6 +30,18 @@
   ],
   "articles": [
    {
+    "title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
+    "source": "CafeF",
+    "url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn",
+    "time": "01/12 07:00"
+   },
+   {
+    "title": "Công ty bảo hiểm có trở thành \"gà đẻ trứng vàng\" mới cho các ngân hàng như chứng khoán, tài chính tiêu dùng?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/cong-ty-bao-hiem-co-tro-thanh-ga-de-trung-vang-moi-cho-cac-ngan-hang-nhu-chung-khoan-tai-chinh-tieu-dung-188261130162252302.chn",
+    "time": "01/12 07:00"
+   },
+   {
     "title": "Fed tăng lãi suất tháng 12: Vì sao thị trường lo ngại?",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/fed-tang-lai-suat-thang-12-vi-sao-thi-truong-lo-ngai-2580424.html",
@@ -26,7 +50,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 6 bài về chứng khoán từ 2 nguồn (00:00 01/12 – 05:52 01/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 11 bài về chứng khoán từ 4 nguồn (00:00 01/12 – 07:04 01/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -54,13 +78,43 @@
     "url": "https://cafef.vn/co-phieu-bia-gia-gan-600000-dong-bat-ngo-xuat-hien-giao-dich-dot-bien-truoc-them-xay-nha-may-300-trieu-lit-nam-188261130225416362.chn"
    },
    {
-    "title": "Chuyên gia: Đã đến lúc dừng bán cổ phiếu, 3 nhóm ngành đang phát tín hiệu hồi phục",
-    "impact": "tich-cuc",
-    "source": "CafeF",
-    "url": "https://cafef.vn/chuyen-gia-da-den-luc-dung-ban-co-phieu-3-nhom-nganh-dang-phat-tin-hieu-hoi-phuc-18826113011155636.chn"
+    "title": "01/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "impact": "trung-tinh",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/0112-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1519422.htm"
    }
   ],
   "articles": [
+   {
+    "title": "Cuộc đua tìm kiếm cổ phiếu ngân hàng được yêu thích nhất năm 2026: VPB bứt tốc, STB và HDB cạnh tranh sít sao",
+    "source": "CafeF",
+    "url": "https://cafef.vn/cuoc-dua-tim-kiem-co-phieu-ngan-hang-duoc-yeu-thich-nhat-nam-2026-vpb-but-toc-stb-va-hdb-canh-tranh-sit-sao-18826113023230171.chn",
+    "time": "01/12 07:00"
+   },
+   {
+    "title": "Công ty bảo hiểm có trở thành \"gà đẻ trứng vàng\" mới cho các ngân hàng như chứng khoán, tài chính tiêu dùng?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/cong-ty-bao-hiem-co-tro-thanh-ga-de-trung-vang-moi-cho-cac-ngan-hang-nhu-chung-khoan-tai-chinh-tieu-dung-188261130162252302.chn",
+    "time": "01/12 07:00"
+   },
+   {
+    "title": "01/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/0112-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1519422.htm",
+    "time": "01/12 06:00"
+   },
+   {
+    "title": "Gần trăm cổ phiếu mất hơn một nửa giá trị từ đầu năm",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/gan-tram-co-phieu-mat-hon-mot-nua-gia-tri-tu-dau-nam-5150751.html",
+    "time": "01/12 05:42"
+   },
+   {
+    "title": "Chứng khoán Việt Nam đã giảm hơn 7% từ đầu năm",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/chung-khoan-viet-nam-da-giam-hon-7-tu-dau-nam-5150754.html",
+    "time": "01/12 05:34"
+   },
    {
     "title": "Chứng khoán sắp bước qua “mùa đông thanh khoản”, CTCK gọi tên 2 nhóm cổ phiếu đón nhịp phục hồi cuối năm",
     "source": "CafeF",
@@ -104,11 +158,23 @@
   {
    "name": "Vàng – trang sức",
    "status": "soi-noi",
-   "heat": 1,
-   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/gia-vang-hom-nay-1-12-the-gioi-lao-doc-sjc-bien-dong-trai-chieu-2580463.html",
+   "heat": 2,
+   "reason": "4 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-nguoi-mua-dinh-lich-su-tam-lo-hon-60-trieu-dongluong-20261201062529343.htm",
    "articles": [
+    {
+     "title": "Giá vàng giảm, người mua đỉnh lịch sử tạm lỗ hơn 60 triệu đồng/lượng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-nguoi-mua-dinh-lich-su-tam-lo-hon-60-trieu-dongluong-20261201062529343.htm",
+     "time": "01/12 06:37"
+    },
+    {
+     "title": "Nghịch lý giá vàng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/nghich-ly-gia-vang-185261130232221314.htm",
+     "time": "01/12 06:35"
+    },
     {
      "title": "Giá vàng hôm nay 1/12: Thế giới lại lao dốc, SJC biến động trái chiều",
      "source": "VietnamNet",
@@ -120,6 +186,22 @@
      "source": "CafeF",
      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-1-12-tai-sjc-pnj-doji-bao-tin-manh-hai-bao-tin-minh-chau-188261130233856014.chn",
      "time": "01/12 03:38"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nguoi-mua-nha-bat-dau-san-can-ho-giam-gia-sau-5149096.html",
+   "articles": [
+    {
+     "title": "Người mua nhà bắt đầu săn căn hộ giảm giá sâu",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/nguoi-mua-nha-bat-dau-san-can-ho-giam-gia-sau-5149096.html",
+     "time": "01/12 06:14"
     }
    ]
   },
@@ -140,21 +222,23 @@
    ]
   },
   {
-   "name": "Bất động sản",
+   "name": "Bảo hiểm",
    "status": "soi-noi",
    "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/cong-ty-bao-hiem-co-tro-thanh-ga-de-trung-vang-moi-cho-cac-ngan-hang-nhu-chung-khoan-tai-chinh-tieu-dung-188261130162252302.chn",
+   "articles": [
+    {
+     "title": "Công ty bảo hiểm có trở thành \"gà đẻ trứng vàng\" mới cho các ngân hàng như chứng khoán, tài chính tiêu dùng?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cong-ty-bao-hiem-co-tro-thanh-ga-de-trung-vang-moi-cho-cac-ngan-hang-nhu-chung-khoan-tai-chinh-tieu-dung-188261130162252302.chn",
+     "time": "01/12 07:00"
+    }
+   ]
   },
   {
    "name": "Công nghệ – viễn thông",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
-  },
-  {
-   "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 1,
    "reason": "Chưa có bài trong khung giờ này.",
@@ -164,12 +248,15 @@
  "rss": {
   "window": [
    "2026-12-01T00:00:00+07:00",
-   "2026-12-01T05:52:47+07:00"
+   "2026-12-01T07:04:43+07:00"
   ],
   "sources": {
-   "CafeF": 7,
+   "CafeF": 9,
+   "VnExpress": 3,
+   "Dân trí": 2,
    "VietnamNet": 2,
-   "Dân trí": 1
+   "Thanh Niên": 1,
+   "Vietstock": 1
   },
   "failed": []
  }
