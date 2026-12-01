@@ -3,10 +3,10 @@
  "label": "Sáng 2/12/2026 (thứ Tư)",
  "date": "2026-12-02",
  "session": "sang",
- "updatedAt": "2026-12-02T00:24:28+07:00",
+ "updatedAt": "2026-12-02T04:37:22+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 29 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 01/12 – 00:24 02/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 29 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 01/12 – 04:37 02/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -22,12 +22,6 @@
     "url": "https://cafef.vn/seabank-duoc-moodys-nang-xep-hang-tien-gui-dai-han-va-nha-phat-hanh-len-ba2-trien-vong-on-dinh-188261201164027358.chn"
    },
    {
-    "title": "Tổng tài sản của một ngân hàng Big4 bất ngờ giảm hơn 10.000 tỷ đồng – Lần đầu tiên thu hẹp quy mô sau 5 năm",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam-188261201234139013.chn"
-   },
-   {
     "title": "SCB đồng loạt thanh lý tài sản tại 4 chi nhánh, tiếp tục thu hẹp hoạt động",
     "impact": "trung-tinh",
     "source": "CafeF",
@@ -38,14 +32,20 @@
     "impact": "trung-tinh",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/gui-tiet-kiem-ncb-nhan-uu-dai-bay-cung-sun-phuquoc-airways-2580817.html"
+   },
+   {
+    "title": "VinFast chi 370 triệu USD mua nhà máy ở Mexico: Hé lộ đầu mối ngân hàng sẽ cho vay gần 93% số tiền",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vinfast-chi-370-trieu-usd-mua-nha-may-o-mexico-he-lo-dau-moi-ngan-hang-se-cho-vay-gan-93-so-tien-188261201133638466.chn"
    }
   ],
   "articles": [
    {
-    "title": "Tổng tài sản của một ngân hàng Big4 bất ngờ giảm hơn 10.000 tỷ đồng – Lần đầu tiên thu hẹp quy mô sau 5 năm",
-    "source": "CafeF",
-    "url": "https://cafef.vn/tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam-188261201234139013.chn",
-    "time": "01/12 22:35"
+    "title": "Ngân hàng Đại chúng lần đầu tăng vốn sau hơn 10 năm",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/ngan-hang-dai-chung-lan-dau-tang-von-sau-hon-10-nam-5151130.html",
+    "time": "02/12 00:10"
    },
    {
     "title": "SCB đồng loạt thanh lý tài sản tại 4 chi nhánh, tiếp tục thu hẹp hoạt động",
@@ -218,7 +218,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 34 bài về chứng khoán từ 5 nguồn (12:00 01/12 – 00:24 02/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 34 bài về chứng khoán từ 5 nguồn (12:00 01/12 – 04:37 02/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -784,42 +784,42 @@
    ]
   },
   {
-   "name": "Dầu khí – xăng dầu",
+   "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "5 bài trong khung giờ, từ 3 nguồn.",
-   "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-dao-chieu-tang-sau-chuoi-su-co-tai-eo-bien-hormuz-20261201210921410.htm",
+   "reason": "5 bài trong khung giờ, từ 4 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/startup-thu-gom-quan-ao-tui-nilon-hut-55-trieu-usd-von-dau-tu-5150850.html",
    "articles": [
     {
-     "title": "Giá dầu thế giới đảo chiều tăng sau chuỗi sự cố tại eo biển Hormuz",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-dao-chieu-tang-sau-chuoi-su-co-tai-eo-bien-hormuz-20261201210921410.htm",
-     "time": "01/12 21:31"
-    },
-    {
-     "title": "Người dân phản ánh giá vé xe ô tô tăng theo giá xăng dầu nhưng vẫn giữ nguyên khi giá nhiên liệu giảm, Cục Đường bộ Việt Nam nói gì?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nguoi-dan-phan-anh-gia-ve-xe-o-to-tang-theo-gia-xang-dau-nhung-van-giu-nguyen-khi-gia-nhien-lieu-giam-cuc-duong-bo-viet-nam-noi-gi-18826120118060649.chn",
-     "time": "01/12 18:11"
-    },
-    {
-     "title": "Đề xuất dự án hơn 3.100 tỷ đồng cung ứng xăng dầu từ Nghệ An sang Lào",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/de-xuat-du-an-hon-3100-ty-dong-cung-ung-xang-dau-tu-nghe-an-sang-lao-20261201142339085.htm",
-     "time": "01/12 15:07"
-    },
-    {
-     "title": "Giá xăng về quanh 19.000 đồng/lít, vì sao dầu diesel vẫn đắt hơn tới gần 6.600 đồng?",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-xang-ve-quanh-19000-donglit-vi-sao-dau-diesel-van-dat-hon-toi-gan-6600-dong-20261201125354385.htm",
-     "time": "01/12 14:00"
-    },
-    {
-     "title": "Arab Saudi: OPEC sẽ không tan rã",
+     "title": "Startup thu gom quần áo, túi nilon hút 55 triệu USD vốn đầu tư",
      "source": "VnExpress",
-     "url": "https://vnexpress.net/arab-saudi-opec-se-khong-tan-ra-5150845.html",
-     "time": "01/12 13:16"
+     "url": "https://vnexpress.net/startup-thu-gom-quan-ao-tui-nilon-hut-55-trieu-usd-von-dau-tu-5150850.html",
+     "time": "02/12 00:00"
+    },
+    {
+     "title": "Hà Nội đưa chuyển đổi số đến đồng bào dân tộc thiểu số, mở thêm cơ hội sinh kế",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/ha-noi-dua-chuyen-doi-so-den-dong-bao-dan-toc-thieu-so-2579149.html",
+     "time": "01/12 20:00"
+    },
+    {
+     "title": "Tập đoàn Temasek muốn đưa thêm nhiều dự án trung tâm dữ liệu đến Việt Nam",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tap-doan-temasek-muon-dua-them-nhieu-du-an-trung-tam-du-lieu-den-viet-nam-100261201184915735.htm",
+     "time": "01/12 19:37"
+    },
+    {
+     "title": "Yến sào Khánh Hòa đẩy mạnh công nghệ, nâng cao giá trị sản phẩm",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/yen-sao-khanh-hoa-day-manh-cong-nghe-nang-cao-gia-tri-san-pham-2580760.html",
+     "time": "01/12 16:25"
+    },
+    {
+     "title": "Kinh tế tuần hoàn nhựa không thể chỉ trông chờ vào một công nghệ",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/kinh-te-tuan-hoan-nhua-khong-the-chi-trong-cho-vao-mot-cong-nghe-20261201155658637.htm",
+     "time": "01/12 16:05"
     }
    ]
   }
@@ -827,17 +827,17 @@
  "rss": {
   "window": [
    "2026-12-01T12:00:00+07:00",
-   "2026-12-02T00:24:28+07:00"
+   "2026-12-02T04:37:22+07:00"
   ],
   "sources": {
-   "CafeF": 56,
+   "CafeF": 55,
    "Tuổi Trẻ": 13,
    "Dân trí": 11,
    "VnEconomy": 11,
    "Thanh Niên": 10,
    "VietnamNet": 8,
-   "Vietstock": 5,
-   "VnExpress": 5
+   "VnExpress": 7,
+   "Vietstock": 5
   },
   "failed": []
  }
