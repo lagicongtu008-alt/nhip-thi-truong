@@ -3,10 +3,10 @@
  "label": "Sáng 3/12/2026 (thứ Năm)",
  "date": "2026-12-03",
  "session": "sang",
- "updatedAt": "2026-12-03T01:30:37+07:00",
+ "updatedAt": "2026-12-03T05:43:38+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 37 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 02/12 – 01:30 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 38 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 02/12 – 05:43 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -41,6 +41,12 @@
    }
   ],
   "articles": [
+   {
+    "title": "Từ 15/12, ngân hàng sau có quy định mới về thẻ",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tu-15-12-ngan-hang-sau-co-quy-dinh-moi-ve-the-18826120300181501.chn",
+    "time": "03/12 03:17"
+   },
    {
     "title": "Việt Nam vẫn có “át chủ bài” giữa sức ép thuế quan và lãi suất: CEO Công ty Quản lý Quỹ VinaCapital tiết lộ triển vọng kinh tế năm 2027",
     "source": "CafeF",
@@ -266,7 +272,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 34 bài về chứng khoán từ 6 nguồn (12:00 02/12 – 01:30 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 34 bài về chứng khoán từ 6 nguồn (12:00 02/12 – 05:43 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -686,6 +692,58 @@
    ]
   },
   {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "7 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-3-12-vang-the-gioi-vut-cao-sjc-chiu-ap-luc-lon-2581210.html",
+   "articles": [
+    {
+     "title": "Giá vàng hôm nay 3/12: Vàng thế giới vút cao, SJC chịu áp lực lớn",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-3-12-vang-the-gioi-vut-cao-sjc-chiu-ap-luc-lon-2581210.html",
+     "time": "03/12 05:00"
+    },
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn ngày 3/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn",
+     "time": "03/12 03:14"
+    },
+    {
+     "title": "Giá vàng áp sát 3.700 USD/ounce: Chờ Fed định đoạt xu hướng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-ap-sat-3700-usdounce-cho-fed-dinh-doat-xu-huong-20261202232340356.htm",
+     "time": "02/12 23:38"
+    },
+    {
+     "title": "Giá vàng trong nước ngược chiều vàng thế giới",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-trong-nuoc-nguoc-chieu-vang-the-gioi-1309555.htm",
+     "time": "02/12 20:43"
+    },
+    {
+     "title": "Giá vàng ‘giằng co’ trước áp lực lãi suất",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-giang-co-truoc-ap-luc-lai-suat-100261202195518506.htm",
+     "time": "02/12 20:35"
+    },
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn chiều tối 2/12 bất ngờ quay đầu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-toi-2-12-bat-ngo-quay-dau-188261202075719372.chn",
+     "time": "02/12 18:12"
+    },
+    {
+     "title": "Giá vàng hôm nay 2/12: Vàng SJC quay đầu tăng 400 nghìn/lượng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-2-12-sjc-cao-hon-quoc-te-20-trieu-2580841.html",
+     "time": "02/12 15:21"
+    }
+   ]
+  },
+  {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 3,
@@ -728,46 +786,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/loi-the-cua-long-thanh-trong-thu-hut-dau-tu-trung-tam-du-lieu-5151424.html",
      "time": "02/12 13:00"
-    }
-   ]
-  },
-  {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 2,
-   "reason": "5 bài trong khung giờ, từ 5 nguồn.",
-   "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/gia-vang-ap-sat-3700-usdounce-cho-fed-dinh-doat-xu-huong-20261202232340356.htm",
-   "articles": [
-    {
-     "title": "Giá vàng áp sát 3.700 USD/ounce: Chờ Fed định đoạt xu hướng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-ap-sat-3700-usdounce-cho-fed-dinh-doat-xu-huong-20261202232340356.htm",
-     "time": "02/12 23:38"
-    },
-    {
-     "title": "Giá vàng trong nước ngược chiều vàng thế giới",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/gia-vang-trong-nuoc-nguoc-chieu-vang-the-gioi-1309555.htm",
-     "time": "02/12 20:43"
-    },
-    {
-     "title": "Giá vàng ‘giằng co’ trước áp lực lãi suất",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-giang-co-truoc-ap-luc-lai-suat-100261202195518506.htm",
-     "time": "02/12 20:35"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn chiều tối 2/12 bất ngờ quay đầu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-toi-2-12-bat-ngo-quay-dau-188261202075719372.chn",
-     "time": "02/12 18:12"
-    },
-    {
-     "title": "Giá vàng hôm nay 2/12: Vàng SJC quay đầu tăng 400 nghìn/lượng",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-2-12-sjc-cao-hon-quoc-te-20-trieu-2580841.html",
-     "time": "02/12 15:21"
     }
    ]
   },
@@ -815,13 +833,13 @@
  "rss": {
   "window": [
    "2026-12-02T12:00:00+07:00",
-   "2026-12-03T01:30:37+07:00"
+   "2026-12-03T05:43:38+07:00"
   ],
   "sources": {
-   "CafeF": 52,
+   "CafeF": 54,
    "Tuổi Trẻ": 12,
+   "VietnamNet": 11,
    "VnExpress": 11,
-   "VietnamNet": 10,
    "VnEconomy": 10,
    "Dân trí": 7,
    "Thanh Niên": 5,
