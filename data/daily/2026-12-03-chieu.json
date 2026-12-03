@@ -1,0 +1,1126 @@
+{
+ "key": "2026-12-03-chieu",
+ "label": "Chiều 3/12/2026 (thứ Năm)",
+ "date": "2026-12-03",
+ "session": "chieu",
+ "updatedAt": "2026-12-03T19:00:33+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 42 bài về ngân hàng – tiền tệ từ 7 nguồn (00:00 03/12 – 19:00 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Lãi suất ngân hàng hôm nay 3/12: Gửi 200 triệu, sau 6 tháng nhận hơn 209 triệu",
+    "impact": "trung-tinh",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-3-12-2026-gui-200-trieu-sau-6-thang-nhan-209-trieu-2581242.html"
+   },
+   {
+    "title": "NHNN sửa đổi quy định về quản lý rủi ro rửa tiền",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhnn-sua-doi-quy-dinh-ve-quan-ly-rui-ro-rua-tien-1882612031526191.chn"
+   },
+   {
+    "title": "Yếu tố đẩy giá USD ngân hàng liên tục tăng",
+    "impact": "tich-cuc",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/yeu-to-day-gia-usd-ngan-hang-lien-tuc-tang-20261203155725600.htm"
+   },
+   {
+    "title": "Giá USD hôm nay 3.12.2026: Ngân hàng tăng mạnh",
+    "impact": "tich-cuc",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/gia-usd-hom-nay-3122026-ngan-hang-tang-manh-185261203085036775.htm"
+   },
+   {
+    "title": "Một ngân hàng bị xử phạt sau thanh tra của Ngân hàng Nhà nước",
+    "impact": "tieu-cuc",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/vietbank-bi-xu-phat-sau-thanh-tra-cua-ngan-hang-nha-nuoc-2580583.html"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Lý do ngân hàng Việt dồn dập huy động tỷ USD vốn quốc tế",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/ly-do-ngan-hang-viet-don-dap-huy-dong-ty-usd-von-quoc-te-20261203154436964.htm",
+    "time": "03/12 18:21"
+   },
+   {
+    "title": "Giá USD tiếp tục tăng mạnh",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/gia-usd-tiep-tuc-tang-manh-185261203171057111.htm",
+    "time": "03/12 17:24"
+   },
+   {
+    "title": "Thị trường ảm đạm, một cổ phiếu ngân hàng tăng 7 phiên liên tiếp",
+    "source": "CafeF",
+    "url": "https://cafef.vn/thi-truong-am-dam-mot-co-phieu-ngan-hang-tang-7-phien-lien-tiep-1882612031623088.chn",
+    "time": "03/12 17:22"
+   },
+   {
+    "title": "Yếu tố đẩy giá USD ngân hàng liên tục tăng",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/yeu-to-day-gia-usd-ngan-hang-lien-tuc-tang-20261203155725600.htm",
+    "time": "03/12 17:08"
+   },
+   {
+    "title": "Gửi tiết kiệm trên 350 triệu đồng, người dân cần lưu ý gì?",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/gui-tiet-kiem-tren-350-trieu-dong-nguoi-dan-can-luu-y-gi-100261203150304035.htm",
+    "time": "03/12 17:00"
+   },
+   {
+    "title": "Hai 'ông lớn' ngân hàng gỡ áp lực tài chính cho chủ nhà Aqua City",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/hai-ong-lon-ngan-hang-go-ap-luc-tai-chinh-cho-chu-nha-aqua-city-185261203163844043.htm",
+    "time": "03/12 16:55"
+   },
+   {
+    "title": "Gửi tiết kiệm Vikki, thêm 30 khách hàng may mắn trúng vàng",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/gui-tiet-kiem-vikki-them-30-khach-hang-may-man-trung-vang-20261203144745200.htm",
+    "time": "03/12 16:30"
+   },
+   {
+    "title": "Techcombank huy động thành công khoản vay hợp vốn 1,45 tỷ USD",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/techcombank-huy-dong-thanh-cong-khoan-vay-hop-von-1-45-ty-usd-5152011.html",
+    "time": "03/12 16:15"
+   },
+   {
+    "title": "Hạn mức 350 triệu đồng: 93% người gửi tiền được bảo hiểm toàn bộ",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/han-muc-350-trieu-dong-93-nguoi-gui-tien-duoc-bao-hiem-toan-bo.htm",
+    "time": "03/12 16:00"
+   },
+   {
+    "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhnn-bat-ngo-bom-hon-152000-ty-dong-chung-khoan-viet-nam-sap-don-song-tien-188261203151046793.chn",
+    "time": "03/12 16:00"
+   },
+   {
+    "title": "NHNN sửa đổi quy định về quản lý rủi ro rửa tiền",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhnn-sua-doi-quy-dinh-ve-quan-ly-rui-ro-rua-tien-1882612031526191.chn",
+    "time": "03/12 15:59"
+   },
+   {
+    "title": "Ngày 3/12, gửi dưới 200 triệu đồng 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngay-3-12-gui-duoi-200-trieu-dong-1-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261203155900561.chn",
+    "time": "03/12 15:57"
+   },
+   {
+    "title": "Chủ tịch FiinRatings tiết lộ những thương vụ huy động vốn 10–20 năm với lãi suất chỉ 5,5–5,75%",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chu-tich-fiinratings-tiet-lo-nhung-thuong-vu-huy-dong-von-1020-nam-voi-lai-suat-chi-55575-188261203111820479.chn",
+    "time": "03/12 15:18"
+   },
+   {
+    "title": "Ngân hàng lớn nhất Việt Nam sắp trả cổ tức, chốt quyền vào tuần tới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngan-hang-lon-nhat-viet-nam-sap-tra-co-tuc-chot-quyen-vao-tuan-toi-188261203145735716.chn",
+    "time": "03/12 14:56"
+   },
+   {
+    "title": "Doanh nghiệp Việt cần chuẩn bị gì để huy động được vốn?",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/doanh-nghiep-viet-can-chuan-bi-gi-de-huy-dong-duoc-von-185261203095501231.htm",
+    "time": "03/12 14:49"
+   },
+   {
+    "title": "Chứng khoán Yuanta: Định giá hiện tại chưa phản ánh đúng nền tảng cơ bản của nhiều ngân hàng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chung-khoan-yuanta-dinh-gia-hien-tai-chua-phan-anh-dung-nen-tang-co-ban-cua-nhieu-ngan-hang.htm",
+    "time": "03/12 14:45"
+   },
+   {
+    "title": "Bảo hiểm tiền gửi 350 triệu đồng, vì sao không nâng cao hơn?",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/nguoi-gui-tien-duoc-bao-hiem-toi-da-350-trieu-dong-2581385.html",
+    "time": "03/12 14:32"
+   },
+   {
+    "title": "Sự cứng rắn của Fed và đồng USD mạnh đặt BOJ vào thế khó",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/su-cung-ran-cua-fed-va-dong-usd-manh-dat-boj-vao-the-kho.htm",
+    "time": "03/12 14:18"
+   },
+   {
+    "title": "Rời Google, nhóm startup của 'quái kiệt AI' Lê Viết Quốc huy động thành công 1,2 tỷ USD sau chưa đầy 4 tháng ra mắt",
+    "source": "CafeF",
+    "url": "https://cafef.vn/roi-google-nhom-startup-cua-quai-kiet-ai-le-viet-quoc-huy-dong-thanh-cong-12-ty-usd-sau-chua-day-4-thang-ra-mat-188261203135143314.chn",
+    "time": "03/12 14:14"
+   },
+   {
+    "title": "Hà Nội tính huy động hơn 121.000 tỉ đồng trái phiếu làm 5 tuyến metro",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/ha-noi-tinh-huy-dong-hon-121000-ti-dong-trai-phieu-lam-5-tuyen-metro-185261203133735545.htm",
+    "time": "03/12 13:59"
+   },
+   {
+    "title": "ECB giữ lập trường cứng rắn về lãi suất dù lạm phát ở eurozone giảm mạnh hơn dự báo",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/ecb-giu-lap-truong-cung-ran-ve-lai-suat-du-lam-phat-o-eurozone-giam-manh-hon-du-bao.htm",
+    "time": "03/12 13:52"
+   },
+   {
+    "title": "Định giá cổ phiếu điện hấp dẫn, nhiệt điện tiếp tục được huy động cao trong quý 4/2026",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/dinh-gia-co-phieu-dien-hap-dan-nhiet-dien-tiep-tuc-duoc-huy-dong-cao-trong-quy-42026.htm",
+    "time": "03/12 13:52"
+   },
+   {
+    "title": "Giá vàng giảm 6,03%, giá USD biến động ngược chiều thế giới",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/gia-vang-giam-603-gia-usd-bien-dong-nguoc-chieu-the-gioi.htm",
+    "time": "03/12 13:37"
+   },
+   {
+    "title": "Chủ tịch HDBank Kim Byoungho chỉ ra 3 nguyên tắc giúp doanh nghiệp huy động vốn quốc tế với chi phí thấp hơn, hé lộ chiến lược 2027 của ngân hàng triệu tỷ",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chu-tich-hdbank-kim-byoungho-chi-ra-3-nguyen-tac-giup-doanh-nghiep-huy-dong-von-quoc-te-voi-chi-phi-thap-hon-he-lo-chien-luoc-2027-cua-ngan-hang-trieu-ty-188261203132006177.chn",
+    "time": "03/12 13:31"
+   },
+   {
+    "title": "Tất cả người dân có tài khoản ngân hàng chú ý thông báo mới nhất từ Bộ Công an",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tat-ca-nguoi-dan-co-tai-khoan-ngan-hang-chu-y-thong-bao-moi-nhat-tu-bo-cong-an-188261203070703821.chn",
+    "time": "03/12 11:35"
+   },
+   {
+    "title": "Techcombank, SHB, VPBank, HDBank, VIB mang về hàng tỷ USD cho Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/techcombank-shb-vpbank-hdbank-vib-mang-ve-hang-ty-usd-cho-viet-nam-18826120311292203.chn",
+    "time": "03/12 11:28"
+   },
+   {
+    "title": "Doanh nghiệp Việt cần gì để gia tăng giá trị và tiếp cận nguồn vốn dài hạn?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/doanh-nghiep-viet-can-gi-de-gia-tang-gia-tri-va-tiep-can-nguon-von-dai-han-188261203111612629.chn",
+    "time": "03/12 11:16"
+   },
+   {
+    "title": "Giá USD ngân hàng cao kỷ lục",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html",
+    "time": "03/12 11:06"
+   },
+   {
+    "title": "Một cổ phiếu ngân hàng tăng bốc hơn 40% sau 7 phiên, chuyện gì đây?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-boc-hon-40-sau-7-phien-chuyen-gi-day-188261203105933242.chn",
+    "time": "03/12 11:04"
+   },
+   {
+    "title": "Bán tháo cổ phiếu AI có thể đe dọa xu hướng tăng của đồng USD",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/ban-thao-co-phieu-ai-co-the-de-doa-xu-huong-tang-cua-dong-usd.htm",
+    "time": "03/12 10:31"
+   },
+   {
+    "title": "Một bệnh viện tư ở TPHCM được cấp tín dụng 30 triệu USD để xây tòa nhà mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-benh-vien-tu-o-tphcm-duoc-cap-tin-dung-30-trieu-usd-de-xay-toa-nha-moi-188261203100605588.chn",
+    "time": "03/12 10:05"
+   },
+   {
+    "title": "Cổ đông Techcombank thông qua kế hoạch thành lập ngân hàng tại VIFC",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/co-dong-techcombank-thong-qua-ke-hoach-thanh-lap-ngan-hang-tai-vifc-2581293.html",
+    "time": "03/12 10:00"
+   },
+   {
+    "title": "Lãi suất ngân hàng hôm nay 3/12: Gửi 200 triệu, sau 6 tháng nhận hơn 209 triệu",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-3-12-2026-gui-200-trieu-sau-6-thang-nhan-209-trieu-2581242.html",
+    "time": "03/12 09:29"
+   },
+   {
+    "title": "Giá USD hôm nay 3.12.2026: Ngân hàng tăng mạnh",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/gia-usd-hom-nay-3122026-ngan-hang-tang-manh-185261203085036775.htm",
+    "time": "03/12 09:05"
+   },
+   {
+    "title": "Chân dung nữ chủ nhà bán chung cư đúng đỉnh, ôm 23 tỷ gửi ngân hàng hưởng lãi 150 triệu/tháng, nay bất ngờ tất tay lô góc 2 mặt tiền: Mua xong hời ngay 6 tỷ đồng, gặp hàng tốt phải chốt ngay!",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nu-chu-nha-ban-chung-cu-dung-dinh-om-23-ty-gui-ngan-hang-huong-lai-150-trieu-thang-nay-bat-ngo-tat-tay-lo-goc-2-mat-tien-mua-xong-lai-ngay-6-ty-dong-kinh-nghiem-gap-hang-tot-phai-chot-ngay-188261202121420367.chn",
+    "time": "03/12 09:01"
+   },
+   {
+    "title": "Tối ưu dòng tiền doanh nghiệp với chứng chỉ tiền gửi online MSB",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/toi-uu-dong-tien-doanh-nghiep-voi-chung-chi-tien-gui-online-msb-20261202153657431.htm",
+    "time": "03/12 09:00"
+   },
+   {
+    "title": "Nhóm quỹ của tỷ phú Bill Gates trở thành cổ đông lớn của DN Việt sở hữu hơn 4.500ha đất khu công nghiệp, đang nắm hơn 6.600 tỷ đồng tiền mặt và tiền gửi",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhom-quy-cua-ty-phu-bill-gates-tro-thanh-co-dong-lon-cua-dn-viet-so-huu-hon-4500ha-dat-khu-cong-nghiep-dang-nam-hon-6600-ty-dong-tien-mat-va-tien-gui-188261203072005324.chn",
+    "time": "03/12 08:01"
+   },
+   {
+    "title": "Hơn 10.000 khách hàng tham gia “Tích lũy vui - Vui vi vu” cùng Vietbank",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hon-10000-khach-hang-tham-gia-tich-luy-vui-vui-vi-vu-cung-vietbank-188261202200012276.chn",
+    "time": "03/12 08:00"
+   },
+   {
+    "title": "Từ mua sắm, du lịch đến tiệc cuối năm: Nhận lại tiền triệu khi chi tiêu với thẻ tín dụng VIB",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tu-mua-sam-du-lich-den-tiec-cuoi-nam-nhan-lai-tien-trieu-khi-chi-tieu-voi-the-tin-dung-vib-188261202144435704.chn",
+    "time": "03/12 07:30"
+   },
+   {
+    "title": "Một ngân hàng bị xử phạt sau thanh tra của Ngân hàng Nhà nước",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/vietbank-bi-xu-phat-sau-thanh-tra-cua-ngan-hang-nha-nuoc-2580583.html",
+    "time": "03/12 06:03"
+   },
+   {
+    "title": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html",
+    "time": "03/12 06:00"
+   },
+   {
+    "title": "Việt Nam vẫn có “át chủ bài” giữa sức ép thuế quan và lãi suất: CEO Công ty Quản lý Quỹ VinaCapital tiết lộ triển vọng kinh tế năm 2027",
+    "source": "CafeF",
+    "url": "https://cafef.vn/viet-nam-van-co-at-chu-bai-giua-suc-ep-thue-quan-va-lai-suat-ceo-cong-ty-quan-ly-quy-vinacapital-tiet-lo-trien-vong-kinh-te-nam-2027-188261202192932206.chn",
+    "time": "03/12 00:12"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 49 bài về chứng khoán từ 8 nguồn (00:00 03/12 – 19:00 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Dòng tiền chờ giá, cổ phiếu giảm sâu la liệt, khối ngoại bán ròng tiếp hơn 970 tỷ",
+    "impact": "trung-tinh",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/dong-tien-cho-gia-co-phieu-giam-sau-la-liet-khoi-ngoai-ban-rong-tiep-hon-970-ty.htm"
+   },
+   {
+    "title": "Nhà đầu tư chứng khoán lưu ý: Hàng trăm cổ phiếu niêm yết sẽ tạm ngừng giao dịch trong hai ngày 24-25/12",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nha-dau-tu-chung-khoan-luu-y-hang-tram-co-phieu-niem-yet-se-tam-ngung-giao-dich-trong-hai-ngay-24-25-12-188261203102712605.chn"
+   },
+   {
+    "title": "Khối ngoại thẳng tay bán ròng gần 1.000 tỷ đồng trong ngày VN-Index giảm sâu, đâu là tâm điểm \"xả hàng\"?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn"
+   },
+   {
+    "title": "Thị trường ảm đạm, một cổ phiếu ngân hàng tăng 7 phiên liên tiếp",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/thi-truong-am-dam-mot-co-phieu-ngan-hang-tang-7-phien-lien-tiep-1882612031623088.chn"
+   },
+   {
+    "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhnn-bat-ngo-bom-hon-152000-ty-dong-chung-khoan-viet-nam-sap-don-song-tien-188261203151046793.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Vietstock Daily 04/12/2026: Áp lực chưa vơi?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/vietstock-daily-04122026-ap-luc-chua-voi-1636-1520532.htm",
+    "time": "03/12 18:12"
+   },
+   {
+    "title": "Thị trường ảm đạm, một cổ phiếu ngân hàng tăng 7 phiên liên tiếp",
+    "source": "CafeF",
+    "url": "https://cafef.vn/thi-truong-am-dam-mot-co-phieu-ngan-hang-tang-7-phien-lien-tiep-1882612031623088.chn",
+    "time": "03/12 17:22"
+   },
+   {
+    "title": "PVcomBank thông báo phân phối thành công toàn bộ 300 triệu cổ phiếu",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/pvcombank-thong-bao-phan-phoi-thanh-cong-toan-bo-300-trieu-co-phieu-18526120317141855.htm",
+    "time": "03/12 17:11"
+   },
+   {
+    "title": "Doanh nghiệp liên quan con trai chủ tịch Tân Hoàng Minh không rót trăm tỉ vào Chứng khoán UP",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doanh-nghiep-lien-quan-con-trai-chu-tich-tan-hoang-minh-khong-rot-tram-ti-vao-chung-khoan-up-100261203145233166.htm",
+    "time": "03/12 16:41"
+   },
+   {
+    "title": "NHNN bất ngờ bơm hơn 152.000 tỷ đồng, chứng khoán Việt Nam sắp đón sóng tiền?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhnn-bat-ngo-bom-hon-152000-ty-dong-chung-khoan-viet-nam-sap-don-song-tien-188261203151046793.chn",
+    "time": "03/12 16:00"
+   },
+   {
+    "title": "VN-Index lại mất 20 điểm, về vùng thấp nhất 7 tháng",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/vn-index-lai-mat-20-diem-ve-vung-thap-nhat-7-thang-20261203150052923.htm",
+    "time": "03/12 15:53"
+   },
+   {
+    "title": "Khối ngoại thẳng tay bán ròng gần 1.000 tỷ đồng trong ngày VN-Index giảm sâu, đâu là tâm điểm \"xả hàng\"?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-gan-1000-ty-dong-trong-ngay-vn-index-giam-sau-dau-la-tam-diem-xa-hang-188261203152726512.chn",
+    "time": "03/12 15:45"
+   },
+   {
+    "title": "Cổ phiếu bất động sản rung lắc mạnh",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/co-phieu-bat-dong-san-rung-lac-manh-5151979.html",
+    "time": "03/12 15:41"
+   },
+   {
+    "title": "Dòng tiền chờ giá, cổ phiếu giảm sâu la liệt, khối ngoại bán ròng tiếp hơn 970 tỷ",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/dong-tien-cho-gia-co-phieu-giam-sau-la-liet-khoi-ngoai-ban-rong-tiep-hon-970-ty.htm",
+    "time": "03/12 15:30"
+   },
+   {
+    "title": "VPS được vinh danh \"Nhà tư vấn tài chính M&A tiêu biểu năm 2025–2026\"",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vps-duoc-vinh-danh-nha-tu-van-tai-chinh-ma-tieu-bieu-nam-20252026-188261203113733659.chn",
+    "time": "03/12 15:30"
+   },
+   {
+    "title": "Warren Buffett cảnh báo về chứng khoán trong các cuộc phỏng vấn cuối đời",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/warren-buffett-canh-bao-ve-chung-khoan-trong-cac-cuoc-phong-van-cuoi-doi-5151928.html",
+    "time": "03/12 15:09"
+   },
+   {
+    "title": "Cổ phiếu Vinhomes diễn biến bất ngờ",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-vinhomes-bat-ngo-giam-cham-san-sau-thong-tin-dieu-chinh-tien-do-nhieu-du-an-188261203150344107.chn",
+    "time": "03/12 15:02"
+   },
+   {
+    "title": "Ngân hàng lớn nhất Việt Nam sắp trả cổ tức, chốt quyền vào tuần tới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngan-hang-lon-nhat-viet-nam-sap-tra-co-tuc-chot-quyen-vao-tuan-toi-188261203145735716.chn",
+    "time": "03/12 14:56"
+   },
+   {
+    "title": "Chứng khoán Yuanta: Định giá hiện tại chưa phản ánh đúng nền tảng cơ bản của nhiều ngân hàng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chung-khoan-yuanta-dinh-gia-hien-tai-chua-phan-anh-dung-nen-tang-co-ban-cua-nhieu-ngan-hang.htm",
+    "time": "03/12 14:45"
+   },
+   {
+    "title": "Ngay trong tháng 12, \"cá mập\" quy mô 11.000 tỷ đồng có thể bán sạch 3 cổ phiếu Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngay-trong-thang-12-ca-map-quy-mo-11000-ty-dong-co-the-ban-sach-3-co-phieu-viet-nam-188261203141011509.chn",
+    "time": "03/12 14:30"
+   },
+   {
+    "title": "Hà Nội tính huy động hơn 121.000 tỉ đồng trái phiếu làm 5 tuyến metro",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/ha-noi-tinh-huy-dong-hon-121000-ti-dong-trai-phieu-lam-5-tuyen-metro-185261203133735545.htm",
+    "time": "03/12 13:59"
+   },
+   {
+    "title": "Xu hướng lao dốc chứng khoán khiến Trung Quốc bất an",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/xu-huong-lao-doc-chung-khoan-khien-trung-quoc-bat-an.htm",
+    "time": "03/12 13:53"
+   },
+   {
+    "title": "Định giá cổ phiếu điện hấp dẫn, nhiệt điện tiếp tục được huy động cao trong quý 4/2026",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/dinh-gia-co-phieu-dien-hap-dan-nhiet-dien-tiep-tuc-duoc-huy-dong-cao-trong-quy-42026.htm",
+    "time": "03/12 13:52"
+   },
+   {
+    "title": "Phân tích kỹ thuật phiên chiều 03/12: Rủi ro ngắn hạn hiện hữu",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0312-rui-ro-ngan-han-hien-huu-585-1520292.htm",
+    "time": "03/12 12:48"
+   },
+   {
+    "title": "Cổ phiếu vốn hóa lớn ép cực mạnh, tiền bắt đáy chờ đợi",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/co-phieu-von-hoa-lon-ep-cuc-manh-tien-bat-day-cho-doi.htm",
+    "time": "03/12 12:13"
+   },
+   {
+    "title": "Doanh nghiệp Việt cần gì để gia tăng giá trị và tiếp cận nguồn vốn dài hạn?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/doanh-nghiep-viet-can-gi-de-gia-tang-gia-tri-va-tiep-can-nguon-von-dai-han-188261203111612629.chn",
+    "time": "03/12 11:16"
+   },
+   {
+    "title": "HDB và MSB ghi nhận giao dịch thỏa thuận tổng gần 2,000 tỷ đầu tháng 12",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/hdb-va-msb-ghi-nhan-giao-dich-thoa-thuan-tong-gan-2000-ty-dau-thang-12-830-1520236.htm",
+    "time": "03/12 11:12"
+   },
+   {
+    "title": "SHS tại Lễ đánh cồng SGX: Kết nối doanh nghiệp Việt Nam với thị trường vốn quốc tế",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/shs-tai-le-danh-cong-sgx-ket-noi-doanh-nghiep-viet-nam-voi-thi-truong-von-quoc-te-20261203110253884.htm",
+    "time": "03/12 11:08"
+   },
+   {
+    "title": "Một cổ phiếu ngân hàng tăng bốc hơn 40% sau 7 phiên, chuyện gì đây?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-boc-hon-40-sau-7-phien-chuyen-gi-day-188261203105933242.chn",
+    "time": "03/12 11:04"
+   },
+   {
+    "title": "Thương vụ IPO của Điện Máy Xanh: Khẳng định dấu ấn trên thị trường chứng khoán",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/thuong-vu-ipo-cua-dien-may-xanh-khang-dinh-dau-an-tren-thi-truong-chung-khoan-20261203104626968.htm",
+    "time": "03/12 11:00"
+   },
+   {
+    "title": "CTCP Chứng khoán Rồng Việt 7 lần liên tiếp nhận giải thưởng “Nhà tư vấn M&A tiêu biểu”",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/ctcp-chung-khoan-rong-viet-7-lan-lien-tiep-nhan-giai-thuong-nha-tu-van-ma-tieu-bieu-830-1520206.htm",
+    "time": "03/12 10:32"
+   },
+   {
+    "title": "Bán tháo cổ phiếu AI có thể đe dọa xu hướng tăng của đồng USD",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/ban-thao-co-phieu-ai-co-the-de-doa-xu-huong-tang-cua-dong-usd.htm",
+    "time": "03/12 10:31"
+   },
+   {
+    "title": "Nhà đầu tư chứng khoán lưu ý: Hàng trăm cổ phiếu niêm yết sẽ tạm ngừng giao dịch trong hai ngày 24-25/12",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nha-dau-tu-chung-khoan-luu-y-hang-tram-co-phieu-niem-yet-se-tam-ngung-giao-dich-trong-hai-ngay-24-25-12-188261203102712605.chn",
+    "time": "03/12 10:28"
+   },
+   {
+    "title": "Vừa đóng cửa 4 chi nhánh tại TP.HCM, Điện Máy Xanh tiếp tục có động thái mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vua-dong-cua-4-chi-nhanh-tai-tphcm-dien-may-xanh-tiep-tuc-co-dong-thai-moi-188261203100049475.chn",
+    "time": "03/12 10:23"
+   },
+   {
+    "title": "Ngày 03/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/ngay-03122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1520078.htm",
+    "time": "03/12 10:00"
+   },
+   {
+    "title": "Cổ đông Techcombank thông qua kế hoạch thành lập ngân hàng tại VIFC",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/co-dong-techcombank-thong-qua-ke-hoach-thanh-lap-ngan-hang-tai-vifc-2581293.html",
+    "time": "03/12 10:00"
+   },
+   {
+    "title": "Ba cổ phiếu dự kiến bị loại khỏi tên trong rổ MarketVector Vietnam Local Index",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/ba-co-phieu-du-kien-bi-loai-khoi-ten-trong-ro-marketvector-vietnam-local-index.htm",
+    "time": "03/12 08:50"
+   },
+   {
+    "title": "Chứng khoán 3-12: VN-Index có thể lùi về 1.600 điểm, thị trường sắp chạm đáy chu kỳ?",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/chung-khoan-3-12-vn-index-co-the-lui-ve-1600-diem-thi-truong-sap-cham-day-chu-ky-100261203075401138.htm",
+    "time": "03/12 08:27"
+   },
+   {
+    "title": "Dow Jones “xanh” 7 phiên liên tiếp, giá dầu giữ đà tăng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/dow-jones-xanh-7-phien-lien-tiep-gia-dau-giu-da-tang.htm",
+    "time": "03/12 08:18"
+   },
+   {
+    "title": "Hai em rể và cháu ruột bà Thái Hương muốn bán lượng lớn cổ phiếu Bac A Bank",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hai-em-re-va-chau-ruot-ba-thai-huong-muon-ban-luong-lon-co-phieu-bac-a-bank-188261203080150336.chn",
+    "time": "03/12 08:01"
+   },
+   {
+    "title": "Nhóm quỹ của tỷ phú Bill Gates trở thành cổ đông lớn của DN Việt sở hữu hơn 4.500ha đất khu công nghiệp, đang nắm hơn 6.600 tỷ đồng tiền mặt và tiền gửi",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhom-quy-cua-ty-phu-bill-gates-tro-thanh-co-dong-lon-cua-dn-viet-so-huu-hon-4500ha-dat-khu-cong-nghiep-dang-nam-hon-6600-ty-dong-tien-mat-va-tien-gui-188261203072005324.chn",
+    "time": "03/12 08:01"
+   },
+   {
+    "title": "Giữa lúc thị trường thận trọng, vì sao căn hộ triệu USD tại Tây Hồ Tây vẫn ghi nhận thanh khoản ổn định?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/giua-luc-thi-truong-than-trong-vi-sao-can-ho-trieu-usd-tai-tay-ho-tay-van-ghi-nhan-thanh-khoan-on-dinh-188261202143126545.chn",
+    "time": "03/12 08:00"
+   },
+   {
+    "title": "Top cổ phiếu đáng chú ý đầu phiên 03/12",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0312-830-1520126.htm",
+    "time": "03/12 08:00"
+   },
+   {
+    "title": "Giá vàng bật tăng trở lại dù USD lập đỉnh mới, SPDR Gold Trust bán ròng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/gia-vang-bat-tang-tro-lai-du-usd-lap-dinh-moi-spdr-gold-trust-ban-rong.htm",
+    "time": "03/12 07:35"
+   },
+   {
+    "title": "VN-Index giảm nhẹ, áp lực bán gia tăng trước ngưỡng 1700 điểm",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vn-index-giam-nhe-ap-luc-ban-gia-tang-truoc-nguong-1700-diem.htm",
+    "time": "03/12 07:25"
+   },
+   {
+    "title": "Nữ tổng giám đốc mua hơn 25% vốn một doanh nghiệp chỉ trong một ngày, nâng sở hữu lên gần 36%",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nu-tong-giam-doc-mua-hon-25-von-mot-doanh-nghiep-chi-trong-mot-ngay-nang-so-huu-len-gan-36-188261203001555819.chn",
+    "time": "03/12 07:18"
+   },
+   {
+    "title": "Đọc nhanh 3-12: CEO PNJ công bố thêm thông tin, Dragon Capital trở thành cổ đông lớn tại IDICO",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-3-12-ceo-pnj-cong-bo-them-thong-tin-dragon-capital-tro-thanh-co-dong-lon-tai-idico-100261203065804435.htm",
+    "time": "03/12 07:02"
+   },
+   {
+    "title": "Xuân Cầu Holdings đăng ký thoái toàn bộ vốn Viwaseen, gần 8,6 triệu cổ phiếu VIW sang tay đúng giá sàn",
+    "source": "CafeF",
+    "url": "https://cafef.vn/xuan-cau-holdings-dang-ky-thoai-toan-bo-von-viwaseen-gan-86-trieu-co-phieu-viw-sang-tay-dung-gia-san-188261202235632708.chn",
+    "time": "03/12 06:37"
+   },
+   {
+    "title": "03/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/0312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1520171.htm",
+    "time": "03/12 06:00"
+   },
+   {
+    "title": "Tin tức sáng 3-12: Người nhà bà Thái Hương đăng ký bán gần 15 triệu cổ phiếu Bac A Bank",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/tin-tuc-sang-3-12-nguoi-nha-ba-thai-huong-dang-ky-ban-gan-15-trieu-co-phieu-bac-a-bank-100261202192849279.htm",
+    "time": "03/12 06:00"
+   },
+   {
+    "title": "Vì sao chứng khoán giảm sau khi nâng hạng?",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/vi-sao-chung-khoan-giam-sau-khi-nang-hang-5150758.html",
+    "time": "03/12 00:07"
+   },
+   {
+    "title": "Maybank dự báo lợi nhuận loạt doanh nghiệp ngành thực phẩm năm 2027: Vinamilk và Masan Consumer tăng hai chữ số, bất ngờ cái tên dẫn đầu tăng trưởng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/maybank-du-bao-loi-nhuan-loat-doanh-nghiep-nganh-thuc-pham-nam-2027-vinamilk-va-masan-consumer-tang-hai-chu-so-bat-ngo-cai-ten-dan-dau-tang-truong-18826120114292618.chn",
+    "time": "03/12 00:06"
+   },
+   {
+    "title": "Chủ tịch và TGĐ cùng nhậm chức, cùng xin nghỉ một ngày: Chuyện đặc biệt tại công ty có lịch sử gần 70 năm trên sàn chứng khoán",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chu-tich-va-tgd-cung-nham-chuc-cung-xin-nghi-mot-ngay-chuyen-dac-biet-tai-cong-ty-co-lich-su-gan-70-nam-tren-san-chung-khoan-18826120223590634.chn",
+    "time": "03/12 00:03"
+   },
+   {
+    "title": "CTCK gọi tên 8 cổ phiếu tiềm năng trong tháng cuối năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-goi-ten-8-co-phieu-tiem-nang-trong-thang-cuoi-nam-188261201160550944.chn",
+    "time": "03/12 00:02"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 5,
+   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/tu-112027-cao-toc-ha-noi-hai-phong-tang-phi-185261203174623096.htm",
+   "articles": [
+    {
+     "title": "Từ 1.1.2027, cao tốc Hà Nội - Hải Phòng tăng phí",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/tu-112027-cao-toc-ha-noi-hai-phong-tang-phi-185261203174623096.htm",
+     "time": "03/12 17:58"
+    },
+    {
+     "title": "Dự kiến khởi công Cao tốc Quảng Ngãi – Kon Tum vào quý III/2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/du-kien-khoi-cong-cao-toc-quang-ngai-kon-tum-vao-quy-iii-2027-188261203165357978.chn",
+     "time": "03/12 17:30"
+    },
+    {
+     "title": "Khởi công 3 công trình lưới điện trung hạ thế phục vụ APEC 2027",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-apec-2027-100261203160650029.htm",
+     "time": "03/12 16:45"
+    },
+    {
+     "title": "Hà Nội ước tăng trưởng 10,26%, dồn lực cho các dự án metro",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/ha-noi-uoc-tang-truong-10-26-don-luc-cho-cac-du-an-metro-2581478.html",
+     "time": "03/12 16:19"
+    },
+    {
+     "title": "Lương công nhân xây dựng 30 triệu đồng/tháng, nhiều nhà thầu gặp khó",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/luong-cong-nhan-xay-dung-30-trieu-dong-thang-nhieu-nha-thau-gap-kho-185261203150814088.htm",
+     "time": "03/12 16:15"
+    },
+    {
+     "title": "Hà Nội khởi công tổ hợp vui chơi giải trí gần 4.000 tỷ đồng tại Sóc Sơn",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-khoi-cong-to-hop-vui-choi-giai-tri-gan-4000-ty-dong-tai-soc-son-188261203151042163.chn",
+     "time": "03/12 16:10"
+    },
+    {
+     "title": "Đồng Nai chuẩn bị khai thác một phần nút giao Tân Hiệp nối 2 tuyến cao tốc",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dong-nai-chuan-bi-khai-thac-mot-phan-nut-giao-tan-hiep-noi-2-tuyen-cao-toc-188261203145535636.chn",
+     "time": "03/12 15:40"
+    },
+    {
+     "title": "Hà Nội mở rộng đường dưới gầm cầu cạn Vành đai 3, bổ sung mặt đường rộng tới 7 m",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-mo-rong-duong-duoi-gam-cau-can-vanh-dai-3-bo-sung-mat-duong-rong-toi-7-m-18826120314562452.chn",
+     "time": "03/12 15:10"
+    },
+    {
+     "title": "“Thánh Gióng” ngành xây dựng của tỷ phú Phạm Nhật Vượng quyết đạt quy mô 200.000 nhân sự ngay đầu năm sau",
+     "source": "CafeF",
+     "url": "https://cafef.vn/mot-doanh-nghiep-cua-ty-phu-pham-nhat-vuong-se-dat-quy-mo-200000-nhan-su-ngay-dau-nam-sau-188261203150935903.chn",
+     "time": "03/12 15:10"
+    },
+    {
+     "title": "‘Đi xuyên Việt’ qua 6 công trình năng lượng tại triển lãm số Petrovietnam",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/di-xuyen-viet-qua-6-cong-trinh-nang-luong-tai-trien-lam-so-petrovietnam-185261203144855945.htm",
+     "time": "03/12 14:38"
+    },
+    {
+     "title": "Siêu đường sắt tốc độ cao 5,6 tỷ USD, tốc độ 350km/h của tỷ phú Phạm Nhật Vượng đi qua 4 địa phương có diễn biến mới",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sieu-duong-sat-toc-do-cao-56-ty-usd-toc-do-350km-h-cua-ty-phu-pham-nhat-vuong-di-qua-4-dia-phuong-co-dien-bien-moi-188261203142049753.chn",
+     "time": "03/12 14:36"
+    },
+    {
+     "title": "Vinaconex, Đạt Phương nói về thu nhập ngành xây dựng: Lương kỹ sư lên tới 45 triệu đồng, công nhân có thể kiếm 30 triệu đồng/tháng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vinaconex-dat-phuong-noi-ve-thu-nhap-nganh-xay-dung-luong-ky-su-len-toi-45-trieu-dong-cong-nhan-co-the-kiem-30-trieu-dong-thang-188261203140438059.chn",
+     "time": "03/12 14:07"
+    },
+    {
+     "title": "Hà Nội tính huy động hơn 121.000 tỉ đồng trái phiếu làm 5 tuyến metro",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/ha-noi-tinh-huy-dong-hon-121000-ti-dong-trai-phieu-lam-5-tuyen-metro-185261203133735545.htm",
+     "time": "03/12 13:59"
+    },
+    {
+     "title": "Đà Nẵng muốn mở 'đường cao tốc trên không' ra Cù Lao Chàm",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/da-nang-muon-mo-duong-cao-toc-tren-khong-ra-cu-lao-cham-100261203112910773.htm",
+     "time": "03/12 13:58"
+    },
+    {
+     "title": "Tuyến metro hơn 65.000 tỷ kết nối thành phố giàu nhất Việt Nam với siêu sân bay 16 tỷ USD có diễn biến quan trọng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tuyen-metro-hon-65000-ty-ket-noi-thanh-pho-giau-nhat-viet-nam-voi-sieu-san-bay-16-ty-usd-co-dien-bien-quan-trong-188261203134348085.chn",
+     "time": "03/12 13:50"
+    },
+    {
+     "title": "3 hãng hàng không Việt Nam cùng đề xuất lùi khai thác Sân bay Long Thành",
+     "source": "CafeF",
+     "url": "https://cafef.vn/3-hang-hang-khong-viet-nam-cung-de-xuat-lui-khai-thac-san-bay-long-thanh-18826120313325318.chn",
+     "time": "03/12 13:34"
+    },
+    {
+     "title": "Tăng mức thu phí cao tốc Nha Trang - Cam Lâm lên 1.900 đồng/km",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tang-muc-thu-phi-cao-toc-nha-trang-cam-lam-len-1900-dong-km-10026120311484857.htm",
+     "time": "03/12 12:58"
+    },
+    {
+     "title": "Đại tướng Phan Văn Giang trực tiếp kiểm tra dự án Nhà hát Quân đội tại Hà Nội: Lộ diện thêm nhà thầu tham gia xây dựng, từng hợp tác với Sun Group",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dai-tuong-phan-van-giang-truc-tiep-kiem-tra-du-an-nha-hat-quan-doi-tai-ha-noi-lo-dien-them-nha-thau-tham-gia-xay-dung-tung-hop-tac-voi-sun-group-188261203103158832.chn",
+     "time": "03/12 12:25"
+    },
+    {
+     "title": "Hoàn thành bay hiệu chuẩn đường cất hạ cánh 05L/23R sân bay Long Thành",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/hoan-thanh-bay-hieu-chuan-duong-cat-ha-canh-05l-23r-san-bay-long-thanh-185261203111857065.htm",
+     "time": "03/12 11:25"
+    },
+    {
+     "title": "Hà Nội điều chỉnh giao thông 4 tuyến đường phục vụ thi công cầu Trần Hưng Đạo",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-dieu-chinh-giao-thong-4-tuyen-duong-phuc-vu-thi-cong-cau-tran-hung-dao-188261203101103865.chn",
+     "time": "03/12 11:10"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 5,
+   "reason": "15 bài trong khung giờ, từ 4 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/khu-cong-nghiep-viet-nam-singapore-huong-den-mo-hinh-xanh-5152029.html",
+   "articles": [
+    {
+     "title": "Khu công nghiệp Việt Nam - Singapore hướng đến mô hình xanh",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/khu-cong-nghiep-viet-nam-singapore-huong-den-mo-hinh-xanh-5152029.html",
+     "time": "03/12 18:28"
+    },
+    {
+     "title": "Hai trường hợp chuyển sang đất ở không phải đóng tiền sử dụng đất",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/hai-truong-hop-chuyen-sang-dat-o-khong-phai-dong-tien-su-dung-dat-185261203155019425.htm",
+     "time": "03/12 16:27"
+    },
+    {
+     "title": "TP HCM khảo sát hơn 7.500 tuyến đường để điều chỉnh bảng giá đất 2027",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/tp-hcm-khao-sat-hon-7-500-tuyen-duong-de-dieu-chinh-bang-gia-dat-2027-5152006.html",
+     "time": "03/12 15:58"
+    },
+    {
+     "title": "Vĩnh Long tính chuyển nhà ở công vụ bỏ trống sang nhà ở xã hội",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vinh-long-tinh-chuyen-nha-o-cong-vu-bo-trong-sang-nha-o-xa-hoi-188261203134736447.chn",
+     "time": "03/12 15:47"
+    },
+    {
+     "title": "Cổ phiếu bất động sản rung lắc mạnh",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/co-phieu-bat-dong-san-rung-lac-manh-5151979.html",
+     "time": "03/12 15:41"
+    },
+    {
+     "title": "PNJ đã chi 181 tỷ đồng mua bất động sản từ công ty của diễn viên Trương Ngọc Ánh",
+     "source": "CafeF",
+     "url": "https://cafef.vn/pnj-da-chi-181-ty-dong-mua-bat-dong-san-tu-cong-ty-cua-dien-vien-truong-ngoc-anh-188261203150721615.chn",
+     "time": "03/12 15:12"
+    },
+    {
+     "title": "Bàn cách gỡ vướng cho các dự án bất động sản 'treo' hơn 25 năm",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/ban-cach-go-vuong-cho-cac-du-an-bat-dong-san-treo-hon-25-nam-185261203143915285.htm",
+     "time": "03/12 14:51"
+    },
+    {
+     "title": "Quảng Ngãi dự thu ngân sách năm 2027: Thu từ lọc dầu giảm, thu tiền sử dụng đất tăng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/quang-ngai-du-thu-ngan-sach-nam-2027-thu-tu-loc-dau-giam-thu-tien-su-dung-dat-tang-100261203122055073.htm",
+     "time": "03/12 13:10"
+    },
+    {
+     "title": "Nóng: Công ty của ông Phạm Nhật Vượng tung ra gần 900 căn hộ giá siêu rẻ, chỉ từ 650 triệu đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nong-cong-ty-cua-ong-pham-nhat-vuong-tung-ra-gan-900-can-ho-gia-sieu-re-chi-tu-650-trieu-dong-18826120310334303.chn",
+     "time": "03/12 11:30"
+    },
+    {
+     "title": "Kehin được giao đất làm dự án nhà ở xã hội CT4 Phúc Thịnh",
+     "source": "CafeF",
+     "url": "https://cafef.vn/kehin-duoc-giao-dat-lam-du-an-nha-o-xa-hoi-ct4-phuc-thinh-188261203093922664.chn",
+     "time": "03/12 10:50"
+    },
+    {
+     "title": "Chân dung nữ chủ nhà bán chung cư đúng đỉnh, ôm 23 tỷ gửi ngân hàng hưởng lãi 150 triệu/tháng, nay bất ngờ tất tay lô góc 2 mặt tiền: Mua xong hời ngay 6 tỷ đồng, gặp hàng tốt phải chốt ngay!",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nu-chu-nha-ban-chung-cu-dung-dinh-om-23-ty-gui-ngan-hang-huong-lai-150-trieu-thang-nay-bat-ngo-tat-tay-lo-goc-2-mat-tien-mua-xong-lai-ngay-6-ty-dong-kinh-nghiem-gap-hang-tot-phai-chot-ngay-188261202121420367.chn",
+     "time": "03/12 09:01"
+    },
+    {
+     "title": "Nhóm quỹ của tỷ phú Bill Gates trở thành cổ đông lớn của DN Việt sở hữu hơn 4.500ha đất khu công nghiệp, đang nắm hơn 6.600 tỷ đồng tiền mặt và tiền gửi",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nhom-quy-cua-ty-phu-bill-gates-tro-thanh-co-dong-lon-cua-dn-viet-so-huu-hon-4500ha-dat-khu-cong-nghiep-dang-nam-hon-6600-ty-dong-tien-mat-va-tien-gui-188261203072005324.chn",
+     "time": "03/12 08:01"
+    },
+    {
+     "title": "Giữa lúc thị trường thận trọng, vì sao căn hộ triệu USD tại Tây Hồ Tây vẫn ghi nhận thanh khoản ổn định?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/giua-luc-thi-truong-than-trong-vi-sao-can-ho-trieu-usd-tai-tay-ho-tay-van-ghi-nhan-thanh-khoan-on-dinh-188261202143126545.chn",
+     "time": "03/12 08:00"
+    },
+    {
+     "title": "Hai trường hợp chuyển sang đất ở không mất tiền sử dụng đất từ 1/7/2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hai-truong-hop-chuyen-sang-dat-o-khong-mat-tien-su-dung-dat-tu-1-7-2027-188261203065110208.chn",
+     "time": "03/12 07:11"
+    },
+    {
+     "title": "4 bài học đầu tư bất động sản từ Warren Buffett",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/4-bai-hoc-dau-tu-bat-dong-san-tu-warren-buffett-5151648.html",
+     "time": "03/12 07:00"
+    }
+   ]
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "14 bài trong khung giờ, từ 7 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/doanh-nghiep-phan-phoi-xang-dau-lo-dut-gay-chuoi-cung-ung-2581416.html",
+   "articles": [
+    {
+     "title": "DN phân phối xăng dầu lo bị thu hẹp quyền bán hàng, đề xuất chuyển tiếp 3 năm",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/doanh-nghiep-phan-phoi-xang-dau-lo-dut-gay-chuoi-cung-ung-2581416.html",
+     "time": "03/12 17:55"
+    },
+    {
+     "title": "Giá xăng hạ nhiệt, CPI tháng 11 giảm 1,4%",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-xang-ha-nhiet-cpi-thang-11-giam-14-188261203152654774.chn",
+     "time": "03/12 15:26"
+    },
+    {
+     "title": "Giá xăng dầu mới nhất, áp dụng từ 15 giờ hôm nay 3.12",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-tu-15-gio-hom-nay-312-185261203150416216.htm",
+     "time": "03/12 15:10"
+    },
+    {
+     "title": "Giá xăng giảm gần 550 đồng/lít, E5 xuống dưới 18.000 đồng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-giam-gan-550-dong-lit-e5-xuong-duoi-18-000-dong-2500175.html",
+     "time": "03/12 15:03"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 3/12: Thế giới đi lên, trong nước chiều nay điều chỉnh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-3-12-the-gioi-tang-trong-nuoc-dieu-chinh-2581245.html",
+     "time": "03/12 15:03"
+    },
+    {
+     "title": "Giá xăng giảm lần thứ 7 liên tiếp, xăng E5RON92 giảm 547 đồng/lít",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-xang-giam-lan-thu-7-lien-tiep-xang-e5ron92-giam-547-dong-lit-100261203112831304.htm",
+     "time": "03/12 14:59"
+    },
+    {
+     "title": "Giá xăng dầu giảm tiếp, xăng E10 còn hơn 18.000 đồng/lít",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-giam-tiep-xang-e10-con-hon-18000-donglit-20261203135229488.htm",
+     "time": "03/12 14:44"
+    },
+    {
+     "title": "Giá xăng, dầu cùng giảm",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-3-12-5151895.html",
+     "time": "03/12 14:44"
+    },
+    {
+     "title": "CPI tháng 11 giảm 1,41% nhờ giá xăng dầu và nhiều nhóm hàng hóa hạ nhiệt",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/cpi-thang-11-giam-141-nho-gia-xang-dau-va-nhieu-nhom-hang-hoa-ha-nhiet.htm",
+     "time": "03/12 13:11"
+    },
+    {
+     "title": "Doanh số xe điện lần đầu vượt xe xăng tại EU, Trung Quốc gia tăng ảnh hưởng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/doanh-so-xe-dien-lan-dau-vuot-xe-xang-tai-eu-trung-quoc-gia-tang-anh-huong-100261203112726596.htm",
+     "time": "03/12 12:41"
+    },
+    {
+     "title": "Giá xăng giảm liên tục, chỉ số giá tiêu dùng đi xuống",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-xang-giam-lien-tuc-chi-so-gia-tieu-dung-di-xuong-20261203112829282.htm",
+     "time": "03/12 11:44"
+    },
+    {
+     "title": "Phó Thủ tướng yêu cầu Bộ Công thương nghiên cứu kiến nghị của doanh nghiệp xăng dầu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/pho-thu-tuong-yeu-cau-bo-cong-thuong-nghien-cuu-kien-nghi-cua-doanh-nghiep-xang-dau-188261203101936828.chn",
+     "time": "03/12 10:19"
+    },
+    {
+     "title": "Dow Jones “xanh” 7 phiên liên tiếp, giá dầu giữ đà tăng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/dow-jones-xanh-7-phien-lien-tiep-gia-dau-giu-da-tang.htm",
+     "time": "03/12 08:18"
+    },
+    {
+     "title": "Giá dầu thế giới tăng 2 ngày liên tiếp",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-tang-2-ngay-lien-tiep-20261203065225128.htm",
+     "time": "03/12 07:06"
+    }
+   ]
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "13 bài trong khung giờ, từ 6 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-3-12-vang-the-gioi-vut-cao-sjc-chiu-ap-luc-lon-2581210.html",
+   "articles": [
+    {
+     "title": "Giá vàng hôm nay 3/12: Vàng tăng phi mã, đắt thêm 1,6 triệu đồng/lượng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-3-12-vang-the-gioi-vut-cao-sjc-chiu-ap-luc-lon-2581210.html",
+     "time": "03/12 17:54"
+    },
+    {
+     "title": "Giá vàng thế giới lên sát 3.700 USD/ounce, tiệm vàng trong nước đồng loạt tăng giá mua",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-len-sat-3700-usd-ounce-tiem-vang-trong-nuoc-dong-loat-tang-gia-mua-10026120315224166.htm",
+     "time": "03/12 15:36"
+    },
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn chiều 3/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn",
+     "time": "03/12 15:21"
+    },
+    {
+     "title": "Giá vàng, bạc tăng vùn vụt, chênh thế giới 19 triệu/lượng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-bac-tang-vun-vut-chenh-the-gioi-19-trieu-luong-185261203113923929.htm",
+     "time": "03/12 14:20"
+    },
+    {
+     "title": "Vàng nhẫn đồng loạt tăng giá, có thương hiệu tăng tới 2,2 triệu đồng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/vang-nhan-dong-loat-tang-gia-co-thuong-hieu-tang-toi-22-trieu-dong.htm",
+     "time": "03/12 14:05"
+    },
+    {
+     "title": "Giá vàng giảm 6,03%, giá USD biến động ngược chiều thế giới",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-giam-603-gia-usd-bien-dong-nguoc-chieu-the-gioi.htm",
+     "time": "03/12 13:37"
+    },
+    {
+     "title": "Giá vàng SJC tăng 1,6 triệu đồng mỗi lượng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-tang-16-trieu-dong-moi-luong-20261203130221224.htm",
+     "time": "03/12 13:17"
+    },
+    {
+     "title": "PNJ đột ngột tăng mạnh giá vàng nhẫn, mức tăng gấp nhiều lần các doanh nghiệp khác",
+     "source": "CafeF",
+     "url": "https://cafef.vn/pnj-dot-ngot-tang-manh-gia-vang-nhan-muc-tang-gap-nhieu-lan-cac-doanh-nghiep-khac-188261203100002668.chn",
+     "time": "03/12 10:19"
+    },
+    {
+     "title": "Giá vàng hôm nay 3/12: Đồng loạt tăng giá, PNJ vẫn mua vào vàng nhẫn thấp hơn thị trường 3-7 triệu đồng/lượng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-3-12-dong-loat-tang-gia-pnj-van-mua-vao-vang-nhan-thap-hon-thi-truong-3-7-trieu-dong-luong-18826120309455322.chn",
+     "time": "03/12 09:47"
+    },
+    {
+     "title": "Giá vàng hôm nay 3.12.2026: Bật tăng nhưng người mua lỗ ngay 4,5 triệu đồng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-hom-nay-3122026-bat-tang-nhung-nguoi-mua-lo-ngay-45-trieu-dong-185261203075719926.htm",
+     "time": "03/12 08:51"
+    },
+    {
+     "title": "Giá vàng hôm nay 3-12: Vàng thế giới tăng hơn 50 USD, SJC giảm 1,1 triệu sau 3 phiên",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-hom-nay-3-12-vang-the-gioi-tang-hon-50-usd-sjc-giam-11-trieu-sau-3-phien-100261203065507422.htm",
+     "time": "03/12 07:50"
+    },
+    {
+     "title": "Giá vàng bật tăng trở lại dù USD lập đỉnh mới, SPDR Gold Trust bán ròng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-bat-tang-tro-lai-du-usd-lap-dinh-moi-spdr-gold-trust-ban-rong.htm",
+     "time": "03/12 07:35"
+    },
+    {
+     "title": "Giá vàng thế giới phục hồi, trong nước vẫn cao hơn 18,6 triệu đồng/lượng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-phuc-hoi-trong-nuoc-van-cao-hon-186-trieu-dongluong-20261203063115832.htm",
+     "time": "03/12 06:46"
+    }
+   ]
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "9 bài trong khung giờ, từ 4 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/khoan-108-lo-sau-1700m-viet-nam-phat-hien-kho-bau-duoc-trung-quoc-2-lan-ngo-y-du-nam-tru-luong-gap-12-lan-cong-nghe-khai-thac-dinh-the-nao-188261203145856972.chn",
+   "articles": [
+    {
+     "title": "Khoan 108 lỗ sâu 1.700m, Việt Nam phát hiện kho báu được Trung Quốc 2 lần ngỏ ý dù nắm trữ lượng gấp 12 lần, công nghệ khai thác đỉnh thế nào?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/khoan-108-lo-sau-1700m-viet-nam-phat-hien-kho-bau-duoc-trung-quoc-2-lan-ngo-y-du-nam-tru-luong-gap-12-lan-cong-nghe-khai-thac-dinh-the-nao-188261203145856972.chn",
+     "time": "03/12 17:20"
+    },
+    {
+     "title": "Hải Phòng đẩy mạnh thu hút đầu tư công nghệ cao từ Trung Quốc",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/hai-phong-day-manh-thu-hut-dau-tu-cong-nghe-cao-tu-trung-quoc-2581491.html",
+     "time": "03/12 16:50"
+    },
+    {
+     "title": "VinFast đối mặt cơn khát chip nhớ của các trung tâm AI, tính dự trữ linh kiện tới 6 tháng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vinfast-doi-mat-con-khat-chip-nho-cua-cac-trung-tam-ai-tinh-du-tru-linh-kien-toi-6-thang-188261203145039184.chn",
+     "time": "03/12 14:50"
+    },
+    {
+     "title": "Có nhà máy công nghệ cao, một loại lá từ bỏ đi thành nguyên liệu đắt giá",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/co-nha-may-cong-nghe-cao-mot-loai-la-tu-bo-di-thanh-nguyen-lieu-dat-gia-20261130111156483.htm",
+     "time": "03/12 14:40"
+    },
+    {
+     "title": "Rời Google, nhóm startup của 'quái kiệt AI' Lê Viết Quốc huy động thành công 1,2 tỷ USD sau chưa đầy 4 tháng ra mắt",
+     "source": "CafeF",
+     "url": "https://cafef.vn/roi-google-nhom-startup-cua-quai-kiet-ai-le-viet-quoc-huy-dong-thanh-cong-12-ty-usd-sau-chua-day-4-thang-ra-mat-188261203135143314.chn",
+     "time": "03/12 14:14"
+    },
+    {
+     "title": "ROX Key kết hợp công nghệ và nhân lực, mở rộng giải pháp vận hành tài sản",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/rox-key-ket-hop-cong-nghe-va-nhan-luc-mo-rong-giai-phap-van-hanh-tai-san-2581414.html",
+     "time": "03/12 14:10"
+    },
+    {
+     "title": "Động thổ trung tâm dữ liệu hơn 480 triệu USD tại TP.HCM, doanh nghiệp Việt Nam nắm 51% vốn",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dong-tho-trung-tam-du-lieu-hon-480-trieu-usd-tai-tphcm-doanh-nghiep-viet-nam-nam-51-von-188261203132340575.chn",
+     "time": "03/12 13:23"
+    },
+    {
+     "title": "Quá nhanh: Sân vận động 60.000 chỗ ngồi do Vingroup xây dựng, lớn gấp 1,5 lần sân Mỹ Đình đã cơ bản hoàn thành hệ mái thép nặng 8.600 tấn, tích hợp công nghệ đóng mở tự động trong 20 phút",
+     "source": "CafeF",
+     "url": "https://cafef.vn/qua-nhanh-san-van-dong-60000-cho-ngoi-do-vingroup-xay-dung-lon-gap-15-lan-san-my-dinh-da-co-ban-hoan-thanh-he-mai-thep-nang-8600-tan-tich-hop-cong-nghe-dong-mo-tu-dong-trong-20-phut-188261203100459287.chn",
+     "time": "03/12 11:53"
+    },
+    {
+     "title": "Động thổ tổ hợp trung tâm dữ liệu quy mô siêu lớn tại Khu công nghệ cao TP.HCM",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/dong-tho-to-hop-trung-tam-du-lieu-quy-mo-sieu-lon-tai-khu-cong-nghe-cao-tphcm-100261203094025638.htm",
+     "time": "03/12 11:39"
+    }
+   ]
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-03T00:00:00+07:00",
+   "2026-12-03T19:00:33+07:00"
+  ],
+  "sources": {
+   "CafeF": 67,
+   "Thanh Niên": 18,
+   "Tuổi Trẻ": 18,
+   "VnEconomy": 16,
+   "Dân trí": 14,
+   "VietnamNet": 14,
+   "VnExpress": 12,
+   "Vietstock": 7
+  },
+  "failed": []
+ }
+}
