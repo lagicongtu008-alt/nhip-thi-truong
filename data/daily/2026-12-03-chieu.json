@@ -3,12 +3,18 @@
  "label": "Chiều 3/12/2026 (thứ Năm)",
  "date": "2026-12-03",
  "session": "chieu",
- "updatedAt": "2026-12-03T20:22:48+07:00",
+ "updatedAt": "2026-12-03T23:02:59+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 44 bài về ngân hàng – tiền tệ từ 7 nguồn (00:00 03/12 – 20:22 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 45 bài về ngân hàng – tiền tệ từ 7 nguồn (00:00 03/12 – 23:02 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Giá USD ngân hàng cao kỷ lục, vượt USD tự do",
+    "impact": "tich-cuc",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/gia-usd-ngan-hang-cao-ky-luc-vuot-usd-tu-do-100261203205257754.htm"
+   },
    {
     "title": "Lãi suất ngân hàng hôm nay 3/12: Gửi 200 triệu, sau 6 tháng nhận hơn 209 triệu",
     "impact": "trung-tinh",
@@ -32,15 +38,15 @@
     "impact": "tich-cuc",
     "source": "Thanh Niên",
     "url": "https://thanhnien.vn/gia-usd-hom-nay-3122026-ngan-hang-tang-manh-185261203085036775.htm"
-   },
-   {
-    "title": "Một ngân hàng bị xử phạt sau thanh tra của Ngân hàng Nhà nước",
-    "impact": "tieu-cuc",
-    "source": "VietnamNet",
-    "url": "https://vietnamnet.vn/vietbank-bi-xu-phat-sau-thanh-tra-cua-ngan-hang-nha-nuoc-2580583.html"
    }
   ],
   "articles": [
+   {
+    "title": "Giá USD ngân hàng cao kỷ lục, vượt USD tự do",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/gia-usd-ngan-hang-cao-ky-luc-vuot-usd-tu-do-100261203205257754.htm",
+    "time": "03/12 21:03"
+   },
    {
     "title": "SHB huy động thành công 229 triệu đô la Singapore qua trái phiếu",
     "source": "Tuổi Trẻ",
@@ -308,7 +314,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 51 bài về chứng khoán từ 8 nguồn (00:00 03/12 – 20:22 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 52 bài về chứng khoán từ 8 nguồn (00:00 03/12 – 23:02 03/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -343,6 +349,18 @@
    }
   ],
   "articles": [
+   {
+    "title": "Cổ phiếu Vietnam Airlines bất ngờ \"nằm sàn\", vốn hoá bốc hơi 5.000 tỷ sau 1 ngày",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-vietnam-airlines-bat-ngo-nam-san-von-hoa-boc-hoi-5000-ty-sau-1-ngay-188261203205008108.chn",
+    "time": "03/12 22:40"
+   },
+   {
+    "title": "VN-Index mất 20 điểm, nhóm cổ phiếu lớn bị bán mạnh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vn-index-mat-20-diem-nhom-co-phieu-lon-bi-ban-manh-188261203201948356.chn",
+    "time": "03/12 20:36"
+   },
    {
     "title": "SHB huy động thành công 229 triệu đô la Singapore qua trái phiếu",
     "source": "Tuổi Trẻ",
@@ -608,12 +626,6 @@
     "time": "03/12 07:18"
    },
    {
-    "title": "Đọc nhanh 3-12: CEO PNJ công bố thêm thông tin, Dragon Capital trở thành cổ đông lớn tại IDICO",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/doc-nhanh-3-12-ceo-pnj-cong-bo-them-thong-tin-dragon-capital-tro-thanh-co-dong-lon-tai-idico-100261203065804435.htm",
-    "time": "03/12 07:02"
-   },
-   {
     "title": "Xuân Cầu Holdings đăng ký thoái toàn bộ vốn Viwaseen, gần 8,6 triệu cổ phiếu VIW sang tay đúng giá sàn",
     "source": "CafeF",
     "url": "https://cafef.vn/xuan-cau-holdings-dang-ky-thoai-toan-bo-von-viwaseen-gan-86-trieu-co-phieu-viw-sang-tay-dung-gia-san-188261202235632708.chn",
@@ -659,8 +671,20 @@
    "heat": 5,
    "reason": "20 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/luong-nhan-cong-xay-dung-tang-vot-nha-thau-chiu-suc-ep-chi-phi-188261203185955035.chn",
+   "url": "https://cafef.vn/chu-tich-thai-nguyen-yeu-cau-giai-ngan-100-von-dau-tu-cong-trong-thang-12-188261203223229517.chn",
    "articles": [
+    {
+     "title": "Chủ tịch Thái Nguyên yêu cầu giải ngân 100% vốn đầu tư công trong tháng 12",
+     "source": "CafeF",
+     "url": "https://cafef.vn/chu-tich-thai-nguyen-yeu-cau-giai-ngan-100-von-dau-tu-cong-trong-thang-12-188261203223229517.chn",
+     "time": "03/12 22:32"
+    },
+    {
+     "title": "Dự án lớn nhất thế giới của tỷ phú Phạm Nhật Vượng hoàn thành 8 siêu trụ chịu lực cao 72m, thi công liên tục 24/24 giờ",
+     "source": "CafeF",
+     "url": "https://cafef.vn/du-an-lon-nhat-the-gioi-cua-ty-phu-pham-nhat-vuong-hoan-thanh-8-sieu-tru-chiu-luc-cao-72m-thi-cong-lien-tuc-24-24-gio-188261203201816862.chn",
+     "time": "03/12 20:17"
+    },
     {
      "title": "Lương nhân công xây dựng tăng vọt, nhà thầu chịu sức ép chi phí",
      "source": "CafeF",
@@ -768,18 +792,6 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/da-nang-muon-mo-duong-cao-toc-tren-khong-ra-cu-lao-cham-100261203112910773.htm",
      "time": "03/12 13:58"
-    },
-    {
-     "title": "Tuyến metro hơn 65.000 tỷ kết nối thành phố giàu nhất Việt Nam với siêu sân bay 16 tỷ USD có diễn biến quan trọng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tuyen-metro-hon-65000-ty-ket-noi-thanh-pho-giau-nhat-viet-nam-voi-sieu-san-bay-16-ty-usd-co-dien-bien-quan-trong-188261203134348085.chn",
-     "time": "03/12 13:50"
-    },
-    {
-     "title": "3 hãng hàng không Việt Nam cùng đề xuất lùi khai thác Sân bay Long Thành",
-     "source": "CafeF",
-     "url": "https://cafef.vn/3-hang-hang-khong-viet-nam-cung-de-xuat-lui-khai-thac-san-bay-long-thanh-18826120313325318.chn",
-     "time": "03/12 13:34"
     }
    ]
   },
@@ -787,10 +799,22 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "19 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/thi-truong-bat-dong-san-ha-noi-nguoi-mua-than-trong-giao-dich-phan-hoa-188261203190314819.chn",
+   "url": "https://cafef.vn/hon-600-nguoi-sap-bay-suat-ngoai-giao-nha-o-xa-hoi-mat-tren-150-ty-dong-188261203195846827.chn",
    "articles": [
+    {
+     "title": "Hơn 600 người sập bẫy “suất ngoại giao” nhà ở xã hội, mất trên 150 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hon-600-nguoi-sap-bay-suat-ngoai-giao-nha-o-xa-hoi-mat-tren-150-ty-dong-188261203195846827.chn",
+     "time": "03/12 20:39"
+    },
+    {
+     "title": "Môi giới bất động sản đi bán... lịch Tết",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/moi-gioi-bat-dong-san-di-ban-lich-tet-10026120319171334.htm",
+     "time": "03/12 20:39"
+    },
     {
      "title": "Thị trường bất động sản Hà Nội: Người mua thận trọng, giao dịch phân hóa",
      "source": "CafeF",
@@ -892,12 +916,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/giua-luc-thi-truong-than-trong-vi-sao-can-ho-trieu-usd-tai-tay-ho-tay-van-ghi-nhan-thanh-khoan-on-dinh-188261202143126545.chn",
      "time": "03/12 08:00"
-    },
-    {
-     "title": "Hai trường hợp chuyển sang đất ở không mất tiền sử dụng đất từ 1/7/2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hai-truong-hop-chuyen-sang-dat-o-khong-mat-tien-su-dung-dat-tu-1-7-2027-188261203065110208.chn",
-     "time": "03/12 07:11"
     },
     {
      "title": "4 bài học đầu tư bất động sản từ Warren Buffett",
@@ -1006,9 +1024,15 @@
    "status": "soi-noi",
    "heat": 4,
    "reason": "13 bài trong khung giờ, từ 6 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-toi-3-12-188261202234403265.chn",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/toi-312-gia-vang-bac-bat-ngo-tang-cao-20261203215044489.htm",
    "articles": [
+    {
+     "title": "Tối 3/12, giá vàng, bạc bất ngờ tăng cao",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/toi-312-gia-vang-bac-bat-ngo-tang-cao-20261203215044489.htm",
+     "time": "03/12 22:13"
+    },
     {
      "title": "Giá vàng miếng, vàng nhẫn trơn chiều tối 3/12",
      "source": "CafeF",
@@ -1068,12 +1092,6 @@
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/gia-vang-hom-nay-3122026-bat-tang-nhung-nguoi-mua-lo-ngay-45-trieu-dong-185261203075719926.htm",
      "time": "03/12 08:51"
-    },
-    {
-     "title": "Giá vàng hôm nay 3-12: Vàng thế giới tăng hơn 50 USD, SJC giảm 1,1 triệu sau 3 phiên",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-hom-nay-3-12-vang-the-gioi-tang-hon-50-usd-sjc-giam-11-trieu-sau-3-phien-100261203065507422.htm",
-     "time": "03/12 07:50"
     },
     {
      "title": "Giá vàng bật tăng trở lại dù USD lập đỉnh mới, SPDR Gold Trust bán ròng",
@@ -1163,15 +1181,15 @@
  "rss": {
   "window": [
    "2026-12-03T00:00:00+07:00",
-   "2026-12-03T20:22:48+07:00"
+   "2026-12-03T23:02:59+07:00"
   ],
   "sources": {
-   "CafeF": 72,
+   "CafeF": 76,
    "Tuổi Trẻ": 20,
    "Thanh Niên": 19,
    "VnEconomy": 17,
-   "Dân trí": 14,
-   "VietnamNet": 14,
+   "VietnamNet": 16,
+   "Dân trí": 15,
    "VnExpress": 12,
    "Vietstock": 8
   },
