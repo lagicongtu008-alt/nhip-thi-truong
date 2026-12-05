@@ -3,10 +3,10 @@
  "label": "Sáng 5/12/2026 (thứ Bảy)",
  "date": "2026-12-05",
  "session": "sang",
- "updatedAt": "2026-12-05T11:44:10+07:00",
+ "updatedAt": "2026-12-05T16:03:24+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 33 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 04/12 – 11:44 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 34 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 04/12 – 12:00 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -41,6 +41,18 @@
    }
   ],
   "articles": [
+   {
+    "title": "Ngân hàng liên tiếp cảnh báo nguy cơ mất tiền khi thanh toán online",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/ngan-hang-lien-tiep-canh-bao-nguy-co-mat-tien-khi-thanh-toan-online-100261205110749053.htm",
+    "time": "05/12 12:08"
+   },
+   {
+    "title": "Thẻ OCTO Preferred của CIMB được vinh danh thẻ tín dụng du lịch xuất sắc 2026",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/the-cua-cimb-duoc-vinh-danh-the-tin-dung-du-lich-xuat-sac-2026-2582166.html",
+    "time": "05/12 11:45"
+   },
    {
     "title": "Thẻ tín dụng OCTO Preferred của CIMB được vinh danh thẻ du lịch xuất sắc",
     "source": "Tuổi Trẻ",
@@ -168,12 +180,6 @@
     "time": "04/12 16:57"
    },
    {
-    "title": "VN-Index lấy lại sắc xanh, gần 2.000 tỉ đồng sang tay cổ phiếu một ngân hàng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-lay-lai-sac-xanh-gan-2000-ti-dong-sang-tay-co-phieu-mot-ngan-hang-100261204155759677.htm",
-    "time": "04/12 16:57"
-   },
-   {
     "title": "Ngày 4/12, gửi dưới 300 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
     "source": "CafeF",
     "url": "https://cafef.vn/ngay-4-12-gui-duoi-300-trieu-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261204165804376.chn",
@@ -242,7 +248,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 38 bài về chứng khoán từ 7 nguồn (12:00 04/12 – 11:44 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 37 bài về chứng khoán từ 7 nguồn (12:00 04/12 – 12:00 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -390,12 +396,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/hop-nhat-2-san-giao-dich-hose-va-hnx-se-ra-sao-188261204170313865.chn",
     "time": "04/12 17:02"
-   },
-   {
-    "title": "VN-Index lấy lại sắc xanh, gần 2.000 tỉ đồng sang tay cổ phiếu một ngân hàng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-lay-lai-sac-xanh-gan-2000-ti-dong-sang-tay-co-phieu-mot-ngan-hang-100261204155759677.htm",
-    "time": "04/12 16:57"
    },
    {
     "title": "Xổ số miền Nam phát hành thêm 1.760 tỉ đồng vé số Tết Đinh Mùi 2027",
@@ -749,10 +749,16 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 2 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/ba-cau-hoi-nha-dau-tu-can-tra-loi-truoc-khi-xuong-tien-bat-dong-san-dong-tien-cuoi-nam-188261205113050795.chn",
+   "reason": "11 bài trong khung giờ, từ 3 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/hai-phan-ba-du-an-bat-dong-san-tai-tp-hcm-da-giam-gia-5152351.html",
    "articles": [
+    {
+     "title": "Hai phần ba dự án bất động sản tại TP HCM đã giảm giá",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/hai-phan-ba-du-an-bat-dong-san-tai-tp-hcm-da-giam-gia-5152351.html",
+     "time": "05/12 11:47"
+    },
     {
      "title": "Ba câu hỏi nhà đầu tư cần trả lời trước khi xuống tiền bất động sản dòng tiền cuối năm",
      "source": "CafeF",
@@ -816,10 +822,62 @@
    ]
   },
   {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "7 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-manh-vi-co-phieu-ai-bi-ban-thao-gia-dau-tiep-tuc-di-xuong.htm",
+   "articles": [
+    {
+     "title": "Chứng khoán Mỹ giảm điểm mạnh vì cổ phiếu AI bị bán tháo, giá dầu tiếp tục đi xuống",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-manh-vi-co-phieu-ai-bi-ban-thao-gia-dau-tiep-tuc-di-xuong.htm",
+     "time": "05/12 10:05"
+    },
+    {
+     "title": "Đại gia dầu khí Mỹ Murphy Oil có bước tiến mới tại Việt Nam: Cảng đặc biệt giữa đại dương đón tàu 150.000 tấn",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dai-gia-dau-khi-my-murphy-oil-co-buoc-tien-moi-tai-viet-nam-cang-dac-biet-giua-dai-duong-don-tau-150000-tan-188261205065821662.chn",
+     "time": "05/12 08:06"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 5/12: Thế giới suy yếu, xăng trong nước về 18.000 đồng/lít",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-5-12-the-gioi-suy-yeu-xang-18-000-dong-lit-2582092.html",
+     "time": "05/12 08:02"
+    },
+    {
+     "title": "Thái Lan trợ giá đổi xe cũ để vực dậy xăng sinh học, giảm nhập khẩu dầu",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/thai-lan-tro-gia-doi-xe-cu-de-vuc-day-xang-sinh-hoc-giam-nhap-khau-dau-20261204195945787.htm",
+     "time": "05/12 06:00"
+    },
+    {
+     "title": "Xăng dầu nối dài đà giảm, giá hàng hóa vẫn neo cao",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/xang-dau-noi-dai-da-giam-gia-hang-hoa-van-neo-cao-10026120417050064.htm",
+     "time": "04/12 19:03"
+    },
+    {
+     "title": "Nhìn lại 7 kỳ giảm giá liên tiếp của xăng E10 RON95",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/dt360/nhin-lai-7-ky-giam-gia-lien-tiep-cua-xang-e10-ron95-20261203223902890.htm",
+     "time": "04/12 14:54"
+    },
+    {
+     "title": "Xăng giảm 7 phiên liên tiếp, bà nội trợ vẫn \"méo mặt\" với giá cả tăng cao",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/xang-giam-7-phien-lien-tiep-ba-noi-tro-van-meo-mat-voi-gia-ca-tang-cao-20261204113521333.htm",
+     "time": "04/12 14:30"
+    }
+   ]
+  },
+  {
    "name": "Tiêu dùng – bán lẻ",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 4 nguồn.",
+   "heat": 3,
+   "reason": "7 bài trong khung giờ, từ 4 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/sony-viet-nam-nganh-dien-tu-tieu-dung-co-du-dia-dai-han-5128012.html",
    "articles": [
@@ -842,34 +900,16 @@
      "time": "04/12 18:53"
     },
     {
-     "title": "Festival OCOP Việt Nam 2026 kéo dài giờ mua sắm đến 23h30 ngày 6-12",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/festival-ocop-viet-nam-2026-keo-dai-gio-mua-sam-den-23h30-ngay-6-12-10026120416071855.htm",
-     "time": "04/12 16:33"
-    },
-    {
      "title": "Chuyên gia bàn cách ứng dụng AI tăng lợi nhuận bán lẻ",
      "source": "VnExpress",
      "url": "https://vnexpress.net/chuyen-gia-ban-cach-ung-dung-ai-tang-loi-nhuan-ban-le-5152354.html",
      "time": "04/12 16:00"
     },
     {
-     "title": "Vĩnh Long đưa hơn 250 sản phẩm OCOP lên không gian mua sắm 3D",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/vinh-long-dua-hon-250-san-pham-ocop-len-khong-gian-mua-sam-3d-100261204143236545.htm",
-     "time": "04/12 15:57"
-    },
-    {
      "title": "Cổ phiếu bán lẻ thăng hoa, FRT tăng kịch trần",
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/co-phieu-ban-le-thang-hoa-frt-tang-kich-tran-20261204153408512.htm",
      "time": "04/12 15:38"
-    },
-    {
-     "title": "Cấm khuyến mãi vé số, đại lý kêu ế ẩm, người bán dạo vui",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/cam-khuyen-mai-ve-so-dai-ly-keu-e-am-nguoi-ban-dao-vui-100261204115256828.htm",
-     "time": "04/12 15:02"
     },
     {
      "title": "Kích cầu cuối năm, doanh nghiệp khuyến mãi tới 100%",
@@ -884,73 +924,21 @@
      "time": "04/12 12:08"
     }
    ]
-  },
-  {
-   "name": "Công nghệ – viễn thông",
-   "status": "soi-noi",
-   "heat": 3,
-   "reason": "7 bài trong khung giờ, từ 3 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/thuy-dien-ban-ve-day-manh-chuyen-doi-so-ung-dung-ai-trong-van-hanh-2581949.html",
-   "articles": [
-    {
-     "title": "Thủy điện Bản Vẽ đẩy mạnh chuyển đổi số, ứng dụng AI trong vận hành",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/thuy-dien-ban-ve-day-manh-chuyen-doi-so-ung-dung-ai-trong-van-hanh-2581949.html",
-     "time": "05/12 08:00"
-    },
-    {
-     "title": "Ngọc Bảo Tailor: Giữ nghề qua ba thế hệ, mở lối bằng công nghệ",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/ngoc-bao-tailor-giu-nghe-qua-ba-the-he-mo-loi-bang-cong-nghe-2581943.html",
-     "time": "04/12 18:00"
-    },
-    {
-     "title": "Tổng giám đốc FPT đề xuất Nhà nước trở thành khách hàng sử dụng chip Việt Nam",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tong-giam-doc-fpt-de-xuat-nha-nuoc-tro-thanh-khach-hang-su-dung-chip-viet-nam-188261204155704294.chn",
-     "time": "04/12 15:58"
-    },
-    {
-     "title": "Đón cơ hội bán dẫn tỉ USD, Việt Nam cần thêm nhiều nữ kỹ sư",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/don-co-hoi-ban-dan-ti-usd-viet-nam-can-them-nhieu-nu-ky-su-100261204110456805.htm",
-     "time": "04/12 15:49"
-    },
-    {
-     "title": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thanh-pho-giau-nhat-ca-nuoc-sap-co-cau-di-bo-gan-1000-ty-dong-lop-mat-cau-chi-day-3-cm-ung-dung-cong-nghe-nhat-ban-lan-dau-tien-xuat-hien-tai-viet-nam-188261204142725891.chn",
-     "time": "04/12 15:11"
-    },
-    {
-     "title": "Ông Trương Gia Bình tiếp Đại sứ Mỹ, mở rộng triển vọng hợp tác AI và bán dẫn",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ong-truong-gia-binh-tiep-dai-su-my-mo-rong-trien-vong-hop-tac-ai-va-ban-dan-188261204111931039.chn",
-     "time": "04/12 13:55"
-    },
-    {
-     "title": "SpaceX của tỷ phú Elon Musk muốn đưa Việt Nam trở thành trung tâm sản xuất thiết bị Starlink tại khu vực và trên thế giới",
-     "source": "CafeF",
-     "url": "https://cafef.vn/spacex-cua-ty-phu-elon-musk-muon-dua-viet-nam-tro-thanh-trung-tam-san-xuat-thiet-bi-starlink-tai-khu-vuc-va-tren-the-gioi-188261204134949279.chn",
-     "time": "04/12 13:48"
-    }
-   ]
   }
  ],
  "rss": {
   "window": [
    "2026-12-04T12:00:00+07:00",
-   "2026-12-05T11:44:10+07:00"
+   "2026-12-05T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 70,
-   "Tuổi Trẻ": 23,
+   "CafeF": 63,
+   "Tuổi Trẻ": 17,
    "Dân trí": 14,
    "Thanh Niên": 13,
-   "VietnamNet": 11,
+   "VietnamNet": 12,
    "VnEconomy": 11,
-   "VnExpress": 9,
+   "VnExpress": 10,
    "Vietstock": 6
   },
   "failed": []
