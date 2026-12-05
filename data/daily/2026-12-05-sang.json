@@ -3,10 +3,10 @@
  "label": "Sáng 5/12/2026 (thứ Bảy)",
  "date": "2026-12-05",
  "session": "sang",
- "updatedAt": "2026-12-05T16:03:24+07:00",
+ "updatedAt": "2026-12-05T19:17:43+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 34 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 04/12 – 12:00 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 33 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 04/12 – 12:00 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -162,12 +162,6 @@
     "time": "04/12 17:40"
    },
    {
-    "title": "SHS: Phát triển năng lực ngân hàng đầu tư, kiến tạo giá trị cho doanh nghiệp",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/shs-phat-trien-nang-luc-ngan-hang-dau-tu-kien-tao-gia-tri-cho-doanh-nghiep-100261204153051261.htm",
-    "time": "04/12 17:30"
-   },
-   {
     "title": "Nam A Bank cùng hệ sinh thái thúc đẩy hợp tác chiến lược Việt – Nhật, phát triển đa lĩnh vực",
     "source": "CafeF",
     "url": "https://cafef.vn/nam-a-bank-cung-he-sinh-thai-thuc-day-hop-tac-chien-luoc-viet-nhat-phat-trien-da-linh-vuc-188261204155809606.chn",
@@ -248,7 +242,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 37 bài về chứng khoán từ 7 nguồn (12:00 04/12 – 12:00 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 36 bài về chứng khoán từ 7 nguồn (12:00 04/12 – 12:00 05/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -378,12 +372,6 @@
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/chung-khoan-tuan-3011-04122026-thanh-khoan-am-dam-1636-1520970.htm",
     "time": "04/12 18:17"
-   },
-   {
-    "title": "Phân cổ phiếu niêm yết thành hai bảng từ ngày 28-12, tiêu chí nào để vào bảng chính?",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/phan-co-phieu-niem-yet-thanh-hai-bang-tu-ngay-28-12-tieu-chi-nao-de-vao-bang-chinh-100261204163648347.htm",
-    "time": "04/12 17:59"
    },
    {
     "title": "Một cổ phiếu ngân hàng thỏa thuận gần 1,926 tỷ phiên 04/12, mã khác tăng hơn 51% sau 8 phiên",
@@ -608,12 +596,6 @@
      "time": "04/12 20:08"
     },
     {
-     "title": "Trồng hoa dọc đường sắt Đà Lạt - Trại Mát, mở điểm check-in",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/trong-hoa-doc-duong-sat-da-lat-trai-mat-mo-diem-check-in-100261204165312266.htm",
-     "time": "04/12 17:50"
-    },
-    {
      "title": "Đề xuất chi hơn 11.370 tỷ đồng mở rộng quốc lộ 22 lên 10 làn xe, dành 6m ở giữa cho metro",
      "source": "CafeF",
      "url": "https://cafef.vn/de-xuat-chi-hon-11370-ty-dong-mo-rong-quoc-lo-22-len-10-lan-xe-danh-6m-o-giua-cho-metro-18826120416223301.chn",
@@ -636,6 +618,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/ha-noi-thong-nhat-dau-tu-duong-vanh-dai-45-theo-hinh-thuc-hop-dong-bt-188261204155255162.chn",
      "time": "04/12 16:30"
+    },
+    {
+     "title": "Liên danh Pháp - Hàn Quốc - Việt Nam được chỉ định thực hiện gói thầu quan trọng tại siêu dự án đường sắt tốc độ cao 350km/h đi qua 15 tỉnh thành, vốn đầu tư 67 tỷ USD",
+     "source": "CafeF",
+     "url": "https://cafef.vn/lien-danh-phap-han-quoc-viet-nam-duoc-chi-dinh-thuc-hien-goi-thau-quan-trong-tai-sieu-du-an-duong-sat-toc-do-cao-350km-h-di-qua-15-tinh-thanh-von-dau-tu-67-ty-usd-188261204160419416.chn",
+     "time": "04/12 16:08"
     }
    ]
   },
@@ -874,54 +862,54 @@
    ]
   },
   {
-   "name": "Tiêu dùng – bán lẻ",
+   "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 3,
    "reason": "7 bài trong khung giờ, từ 4 nguồn.",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/sony-viet-nam-nganh-dien-tu-tieu-dung-co-du-dia-dai-han-5128012.html",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/festival-ocop-doc-dao-tra-lam-tu-sau-va-ca-phe-giu-nguoi-tre-o-lai-que-huong-100261204142402637.htm",
    "articles": [
     {
-     "title": "Sony Việt Nam: 'Ngành điện tử tiêu dùng có dư địa dài hạn'",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/sony-viet-nam-nganh-dien-tu-tieu-dung-co-du-dia-dai-han-5128012.html",
-     "time": "05/12 08:00"
-    },
-    {
-     "title": "'Quét QR - Mở mùa mua sắm', người dân TP.HCM săn hàng khuyến mãi thả ga dịp cuối năm",
+     "title": "Festival OCOP: Độc đáo trà làm từ sâu và cà phê giữ người trẻ ở lại quê hương",
      "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/quet-qr-mo-mua-mua-sam-nguoi-dan-tphcm-san-hang-khuyen-mai-tha-ga-dip-cuoi-nam-100261204220153955.htm",
-     "time": "04/12 23:02"
+     "url": "https://tuoitre.vn/festival-ocop-doc-dao-tra-lam-tu-sau-va-ca-phe-giu-nguoi-tre-o-lai-que-huong-100261204142402637.htm",
+     "time": "05/12 10:44"
     },
     {
-     "title": "Người dân TP.HCM 'săn' ưu đãi mua sắm cuối năm ngay trên điện thoại",
+     "title": "Vườn cà phê sau thu hoạch: Chăm đúng lúc, trúng vụ sau",
      "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nguoi-dan-tphcm-san-uu-dai-mua-sam-cuoi-nam-ngay-tren-dien-thoai-10026120418484786.htm",
-     "time": "04/12 18:53"
+     "url": "https://tuoitre.vn/vuon-ca-phe-sau-thu-hoach-cham-dung-luc-trung-vu-sau-100261129193508228.htm",
+     "time": "05/12 08:42"
     },
     {
-     "title": "Chuyên gia bàn cách ứng dụng AI tăng lợi nhuận bán lẻ",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/chuyen-gia-ban-cach-ung-dung-ai-tang-loi-nhuan-ban-le-5152354.html",
-     "time": "04/12 16:00"
+     "title": "Bắc Ninh khai mạc Lễ hội trái cây, quảng bá nông sản vùng miền núi",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/bac-ninh-khai-mac-le-hoi-trai-cay-quang-ba-nong-san-mien-nui-2581883.html",
+     "time": "04/12 17:57"
     },
     {
-     "title": "Cổ phiếu bán lẻ thăng hoa, FRT tăng kịch trần",
+     "title": "Sôi động Lễ hội trái cây Bắc Ninh 2026, quảng bá nông sản miền núi",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/le-hoi-trai-cay-bac-ninh-2026-quang-ba-nong-san-mien-nui-2581922.html",
+     "time": "04/12 17:56"
+    },
+    {
+     "title": "Biến vỏ sầu riêng thành phân bón, doanh nghiệp nói giảm 30-60% chi phí phân thuốc",
      "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/co-phieu-ban-le-thang-hoa-frt-tang-kich-tran-20261204153408512.htm",
-     "time": "04/12 15:38"
+     "url": "https://dantri.com.vn/kinh-doanh/bien-vo-sau-rieng-thanh-phan-bon-doanh-nghiep-noi-giam-30-60-chi-phi-phan-thuoc-20261204162819162.htm",
+     "time": "04/12 16:41"
     },
     {
-     "title": "Kích cầu cuối năm, doanh nghiệp khuyến mãi tới 100%",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/kich-cau-cuoi-nam-doanh-nghiep-khuyen-mai-toi-100-5152027.html",
-     "time": "04/12 14:22"
+     "title": "Chủ tịch Intimex Group: Cà phê từng rớt giá còn 3.000 đồng/kg, nay giúp nông dân mua ô tô, xây biệt thự",
+     "source": "CafeF",
+     "url": "https://cafef.vn/chu-tich-intimex-group-ca-phe-tung-rot-gia-con-3000-dong-kg-nay-giup-nong-dan-mua-o-to-xay-biet-thu-188261204150946573.chn",
+     "time": "04/12 15:10"
     },
     {
-     "title": "Sức mua quá yếu, cổ phiếu tiếp tục điều chỉnh diện rộng",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/suc-mua-qua-yeu-co-phieu-tiep-tuc-dieu-chinh-dien-rong.htm",
-     "time": "04/12 12:08"
+     "title": "Cà phê Việt: Xuất khẩu hàng đầu nhưng \"đứng ngoài\" cuộc chơi định giá",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/ca-phe-viet-xuat-khau-hang-dau-nhung-dung-ngoai-cuoc-choi-dinh-gia-20261204125651283.htm",
+     "time": "04/12 13:52"
     }
    ]
   }
@@ -933,9 +921,9 @@
   ],
   "sources": {
    "CafeF": 63,
-   "Tuổi Trẻ": 17,
    "Dân trí": 14,
    "Thanh Niên": 13,
+   "Tuổi Trẻ": 12,
    "VietnamNet": 12,
    "VnEconomy": 11,
    "VnExpress": 10,
