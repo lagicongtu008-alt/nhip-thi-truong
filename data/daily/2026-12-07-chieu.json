@@ -3,12 +3,18 @@
  "label": "Chiều 7/12/2026 (thứ Hai)",
  "date": "2026-12-07",
  "session": "chieu",
- "updatedAt": "2026-12-07T02:16:08+07:00",
+ "updatedAt": "2026-12-07T04:28:16+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 07/12 – 02:16 07/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 07/12 – 04:28 07/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+    "impact": "trung-tinh",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html"
+   },
    {
     "title": "Cuộc đua gia nhập Trung tâm tài chính quốc tế: VNDIRECT gọi tên 3 ngân hàng có vị thế hưởng lợi nhất",
     "impact": "tich-cuc",
@@ -24,6 +30,12 @@
   ],
   "articles": [
    {
+    "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+    "time": "07/12 04:00"
+   },
+   {
     "title": "Cuộc đua gia nhập Trung tâm tài chính quốc tế: VNDIRECT gọi tên 3 ngân hàng có vị thế hưởng lợi nhất",
     "source": "CafeF",
     "url": "https://cafef.vn/cuoc-dua-gia-nhap-trung-tam-tai-chinh-quoc-te-vndirect-goi-ten-3-ngan-hang-co-vi-the-huong-loi-nhat-188261206165231647.chn",
@@ -38,7 +50,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 3 bài về chứng khoán từ 1 nguồn (00:00 07/12 – 02:16 07/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 5 bài về chứng khoán từ 2 nguồn (00:00 07/12 – 04:28 07/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -46,6 +58,18 @@
     "impact": "tich-cuc",
     "source": "CafeF",
     "url": "https://cafef.vn/loat-co-phieu-bat-dong-san-boc-hoi-hang-chuc-tu-dau-nam-maybank-chi-ra-3-dai-dien-ky-vong-phuc-hoi-trong-nam-2027-188261203171400355.chn"
+   },
+   {
+    "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+    "impact": "trung-tinh",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html"
+   },
+   {
+    "title": "Có nên bắt đáy cổ phiếu đã giảm 50%?",
+    "impact": "tieu-cuc",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/co-nen-bat-day-co-phieu-da-giam-50-5152403.html"
    },
    {
     "title": "\"Soi\" Google Maps, Pyn Elite Fund phát hiện điều thú vị về Bách Hóa Xanh",
@@ -61,6 +85,18 @@
    }
   ],
   "articles": [
+   {
+    "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+    "time": "07/12 04:00"
+   },
+   {
+    "title": "Có nên bắt đáy cổ phiếu đã giảm 50%?",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/co-nen-bat-day-co-phieu-da-giam-50-5152403.html",
+    "time": "07/12 02:53"
+   },
    {
     "title": "\"Soi\" Google Maps, Pyn Elite Fund phát hiện điều thú vị về Bách Hóa Xanh",
     "source": "CafeF",
@@ -128,6 +164,22 @@
    ]
   },
   {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+   "articles": [
+    {
+     "title": "Chuyên gia nghiêng về kịch bản giá vàng đi lên tuần này",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+     "time": "07/12 03:26"
+    }
+   ]
+  },
+  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 1,
@@ -149,22 +201,16 @@
    "heat": 1,
    "reason": "Chưa có bài trong khung giờ này.",
    "articles": []
-  },
-  {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
   }
  ],
  "rss": {
   "window": [
    "2026-12-07T00:00:00+07:00",
-   "2026-12-07T02:16:08+07:00"
+   "2026-12-07T04:28:16+07:00"
   ],
   "sources": {
-   "CafeF": 8
+   "CafeF": 8,
+   "VnExpress": 3
   },
   "failed": []
  }
