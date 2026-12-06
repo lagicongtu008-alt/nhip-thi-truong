@@ -3,7 +3,7 @@
  "label": "Sáng 6/12/2026 (Chủ nhật)",
  "date": "2026-12-06",
  "session": "sang",
- "updatedAt": "2026-12-06T15:51:34+07:00",
+ "updatedAt": "2026-12-06T19:15:20+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 20 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 05/12 – 12:00 06/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -379,7 +379,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "10 bài trong khung giờ, từ 5 nguồn.",
    "source": "VietnamNet",
    "url": "https://vietnamnet.vn/gia-vang-hom-nay-6-12-sjc-tang-3-trieu-dong-luong-trong-tuan-2582246.html",
    "articles": [
@@ -418,12 +418,6 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/cung-du-bao-gia-vang-2027-vi-sao-cac-ngan-hang-lech-nhau-hon-1000-usd-20261205233508097.htm",
      "time": "06/12 07:03"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn ngày 6/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Phú Quý",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-phu-quy-188261205235429401.chn",
-     "time": "06/12 03:15"
     },
     {
      "title": "Giá vàng miếng, vàng nhẫn trơn tối 5/12: Đảo chiều giảm ở một số doanh nghiệp",
@@ -614,7 +608,7 @@
    "2026-12-06T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 41,
+   "CafeF": 40,
    "Tuổi Trẻ": 13,
    "VnEconomy": 8,
    "Dân trí": 6,
