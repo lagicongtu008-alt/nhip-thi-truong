@@ -3,10 +3,10 @@
  "label": "Sáng 6/12/2026 (Chủ nhật)",
  "date": "2026-12-06",
  "session": "sang",
- "updatedAt": "2026-12-06T11:17:56+07:00",
+ "updatedAt": "2026-12-06T15:51:34+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 20 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 05/12 – 11:17 06/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 20 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 05/12 – 12:00 06/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -164,7 +164,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 15 bài về chứng khoán từ 3 nguồn (12:00 05/12 – 11:17 06/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 15 bài về chứng khoán từ 3 nguồn (12:00 05/12 – 12:00 06/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -294,6 +294,88 @@
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "12 bài trong khung giờ, từ 2 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/san-bay-ca-mau-bay-hieu-chuan-thanh-cong-du-kien-don-khach-tu-ngay-18-12-100261206112042597.htm",
+   "articles": [
+    {
+     "title": "Sân bay Cà Mau bay hiệu chuẩn thành công, dự kiến đón khách từ ngày 18-12",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/san-bay-ca-mau-bay-hieu-chuan-thanh-cong-du-kien-don-khach-tu-ngay-18-12-100261206112042597.htm",
+     "time": "06/12 11:46"
+    },
+    {
+     "title": "Hà Nội thí điểm điều chỉnh tổ chức giao thông Vành đai 3, tài xế cần lưu ý gì?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-vanh-dai-3-tai-xe-can-luu-y-gi-188261206104939749.chn",
+     "time": "06/12 11:00"
+    },
+    {
+     "title": "Quá nhanh: Đại lộ rộng gần gấp 3 lần đường băng sân bay, chạy xuyên siêu dự án 925.000 tỷ đồng của Vingroup, kết nối SVĐ 135.000 chỗ lớn nhất thế giới đã đạt 90%, thông tuyến ra 2 quốc lộ",
+     "source": "CafeF",
+     "url": "https://cafef.vn/qua-nhanh-dai-lo-rong-gan-gap-3-lan-duong-bang-san-bay-chay-xuyen-sieu-du-an-925000-ty-dong-cua-vingroup-ket-noi-svd-135000-cho-lon-nhat-the-gioi-da-dat-90-thong-tuyen-ra-2-quoc-lo-188261205080404613.chn",
+     "time": "06/12 00:01"
+    },
+    {
+     "title": "Thành phố giàu nhất Việt Nam muốn làm tuyến metro ngầm 23km, hơn 26.000 tỷ đi xuyên sân bay",
+     "source": "CafeF",
+     "url": "https://cafef.vn/thanh-pho-giau-nhat-viet-nam-muon-lam-tuyen-metro-ngam-23km-hon-26000-ty-di-xuyen-san-bay-188261205235755637.chn",
+     "time": "05/12 23:57"
+    },
+    {
+     "title": "Đoạn Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng dần thành hình",
+     "source": "CafeF",
+     "url": "https://cafef.vn/doan-vanh-dai-25-noi-vu-pham-ham-tran-duy-hung-dan-thanh-hinh-188261205224824642.chn",
+     "time": "05/12 23:18"
+    },
+    {
+     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
+     "time": "05/12 17:36"
+    },
+    {
+     "title": "Đường sắt mở bán thêm vé tàu Tết 2027, những chặng nào còn chỗ?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/duong-sat-mo-ban-them-ve-tau-tet-2027-nhung-chang-nao-con-cho-188261205164211594.chn",
+     "time": "05/12 17:32"
+    },
+    {
+     "title": "Ngắm toàn cảnh hướng tuyến metro dài 34km, nối Tham Lương đến giáp ranh Tây Ninh",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/ngam-toan-canh-huong-tuyen-metro-dai-34km-noi-tham-luong-den-giap-ranh-tay-ninh-100261205114612312.htm",
+     "time": "05/12 15:30"
+    },
+    {
+     "title": "Ngay tháng này, một tỉnh dự kiến thông xe cầu dây văng hàng trăm tỷ đồng, thay thế công trình đã khai thác gần 100 năm",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ngay-thang-nay-mot-tinh-du-kien-thong-xe-cau-day-vang-hang-tram-ty-dong-thay-the-cong-trinh-da-khai-thac-gan-100-nam-188261205135901473.chn",
+     "time": "05/12 14:30"
+    },
+    {
+     "title": "Cao tốc Hà Nội - Hải Phòng tăng phí với 3 nhóm xe từ đầu năm 2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cao-toc-ha-noi-hai-phong-tang-phi-voi-3-nhom-xe-tu-dau-nam-2027-188261205132910889.chn",
+     "time": "05/12 14:10"
+    },
+    {
+     "title": "Hà Nội: Từ 6/12, phương tiện không thể xuống Vành đai 3 tại nút giao Đỗ Mười - Tam Trinh",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-tu-6-12-phuong-tien-khong-the-xuong-vanh-dai-3-tai-nut-giao-do-muoi-tam-trinh-188261205124944363.chn",
+     "time": "05/12 13:21"
+    },
+    {
+     "title": "Chậm thu hồi vốn tạm ứng đầu tư công, Quảng Ngãi yêu cầu làm rõ trách nhiệm",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/cham-thu-hoi-von-tam-ung-dau-tu-cong-quang-ngai-yeu-cau-lam-ro-trach-nhiem-100261205110848209.htm",
+     "time": "05/12 12:35"
+    }
+   ]
+  },
+  {
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
@@ -366,82 +448,6 @@
      "source": "VietnamNet",
      "url": "https://vietnamnet.vn/gia-vang-the-gioi-tang-vot-sjc-len-138-trieu-dong-2582118.html",
      "time": "05/12 13:12"
-    }
-   ]
-  },
-  {
-   "name": "Xây dựng – hạ tầng",
-   "status": "soi-noi",
-   "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 2 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-vanh-dai-3-tai-xe-can-luu-y-gi-188261206104939749.chn",
-   "articles": [
-    {
-     "title": "Hà Nội thí điểm điều chỉnh tổ chức giao thông Vành đai 3, tài xế cần lưu ý gì?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-vanh-dai-3-tai-xe-can-luu-y-gi-188261206104939749.chn",
-     "time": "06/12 11:00"
-    },
-    {
-     "title": "Quá nhanh: Đại lộ rộng gần gấp 3 lần đường băng sân bay, chạy xuyên siêu dự án 925.000 tỷ đồng của Vingroup, kết nối SVĐ 135.000 chỗ lớn nhất thế giới đã đạt 90%, thông tuyến ra 2 quốc lộ",
-     "source": "CafeF",
-     "url": "https://cafef.vn/qua-nhanh-dai-lo-rong-gan-gap-3-lan-duong-bang-san-bay-chay-xuyen-sieu-du-an-925000-ty-dong-cua-vingroup-ket-noi-svd-135000-cho-lon-nhat-the-gioi-da-dat-90-thong-tuyen-ra-2-quoc-lo-188261205080404613.chn",
-     "time": "06/12 00:01"
-    },
-    {
-     "title": "Thành phố giàu nhất Việt Nam muốn làm tuyến metro ngầm 23km, hơn 26.000 tỷ đi xuyên sân bay",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thanh-pho-giau-nhat-viet-nam-muon-lam-tuyen-metro-ngam-23km-hon-26000-ty-di-xuyen-san-bay-188261205235755637.chn",
-     "time": "05/12 23:57"
-    },
-    {
-     "title": "Đoạn Vành đai 2,5 nối Vũ Phạm Hàm - Trần Duy Hưng dần thành hình",
-     "source": "CafeF",
-     "url": "https://cafef.vn/doan-vanh-dai-25-noi-vu-pham-ham-tran-duy-hung-dan-thanh-hinh-188261205224824642.chn",
-     "time": "05/12 23:18"
-    },
-    {
-     "title": "Nữ giáo sư vừa nhận giải thưởng 500.000 USD của VinFuture: Sở hữu công trình nghiên cứu có thể phục vụ cùng lúc 3 ngành công nghiệp tương lai",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nu-giao-su-vua-nhan-giai-thuong-500000-usd-cua-vinfuture-so-huu-cong-trinh-nghien-cuu-co-the-phuc-vu-cung-luc-3-nganh-cong-nghiep-tuong-lai-188261205173540279.chn",
-     "time": "05/12 17:36"
-    },
-    {
-     "title": "Đường sắt mở bán thêm vé tàu Tết 2027, những chặng nào còn chỗ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/duong-sat-mo-ban-them-ve-tau-tet-2027-nhung-chang-nao-con-cho-188261205164211594.chn",
-     "time": "05/12 17:32"
-    },
-    {
-     "title": "Ngắm toàn cảnh hướng tuyến metro dài 34km, nối Tham Lương đến giáp ranh Tây Ninh",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/ngam-toan-canh-huong-tuyen-metro-dai-34km-noi-tham-luong-den-giap-ranh-tay-ninh-100261205114612312.htm",
-     "time": "05/12 15:30"
-    },
-    {
-     "title": "Ngay tháng này, một tỉnh dự kiến thông xe cầu dây văng hàng trăm tỷ đồng, thay thế công trình đã khai thác gần 100 năm",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ngay-thang-nay-mot-tinh-du-kien-thong-xe-cau-day-vang-hang-tram-ty-dong-thay-the-cong-trinh-da-khai-thac-gan-100-nam-188261205135901473.chn",
-     "time": "05/12 14:30"
-    },
-    {
-     "title": "Cao tốc Hà Nội - Hải Phòng tăng phí với 3 nhóm xe từ đầu năm 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cao-toc-ha-noi-hai-phong-tang-phi-voi-3-nhom-xe-tu-dau-nam-2027-188261205132910889.chn",
-     "time": "05/12 14:10"
-    },
-    {
-     "title": "Hà Nội: Từ 6/12, phương tiện không thể xuống Vành đai 3 tại nút giao Đỗ Mười - Tam Trinh",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-tu-6-12-phuong-tien-khong-the-xuong-vanh-dai-3-tai-nut-giao-do-muoi-tam-trinh-188261205124944363.chn",
-     "time": "05/12 13:21"
-    },
-    {
-     "title": "Chậm thu hồi vốn tạm ứng đầu tư công, Quảng Ngãi yêu cầu làm rõ trách nhiệm",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/cham-thu-hoi-von-tam-ung-dau-tu-cong-quang-ngai-yeu-cau-lam-ro-trach-nhiem-100261205110848209.htm",
-     "time": "05/12 12:35"
     }
    ]
   },
@@ -558,11 +564,17 @@
   {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
-   "heat": 2,
-   "reason": "4 bài trong khung giờ, từ 3 nguồn.",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/doanh-nghiep-viet-co-the-tham-gia-vao-chuoi-cong-nghe-ve-tinh-toan-cau-nho-spacex-185261206091918931.htm",
+   "heat": 3,
+   "reason": "6 bài trong khung giờ, từ 4 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/ha-noi-chinh-thuc-co-trung-tam-doi-moi-sang-tao-muc-tieu-uom-tao-200-startup-goi-von-tren-500-ty-dong-188261206104719419.chn",
    "articles": [
+    {
+     "title": "Hà Nội chính thức có trung tâm đổi mới sáng tạo, mục tiêu ươm tạo 200 startup, gọi vốn trên 500 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-chinh-thuc-co-trung-tam-doi-moi-sang-tao-muc-tieu-uom-tao-200-startup-goi-von-tren-500-ty-dong-188261206104719419.chn",
+     "time": "06/12 11:47"
+    },
     {
      "title": "Doanh nghiệp Việt có thể tham gia vào chuỗi công nghệ vệ tinh toàn cầu nhờ SpaceX",
      "source": "Thanh Niên",
@@ -570,10 +582,16 @@
      "time": "06/12 10:56"
     },
     {
-     "title": "KNIC Nam Long Thành đầu tư 3,85 tỉ USD vào công nghiệp công nghệ cao",
+     "title": "KNIC Nam Long Thành thu hút 3,85 tỉ USD trong công nghiệp công nghệ cao",
      "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/knic-nam-long-thanh-dau-tu-385-ti-usd-vao-cong-nghiep-cong-nghe-cao-185261206105038684.htm",
+     "url": "https://thanhnien.vn/knic-nam-long-thanh-thu-hut-385-ti-usd-trong-cong-nghiep-cong-nghe-cao-185261206105038684.htm",
      "time": "06/12 10:35"
+    },
+    {
+     "title": "Jensen Huang: Chính quyền ông Trump từng muốn 50% tiền bán chip cho Trung Quốc",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/jensen-huang-chinh-quyen-ong-trump-tung-muon-50-tien-ban-chip-cho-trung-quoc-5152892.html",
+     "time": "06/12 10:33"
     },
     {
      "title": "Thanh khoản khớp lệnh tuần qua tụt về mức 9.000 đồng/phiên, ngân hàng và công nghệ thông tin vẫn hút tiền",
@@ -593,16 +611,16 @@
  "rss": {
   "window": [
    "2026-12-05T12:00:00+07:00",
-   "2026-12-06T11:17:56+07:00"
+   "2026-12-06T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 40,
-   "Tuổi Trẻ": 12,
+   "CafeF": 41,
+   "Tuổi Trẻ": 13,
    "VnEconomy": 8,
-   "Dân trí": 5,
+   "Dân trí": 6,
    "Thanh Niên": 5,
    "VietnamNet": 5,
-   "VnExpress": 3,
+   "VnExpress": 4,
    "Vietstock": 2
   },
   "failed": []
