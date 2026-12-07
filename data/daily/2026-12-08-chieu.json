@@ -1,0 +1,218 @@
+{
+ "key": "2026-12-08-chieu",
+ "label": "Chiều 8/12/2026 (thứ Ba)",
+ "date": "2026-12-08",
+ "session": "chieu",
+ "updatedAt": "2026-12-08T06:15:18+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 5 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 08/12 – 06:15 08/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
+    "impact": "tich-cuc",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html"
+   },
+   {
+    "title": "Diễn biến đáng chú ý về lợi nhuận ngân hàng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dien-bien-dang-chu-y-ve-loi-nhuan-ngan-hang-18826120722243632.chn"
+   },
+   {
+    "title": "Ngày 8/12, gửi dưới 300 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngay-8-12-gui-duoi-300-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207223049063.chn"
+   },
+   {
+    "title": "Người dân bớt để tiền trong tài khoản thanh toán",
+    "impact": "trung-tinh",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html"
+   },
+   {
+    "title": "Vốn hóa Vinhomes mất trong vài tháng bằng 4 ngân hàng cộng lại",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/von-hoa-vinhomes-mat-trong-vai-thang-bang-4-ngan-hang-cong-lai-188261207234841991.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Ngày 8/12, gửi dưới 300 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngay-8-12-gui-duoi-300-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207223049063.chn",
+    "time": "08/12 06:00"
+   },
+   {
+    "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
+    "time": "08/12 05:59"
+   },
+   {
+    "title": "Người dân bớt để tiền trong tài khoản thanh toán",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
+    "time": "08/12 05:51"
+   },
+   {
+    "title": "Diễn biến đáng chú ý về lợi nhuận ngân hàng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dien-bien-dang-chu-y-ve-loi-nhuan-ngan-hang-18826120722243632.chn",
+    "time": "08/12 00:23"
+   },
+   {
+    "title": "Vốn hóa Vinhomes mất trong vài tháng bằng 4 ngân hàng cộng lại",
+    "source": "CafeF",
+    "url": "https://cafef.vn/von-hoa-vinhomes-mat-trong-vai-thang-bang-4-ngan-hang-cong-lai-188261207234841991.chn",
+    "time": "08/12 00:07"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 3 bài về chứng khoán từ 1 nguồn (00:00 08/12 – 06:15 08/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "48 tiếng nữa, chứng khoán Việt Nam đón một thông tin cực quan trọng",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/48-tieng-nua-chung-khoan-viet-nam-don-mot-thong-tin-cuc-quan-trong-18826120712353749.chn"
+   },
+   {
+    "title": "Xuất hiện tín hiệu đảo chiều, chuyên gia gọi tên 5 nhóm cổ phiếu được kỳ vọng \"dẫn sóng\"",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/xuat-hien-tin-hieu-dao-chieu-chuyen-gia-goi-ten-5-nhom-co-phieu-duoc-ky-vong-dan-song-188261207141012295.chn"
+   },
+   {
+    "title": "Vốn hóa Vinhomes mất trong vài tháng bằng 4 ngân hàng cộng lại",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/von-hoa-vinhomes-mat-trong-vai-thang-bang-4-ngan-hang-cong-lai-188261207234841991.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Vốn hóa Vinhomes mất trong vài tháng bằng 4 ngân hàng cộng lại",
+    "source": "CafeF",
+    "url": "https://cafef.vn/von-hoa-vinhomes-mat-trong-vai-thang-bang-4-ngan-hang-cong-lai-188261207234841991.chn",
+    "time": "08/12 00:07"
+   },
+   {
+    "title": "Xuất hiện tín hiệu đảo chiều, chuyên gia gọi tên 5 nhóm cổ phiếu được kỳ vọng \"dẫn sóng\"",
+    "source": "CafeF",
+    "url": "https://cafef.vn/xuat-hien-tin-hieu-dao-chieu-chuyen-gia-goi-ten-5-nhom-co-phieu-duoc-ky-vong-dan-song-188261207141012295.chn",
+    "time": "08/12 00:03"
+   },
+   {
+    "title": "48 tiếng nữa, chứng khoán Việt Nam đón một thông tin cực quan trọng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/48-tieng-nua-chung-khoan-viet-nam-don-mot-thong-tin-cuc-quan-trong-18826120712353749.chn",
+    "time": "08/12 00:01"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 2,
+   "reason": "3 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/khoi-mai-thep-nang-18500-tan-gap-18-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-78-ty-usd-tai-san-bay-rong-gap-22-lan-noi-bai-188261207160143378.chn",
+   "articles": [
+    {
+     "title": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài",
+     "source": "CafeF",
+     "url": "https://cafef.vn/khoi-mai-thep-nang-18500-tan-gap-18-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-78-ty-usd-tai-san-bay-rong-gap-22-lan-noi-bai-188261207160143378.chn",
+     "time": "08/12 05:39"
+    },
+    {
+     "title": "Không có đường thủy, đường sắt, sân bay, muốn đến chỉ có thể đi đường bộ, tỉnh miền núi phía Bắc được đề xuất xây cảng hàng không quốc tế trước 2030: Rộng 500ha, công suất 2 triệu khách/năm vào 2050",
+     "source": "CafeF",
+     "url": "https://cafef.vn/khong-co-duong-thuy-duong-sat-san-bay-muon-den-chi-co-the-di-duong-bo-tinh-mien-nui-phia-bac-duoc-de-xuat-xay-cang-hang-khong-quoc-te-truoc-2030-rong-500ha-cong-suat-2-trieu-khach-nam-vao-2050-18826120723173365.chn",
+     "time": "08/12 00:10"
+    },
+    {
+     "title": "Việt Nam sẽ có thêm sân bay quốc tế tại tỉnh biên giới giáp Trung Quốc, quy mô 500ha, đón 2 triệu khách mỗi năm",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-se-co-them-san-bay-quoc-te-tai-tinh-bien-gioi-giap-trung-quoc-quy-mo-500ha-don-2-trieu-khach-moi-nam-188261207222715261.chn",
+     "time": "08/12 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261208055613764.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 8/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261208055613764.chn",
+     "time": "08/12 05:56"
+    }
+   ]
+  },
+  {
+   "name": "Nông sản – thực phẩm",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/chu-quan-ca-phe-ha-noi-tang-toc-mo-quan-kinh-doanh-dip-cuoi-nam-2582442.html",
+   "articles": [
+    {
+     "title": "Chủ quán cà phê Hà Nội tăng tốc mở thêm quán kinh doanh dịp cuối năm",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/chu-quan-ca-phe-ha-noi-tang-toc-mo-quan-kinh-doanh-dip-cuoi-nam-2582442.html",
+     "time": "08/12 05:30"
+    }
+   ]
+  },
+  {
+   "name": "Hàng không – logistics",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/tu-giac-mo-hang-hang-khong-rieng-cua-ong-tran-trong-kien-den-he-sinh-thai-san-bay-cua-gia-dinh-ty-phu-ho-hung-anh-188261207232605334.chn",
+   "articles": [
+    {
+     "title": "Từ giấc mơ hãng hàng không riêng của ông Trần Trọng Kiên đến hệ sinh thái sân bay của gia đình tỷ phú Hồ Hùng Anh",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tu-giac-mo-hang-hang-khong-rieng-cua-ong-tran-trong-kien-den-he-sinh-thai-san-bay-cua-gia-dinh-ty-phu-ho-hung-anh-188261207232605334.chn",
+     "time": "08/12 00:01"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-08T00:00:00+07:00",
+   "2026-12-08T06:15:18+07:00"
+  ],
+  "sources": {
+   "CafeF": 10,
+   "VnExpress": 2,
+   "VietnamNet": 1
+  },
+  "failed": []
+ }
+}
