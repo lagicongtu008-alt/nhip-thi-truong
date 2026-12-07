@@ -3,10 +3,10 @@
  "label": "Sáng 7/12/2026 (thứ Hai)",
  "date": "2026-12-07",
  "session": "sang",
- "updatedAt": "2026-12-07T16:50:40+07:00",
+ "updatedAt": "2026-12-07T20:52:33+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 25 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 06/12 – 12:00 07/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 23 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 06/12 – 12:00 07/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -148,18 +148,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/cuoc-dua-gia-nhap-trung-tam-tai-chinh-quoc-te-vndirect-goi-ten-3-ngan-hang-co-vi-the-huong-loi-nhat-188261206165231647.chn",
     "time": "07/12 00:01"
-   },
-   {
-    "title": "Giá USD ngân hàng giảm mạnh sau khi lập đỉnh",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/gia-usd-ngan-hang-giam-manh-sau-khi-lap-dinh-100261206213201004.htm",
-    "time": "06/12 21:46"
-   },
-   {
-    "title": "Lãi dịch vụ tại một số ngân hàng tăng hàng trăm %, tiền đến từ đâu?",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/lai-dich-vu-tai-mot-so-ngan-hang-tang-hang-tram-tien-den-tu-dau-10026120618462063.htm",
-    "time": "06/12 19:10"
    },
    {
     "title": "Ngân hàng giảm chỉ tiêu lợi nhuận để hạ lãi suất cho vay thế nào?",
@@ -536,18 +524,6 @@
      "time": "07/12 08:00"
     },
     {
-     "title": "\"Giấy phép thi công\" - Khơi thông thể chế",
-     "source": "CafeF",
-     "url": "https://cafef.vn/giay-phep-thi-cong-khoi-thong-the-che-188261206232852344.chn",
-     "time": "07/12 07:09"
-    },
-    {
-     "title": "3 trong 5 tuyến metro gần 900.000 tỷ đồng được ông Phạm Nhật Vượng đặt hơn 100 dây chuyền TBM để thi công vừa có diễn biến mới",
-     "source": "CafeF",
-     "url": "https://cafef.vn/3-trong-5-tuyen-metro-gan-900000-ty-dong-duoc-ong-pham-nhat-vuong-dat-hon-100-day-chuyen-tbm-de-thi-cong-vua-co-dien-bien-moi-188261206164748305.chn",
-     "time": "07/12 00:05"
-    },
-    {
      "title": "Việt Nam thả hơn 16.000 khối bê tông nặng tới 21 tấn xuống biển, công trình đặc biệt cao 30 m đã thành hình",
      "source": "CafeF",
      "url": "https://cafef.vn/viet-nam-tha-hon-16000-khoi-be-tong-nang-toi-21-tan-xuong-bien-cong-trinh-dac-biet-cao-30-m-da-thanh-hinh-188261206213917674.chn",
@@ -558,12 +534,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/nha-thau-gan-70-nam-tuoi-tung-xay-nha-quoc-hoi-va-san-bay-long-thanh-co-chu-tich-moi-sn-1977-188261204142430652.chn",
      "time": "06/12 21:44"
-    },
-    {
-     "title": "5 tuyến metro gần 35 tỷ USD do Vingroup của tỷ phú Phạm Nhật Vượng thực hiện có diễn biến quan trọng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/5-tuyen-metro-gan-35-ty-usd-do-vingroup-cua-ty-phu-pham-nhat-vuong-thuc-hien-co-dien-bien-quan-trong-188261206141441971.chn",
-     "time": "06/12 20:34"
     },
     {
      "title": "Việt Nam đặt mục tiêu khởi công cây cầu 2 tầng, tổng vốn trên 26.000 tỷ đồng, kết cấu 5 nhịp vòm thép uốn lượn trong vài tháng tháng tới",
@@ -582,6 +552,24 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/tau-cao-toc-400-kmh-cua-trung-quoc-sap-cho-khach-nhanh-hon-nhung-khong-ton-them-dien-20261206160020684.htm",
      "time": "06/12 16:59"
+    },
+    {
+     "title": "Tòa tháp biểu tượng của TP.HCM cắm cọc sâu tới 90 m để đỡ 123.680 tấn trên nền đất yếu: Móng bè dày 4 m, 4 tầng hầm đào từ trên xuống giúp rút ngắn ít nhất 1 năm thi công",
+     "source": "CafeF",
+     "url": "https://cafef.vn/toa-thap-bieu-tuong-cua-tphcm-cam-coc-sau-toi-90-m-de-do-123680-tan-tren-nen-dat-yeu-mong-be-day-4-m-4-tang-ham-dao-tu-tren-xuong-giup-rut-ngan-it-nhat-1-nam-thi-cong-188261206153526663.chn",
+     "time": "06/12 15:34"
+    },
+    {
+     "title": "Sửa đổi điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sua-doi-dieu-kien-thuc-hien-viec-thu-phi-su-dung-duong-bo-cao-toc-188261206150510753.chn",
+     "time": "06/12 15:25"
+    },
+    {
+     "title": "Hơn 66.800 trường hợp bị phạt nguội trên cao tốc chưa đến giải quyết",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hon-66800-truong-hop-bi-phat-nguoi-tren-cao-toc-chua-den-giai-quyet-188261206105621814.chn",
+     "time": "06/12 15:15"
     }
    ]
   },
@@ -676,8 +664,8 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 3 nguồn.",
+   "heat": 3,
+   "reason": "9 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/vietinbank-dau-gia-loat-lo-dat-tai-tp-hcm-cua-mot-cong-ty-bat-dong-san-18826120711512087.chn",
    "articles": [
@@ -722,12 +710,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/tren-dinh-o-quy-ho-noi-duoc-vi-nhu-cong-troi-sa-pa-xuat-hien-du-an-bat-dong-san-gan-30ha-cua-nha-sang-lap-ecopark-188261207082114701.chn",
      "time": "07/12 08:15"
-    },
-    {
-     "title": "Vàng liên tục lao dốc, nhiều nhà đầu tư quay lại săn bất động sản",
-     "source": "CafeF",
-     "url": "https://cafef.vn/vang-lien-tuc-lao-doc-nhieu-nha-dau-tu-quay-lai-san-bat-dong-san-188261207065311462.chn",
-     "time": "07/12 07:30"
     },
     {
      "title": "Loạt cổ phiếu bất động sản \"bốc hơi\" hàng chục % từ đầu năm, Maybank chỉ ra 3 đại diện kỳ vọng phục hồi trong năm 2027",
@@ -812,12 +794,12 @@
    "2026-12-07T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 62,
+   "CafeF": 58,
    "Dân trí": 12,
    "VnExpress": 8,
-   "Tuổi Trẻ": 7,
    "Vietstock": 7,
    "Thanh Niên": 5,
+   "Tuổi Trẻ": 5,
    "VnEconomy": 5,
    "VietnamNet": 4
   },
