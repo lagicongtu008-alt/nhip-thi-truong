@@ -3,7 +3,7 @@
  "label": "Sáng 8/12/2026 (thứ Ba)",
  "date": "2026-12-08",
  "session": "sang",
- "updatedAt": "2026-12-08T15:35:08+07:00",
+ "updatedAt": "2026-12-08T18:51:56+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 41 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 07/12 – 12:00 08/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -800,16 +800,16 @@
      "time": "07/12 17:30"
     },
     {
-     "title": "Hà Nội: Thi công mở rộng đường dưới gầm cầu cạn Vành đai 3",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-thi-cong-mo-rong-duong-duoi-gam-cau-can-vanh-dai-3-188261207160306385.chn",
-     "time": "07/12 17:02"
-    },
-    {
      "title": "Doanh nghiệp Nhật muốn hợp tác làm metro, TOD ở Việt Nam",
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/doanh-nghiep-nhat-muon-hop-tac-lam-metro-tod-o-viet-nam-18526120716262598.htm",
      "time": "07/12 16:59"
+    },
+    {
+     "title": "EVNHCMC gắn biển công trình Cải tạo lưới điện 110 kV khu vực Hiệp Phước",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/evnhcmc-gan-bien-cong-trinh-cai-tao-luoi-dien-110-kv-khu-vuc-hiep-phuoc-185261207170401465.htm",
+     "time": "07/12 16:56"
     }
    ]
   },
@@ -817,7 +817,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "18 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/ha-noi-tao-co-che-phat-trien-cac-khu-do-thi-da-muc-tieu-188261208110516039.chn",
    "articles": [
@@ -912,34 +912,22 @@
      "time": "07/12 19:43"
     },
     {
-     "title": "Hưng Yên lấy ý kiến điều chỉnh Khu đô thị Ecopark gần 500ha: Dịch chuyển đường vành đai, bổ sung không gian ngầm",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hung-yen-lay-y-kien-dieu-chinh-khu-do-thi-ecopark-gan-500ha-dich-chuyen-duong-vanh-dai-bo-sung-khong-gian-ngam-188261207155210201.chn",
-     "time": "07/12 18:51"
-    },
-    {
-     "title": "Căn hộ ven biển Sun Group tại Đà Nẵng hút 1369 lượt đặt chỗ ngày ra mắt",
-     "source": "CafeF",
-     "url": "https://cafef.vn/can-ho-ven-bien-sun-group-tai-da-nang-hut-1369-luot-dat-cho-ngay-ra-mat-188261207172621793.chn",
-     "time": "07/12 17:30"
-    },
-    {
      "title": "Sun PhuQuoc Airways mở đợt tuyển dụng mới, lương từ 25 triệu đồng/tháng, phúc lợi tặng căn hộ sau 7 năm cống hiến",
      "source": "CafeF",
      "url": "https://cafef.vn/sun-phuquoc-airways-mo-dot-tuyen-dung-moi-luong-tu-25-trieu-dong-thang-phuc-loi-tang-can-ho-sau-7-nam-cong-hien-188261207144151328.chn",
      "time": "07/12 15:01"
     },
     {
-     "title": "Giá nhà ở xây mới tại Tokyo, Nhật Bản lần đầu tiên vượt mốc 100 triệu yen",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-nha-o-xay-moi-tai-tokyo-nhat-ban-lan-dau-tien-vuot-moc-100-trieu-yen-100261207145405877.htm",
-     "time": "07/12 14:59"
-    },
-    {
      "title": "Đại gia bất động sản Malaysia thu hơn 43.000 tỷ đồng doanh số tại Việt Nam sau 3 năm, chuẩn bị tung thêm 4 dự án ở 3 thành phố lớn",
      "source": "CafeF",
      "url": "https://cafef.vn/ong-lon-malaysia-sap-tung-4-du-an-tai-viet-nam-188261207093022084.chn",
      "time": "07/12 14:00"
+    },
+    {
+     "title": "Nhân viên môi giới bất động sản được giao KPI bán... lịch Tết, Cen Land đang làm ăn ra sao?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nhan-vien-moi-gioi-bat-dong-san-duoc-giao-kpi-ban-lich-tet-cen-land-dang-lam-an-ra-sao-188261207122909344.chn",
+     "time": "07/12 13:00"
     }
    ]
   },
@@ -1044,74 +1032,10 @@
    ]
   },
   {
-   "name": "Nông sản – thực phẩm",
-   "status": "soi-noi",
-   "heat": 3,
-   "reason": "9 bài trong khung giờ, từ 4 nguồn.",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/gia-ca-dau-ngay-sau-rieng-nghich-vu-tang-gia-rau-bi-nu-80000-dong-kg-100261208095217404.htm",
-   "articles": [
-    {
-     "title": "Giá cả đầu ngày: Sầu riêng nghịch vụ tăng giá, rau bí nụ 80.000 đồng/kg",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-ca-dau-ngay-sau-rieng-nghich-vu-tang-gia-rau-bi-nu-80000-dong-kg-100261208095217404.htm",
-     "time": "08/12 10:06"
-    },
-    {
-     "title": "Trái cây Trung Quốc \"phủ sóng\" từ chợ đầu mối đến kệ hàng cao cấp",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/trai-cay-trung-quoc-phu-song-tu-cho-dau-moi-den-ke-hang-cao-cap-20261207231827840.htm",
-     "time": "08/12 06:46"
-    },
-    {
-     "title": "EUDR sắp áp dụng: Cà phê, gỗ Việt chuẩn bị gì để không bị \"làm khó\"?",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/eudr-sap-ap-dung-ca-phe-go-viet-chuan-bi-gi-de-khong-bi-lam-kho-20261207222951908.htm",
-     "time": "08/12 06:07"
-    },
-    {
-     "title": "Chủ quán cà phê Hà Nội tăng tốc mở thêm quán kinh doanh dịp cuối năm",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/chu-quan-ca-phe-ha-noi-tang-toc-mo-quan-kinh-doanh-dip-cuoi-nam-2582442.html",
-     "time": "08/12 05:30"
-    },
-    {
-     "title": "Ngân hàng Nhà nước kết luận thanh tra Thủy sản Minh Phú Hậu Giang",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/cong-bo-ket-luan-thanh-tra-thuy-san-minh-phu-hau-giang-2582939.html",
-     "time": "07/12 22:55"
-    },
-    {
-     "title": "Báo Tuổi Trẻ mang workshop nâng giá trị cà phê Robusta đến Lâm Đồng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/bao-tuoi-tre-mang-workshop-nang-gia-tri-ca-phe-robusta-den-lam-dong-100261207171902943.htm",
-     "time": "07/12 18:52"
-    },
-    {
-     "title": "Chủ tịch FPT Trương Gia Bình: Đừng nhầm lẫn, bán cà phê, bán phở thì không thể gọi là khởi nghiệp",
-     "source": "CafeF",
-     "url": "https://cafef.vn/chu-tich-fpt-truong-gia-binh-dung-nham-lan-ban-ca-phe-ban-pho-thi-khong-the-goi-la-khoi-nghiep-188261207161358769.chn",
-     "time": "07/12 18:00"
-    },
-    {
-     "title": "Robusta trong tuần: Không qua nổi mốc 74.000 đồng/kg và chu kỳ mới của ngành cà phê",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/robusta-trong-tuan-khong-qua-noi-moc-74000-dong-kg-va-chu-ky-moi-cua-nganh-ca-phe-100261207083100154.htm",
-     "time": "07/12 15:01"
-    },
-    {
-     "title": "Thủ tướng Cộng hòa Czech chọn trải nghiệm Thiền Cà Phê trong chuyến thăm chính thức Việt Nam",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thu-tuong-cong-hoa-czech-chon-trai-nghiem-thien-ca-phe-trong-chuyen-tham-chinh-thuc-viet-nam-188261207132940495.chn",
-     "time": "07/12 13:30"
-    }
-   ]
-  },
-  {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "7 bài trong khung giờ, từ 4 nguồn.",
    "source": "VnEconomy",
    "url": "https://vneconomy.vn/chung-khoan-my-giam-manh-vi-co-phieu-cong-nghe-tiep-tuc-bi-ban-thao-gia-dau-truot-gan-2.htm",
    "articles": [
@@ -1152,16 +1076,62 @@
      "time": "07/12 15:39"
     },
     {
-     "title": "Hiến kế phát triển TP.HCM: Gieo vốn cho công nghệ, tạo đà tăng trưởng hai con số",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-gieo-von-cho-cong-nghe-tao-da-tang-truong-hai-con-so-100261207145146264.htm",
-     "time": "07/12 14:55"
-    },
-    {
      "title": "Tổng Giám đốc một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
      "source": "CafeF",
      "url": "https://cafef.vn/tong-giam-doc-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-18826120714483917.chn",
      "time": "07/12 14:48"
+    }
+   ]
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "7 bài trong khung giờ, từ 3 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/tin-vui-voi-dai-gia-dau-khi-viet-nam-truoc-them-2027-18826120811120244.chn",
+   "articles": [
+    {
+     "title": "Tin vui với \"đại gia\" dầu khí Việt Nam trước thềm 2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tin-vui-voi-dai-gia-dau-khi-viet-nam-truoc-them-2027-18826120811120244.chn",
+     "time": "08/12 11:19"
+    },
+    {
+     "title": "Mỹ khai thác kỷ lục, vùng Vịnh xuất khẩu phục hồi: giá dầu thủng mốc 90 USD",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/my-khai-thac-ky-luc-vung-vinh-xuat-khau-phuc-hoi-gia-dau-thung-moc-90-usd-20261208094731400.htm",
+     "time": "08/12 09:59"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 8/12: Thế giới giảm, trong nước chờ điều chỉnh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-8-12-the-gioi-giam-trong-nuoc-dieu-chinh-2583001.html",
+     "time": "08/12 08:47"
+    },
+    {
+     "title": "Việt Nam khoan thành công giếng dầu khí có thân dài 7.799 m: Xuyên gần 3 km đá móng granit, vốn 45-50 triệu USD, vượt kỷ lục cũ khoảng 500 m",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-khoan-thanh-cong-gieng-dau-khi-co-than-dai-7799-m-xuyen-gan-3-km-da-mong-granit-von-45-50-trieu-usd-vuot-ky-luc-cu-khoang-500-m-188261208004547289.chn",
+     "time": "08/12 07:00"
+    },
+    {
+     "title": "‏BSR làm việc với Tổng Lãnh sự quán Canada, mở rộng cơ hội hợp tác cung ứng dầu thô‏",
+     "source": "CafeF",
+     "url": "https://cafef.vn/bsr-lam-viec-voi-tong-lanh-su-quan-canada-mo-rong-co-hoi-hop-tac-cung-ung-dau-tho-188261207171637532.chn",
+     "time": "07/12 19:30"
+    },
+    {
+     "title": "Xăng dầu giảm 7 phiên liên tiếp, thêm nhiều nhà xe và đường sắt hạ giá vé",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/xang-dau-giam-7-phien-lien-tiep-them-nhieu-nha-xe-va-duong-sat-ha-gia-ve-20261207123013540.htm",
+     "time": "07/12 13:09"
+    },
+    {
+     "title": "Giá xăng dầu giảm để kích cầu, cao tốc lại tăng phí: Có hợp lý?",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-giam-de-kich-cau-cao-toc-lai-tang-phi-co-hop-ly-20261207114747480.htm",
+     "time": "07/12 12:19"
     }
    ]
   }
@@ -1172,9 +1142,9 @@
    "2026-12-08T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 88,
-   "Tuổi Trẻ": 20,
+   "CafeF": 84,
    "VnEconomy": 20,
+   "Tuổi Trẻ": 16,
    "Dân trí": 14,
    "VnExpress": 10,
    "Vietstock": 9,
