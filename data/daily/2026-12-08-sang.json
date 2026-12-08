@@ -3,7 +3,7 @@
  "label": "Sáng 8/12/2026 (thứ Ba)",
  "date": "2026-12-08",
  "session": "sang",
- "updatedAt": "2026-12-08T18:51:56+07:00",
+ "updatedAt": "2026-12-08T21:41:17+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 41 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 07/12 – 12:00 08/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -290,7 +290,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 59 bài về chứng khoán từ 7 nguồn (12:00 07/12 – 12:00 08/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 55 bài về chứng khoán từ 7 nguồn (12:00 07/12 – 12:00 08/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -312,16 +312,16 @@
     "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-khoi-ngoai-tiep-tuc-mua-rong-thi-truong-tiep-tuc-phan-hoa-manh-1636-1521247.htm"
    },
    {
-    "title": "VN-Index hồi sức cuối phiên, khối ngoại có thêm phiên mua ròng",
-    "impact": "trung-tinh",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-hoi-suc-cuoi-phien-khoi-ngoai-co-them-phien-mua-rong-100261207153850034.htm"
-   },
-   {
     "title": "Khối ngoại chi trăm tỷ đồng mua ròng phiên đầu tuần, mạnh tay gom một cổ phiếu \"quốc dân\"",
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/khoi-ngoai-chi-tram-ty-dong-mua-rong-phien-dau-tuan-manh-tay-gom-mot-co-phieu-quoc-dan-188261207153218402.chn"
+   },
+   {
+    "title": "Thị trường chứng khoán phái sinh tháng 11 sôi động, thị trường carbon không ghi nhận giao dịch",
+    "impact": "trung-tinh",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/thi-truong-chung-khoan-phai-sinh-thang-11-soi-dong-thi-truong-carbon-khong-ghi-nhan-giao-dich.htm"
    }
   ],
   "articles": [
@@ -560,12 +560,6 @@
     "time": "07/12 18:10"
    },
    {
-    "title": "Loạt 'ghế nóng' công ty chứng khoán đổi chủ cuối năm",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/loat-ghe-nong-cong-ty-chung-khoan-doi-chu-cuoi-nam-100261207164601196.htm",
-    "time": "07/12 18:08"
-   },
-   {
     "title": "Cần tăng vốn chủ thêm 12.000 tỷ đồng để đấu thầu dự án, CII nhận cái 'lắc đầu' từ cổ đông Nhà nước",
     "source": "CafeF",
     "url": "https://cafef.vn/can-tang-von-chu-them-12000-ty-dong-de-dau-thau-du-an-cii-nhan-cai-lac-dau-tu-co-dong-nha-nuoc-188261207173819434.chn",
@@ -606,12 +600,6 @@
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-khoi-ngoai-tiep-tuc-mua-rong-thi-truong-tiep-tuc-phan-hoa-manh-1636-1521247.htm",
     "time": "07/12 16:42"
-   },
-   {
-    "title": "VN-Index hồi sức cuối phiên, khối ngoại có thêm phiên mua ròng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-hoi-suc-cuoi-phien-khoi-ngoai-co-them-phien-mua-rong-100261207153850034.htm",
-    "time": "07/12 16:07"
    },
    {
     "title": "Cổ phiếu Thiên Long tăng trần giữa lúc đối tác Nhật chào mua giá cao",
@@ -666,158 +654,16 @@
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0712-dien-bien-phan-hoa-585-1521299.htm",
     "time": "07/12 13:04"
-   },
-   {
-    "title": "PVChem (PVC) sắp chào bán 78,8 triệu cổ phiếu giá 10.000 đồng/cp, dự kiến thu về 788 tỷ đồng",
-    "source": "CafeF",
-    "url": "https://cafef.vn/pvchem-pvc-sap-chao-ban-788-trieu-co-phieu-gia-10000-dong-cp-du-kien-thu-ve-788-ty-dong-188261207145832963.chn",
-    "time": "07/12 12:57"
-   },
-   {
-    "title": "Đối tác Nhật Bản đăng ký mua gần 17,56 triệu cổ phiếu Thiên Long với giá 75.327 đồng/cp, cao hơn giá thị trường 43%",
-    "source": "CafeF",
-    "url": "https://cafef.vn/doi-tac-nhat-ban-dang-ky-mua-gan-1756-trieu-co-phieu-thien-long-voi-gia-75327-dong-cp-cao-hon-gia-thi-truong-43-188261207114940042.chn",
-    "time": "07/12 12:36"
    }
   ]
  },
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
-   "name": "Xây dựng – hạ tầng",
-   "status": "soi-noi",
-   "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/ha-noi-dat-muc-tieu-hoan-thanh-342-km-duong-sat-do-thi-vao-nam-2030-188261208104054878.chn",
-   "articles": [
-    {
-     "title": "Hà Nội đặt mục tiêu hoàn thành 342 km đường sắt đô thị vào năm 2030",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-dat-muc-tieu-hoan-thanh-342-km-duong-sat-do-thi-vao-nam-2030-188261208104054878.chn",
-     "time": "08/12 11:55"
-    },
-    {
-     "title": "Phê duyệt quy hoạch sân bay Thổ Chu quy mô công suất 1 triệu hành khách/năm",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/phe-duyet-quy-hoach-san-bay-tho-chu-quy-mo-cong-suat-1-trieu-hanh-khach-nam-100261208102321544.htm",
-     "time": "08/12 11:44"
-    },
-    {
-     "title": "Cao Bằng đề xuất xây sân bay quốc tế hơn 9.200 tỷ đồng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cao-bang-de-xuat-xay-san-bay-quoc-te-hon-9200-ty-dong-188261208110229803.chn",
-     "time": "08/12 11:21"
-    },
-    {
-     "title": "CENTRAL của ông Trần Quang Tuấn là nhà thầu chính xây dựng dự án 9.000 tỷ đồng tại Đài Loan (Trung Quốc), sau siêu tháp cao 369 m",
-     "source": "CafeF",
-     "url": "https://cafef.vn/central-cua-ong-tran-quang-tuan-la-nha-thau-chinh-xay-dung-du-an-9000-ty-dong-tai-dai-loan-trung-quoc-sau-sieu-thap-cao-369-m-188261208104457517.chn",
-     "time": "08/12 10:53"
-    },
-    {
-     "title": "Chủ đầu tư siêu sân bay 16 tỷ USD chuẩn bị họp bất thường",
-     "source": "CafeF",
-     "url": "https://cafef.vn/chu-dau-tu-sieu-san-bay-16-ty-usd-chuan-bi-hop-bat-thuong-188261208104310631.chn",
-     "time": "08/12 10:48"
-    },
-    {
-     "title": "Hà Nội xuất hiện loạt siêu tháp: Vingroup, BRG nhắm công trình 108 tầng, Trump Tower cao 86 tầng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-xuat-hien-loat-sieu-thap-vingroup-brg-nham-cong-trinh-108-tang-trump-tower-cao-86-tang-188261208100544606.chn",
-     "time": "08/12 10:06"
-    },
-    {
-     "title": "Diễn biến mới 2 dự án sân bay Vân Phong, Măng Đen",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/dien-bien-moi-2-du-an-san-bay-van-phong-mang-den-100261207100212024.htm",
-     "time": "08/12 10:03"
-    },
-    {
-     "title": "Tỷ phú Johnathan Hạnh Nguyễn có chuỗi 20 cửa hàng phở tại 5 sân bay: Bán cả tô Wagyu giá 274.000 đồng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ty-phu-johnathan-hanh-nguyen-co-chuoi-20-cua-hang-pho-tai-5-san-bay-ban-ca-to-wagyu-gia-274000-dong-188261208093241595.chn",
-     "time": "08/12 09:52"
-    },
-    {
-     "title": "Yên Bài khởi công 2 dự án hạ tầng phục vụ người dân miền núi",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/yen-bai-khoi-cong-2-du-an-ha-tang-phuc-vu-nguoi-dan-mien-nui-2582368.html",
-     "time": "08/12 09:26"
-    },
-    {
-     "title": "Việt Nam sắp có sân bay trên hòn đảo tiền tiêu ở cực Tây Nam Tổ quốc, quy hoạch ộng hơn 271ha, đường băng dài 2.400m, đón máy bay Airbus A321",
-     "source": "CafeF",
-     "url": "https://cafef.vn/viet-nam-sap-co-san-bay-tren-hon-dao-tien-tieu-o-cuc-tay-nam-to-quoc-quy-hoach-ong-hon-271ha-duong-bang-dai-2400m-don-may-bay-airbus-a321-188261208082715416.chn",
-     "time": "08/12 08:38"
-    },
-    {
-     "title": "Nâng cấp hạ tầng Làng Đại học Quốc Gia TP.HCM tạo động lực phát triển",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nang-cap-ha-tang-lang-dai-hoc-quoc-gia-tphcm-tao-dong-luc-phat-trien-188261207193801307.chn",
-     "time": "08/12 08:00"
-    },
-    {
-     "title": "Thảm nhựa Vành đai 2,5 qua Yên Hòa, lộ diện tuyến đường rộng 40 m",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tham-nhua-vanh-dai-25-qua-yen-hoa-lo-dien-tuyen-duong-rong-40-m-188261208065053674.chn",
-     "time": "08/12 07:06"
-    },
-    {
-     "title": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khoi-mai-thep-nang-18500-tan-gap-18-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-78-ty-usd-tai-san-bay-rong-gap-22-lan-noi-bai-188261207160143378.chn",
-     "time": "08/12 05:39"
-    },
-    {
-     "title": "Chuyên gia Nhật Bản: TP.HCM không thể chỉ xây metro khi làm TOD",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/chuyen-gia-nhat-ban-tphcm-khong-the-chi-xay-metro-khi-lam-tod-100261207214659165.htm",
-     "time": "08/12 05:15"
-    },
-    {
-     "title": "Việt Nam sắp có cảng hàng không tại tỉnh không có đường thủy, đường sắt, sân bay, muốn đến chỉ có thể đi đường bộ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/viet-nam-sap-co-cang-hang-khong-tai-tinh-khong-co-duong-thuy-duong-sat-san-bay-muon-den-chi-co-the-di-duong-bo-18826120723173365.chn",
-     "time": "08/12 00:10"
-    },
-    {
-     "title": "Việt Nam sẽ có thêm sân bay quốc tế tại tỉnh biên giới giáp Trung Quốc, quy mô 500ha, đón 2 triệu khách mỗi năm",
-     "source": "CafeF",
-     "url": "https://cafef.vn/viet-nam-se-co-them-san-bay-quoc-te-tai-tinh-bien-gioi-giap-trung-quoc-quy-mo-500ha-don-2-trieu-khach-moi-nam-188261207222715261.chn",
-     "time": "08/12 00:02"
-    },
-    {
-     "title": "Diễn biến mới nhất về tuyến đường rộng gấp gần 4 lần đường băng sân bay, đang thành hình tại thành phố giàu nhất miền Bắc, nối Đại lộ đẹp nhất nước ta với cao tốc đi Tây Bắc",
-     "source": "CafeF",
-     "url": "https://cafef.vn/dien-bien-moi-nhat-ve-tuyen-duong-rong-gap-gan-4-lan-duong-bang-san-bay-dang-thanh-hinh-tai-thanh-pho-giau-nhat-mien-bac-noi-dai-lo-dep-nhat-nuoc-ta-voi-cao-toc-di-tay-bac-188261207222447101.chn",
-     "time": "07/12 22:23"
-    },
-    {
-     "title": "Bàn giao mặt bằng Dự án nâng cấp, mở rộng NMLD Dung Quất cho nhà thầu EPC",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ban-giao-mat-bang-du-an-nang-cap-mo-rong-nmld-dung-quat-cho-nha-thau-epc-188261207172025141.chn",
-     "time": "07/12 17:30"
-    },
-    {
-     "title": "Doanh nghiệp Nhật muốn hợp tác làm metro, TOD ở Việt Nam",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/doanh-nghiep-nhat-muon-hop-tac-lam-metro-tod-o-viet-nam-18526120716262598.htm",
-     "time": "07/12 16:59"
-    },
-    {
-     "title": "EVNHCMC gắn biển công trình Cải tạo lưới điện 110 kV khu vực Hiệp Phước",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/evnhcmc-gan-bien-cong-trinh-cai-tao-luoi-dien-110-kv-khu-vuc-hiep-phuoc-185261207170401465.htm",
-     "time": "07/12 16:56"
-    }
-   ]
-  },
-  {
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/ha-noi-tao-co-che-phat-trien-cac-khu-do-thi-da-muc-tieu-188261208110516039.chn",
    "articles": [
@@ -894,12 +740,6 @@
      "time": "08/12 06:16"
     },
     {
-     "title": "Cuối năm, dòng tiền chảy vào phân khúc bất động sản nào?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cuoi-nam-dong-tien-chay-vao-phan-khuc-bat-dong-san-nao-188261207173341535.chn",
-     "time": "07/12 20:51"
-    },
-    {
      "title": "Dòng tiền tập trung ở nhóm ngân hàng, rút khỏi bất động sản, chứng khoán",
      "source": "Vietstock",
      "url": "http://vietstock.vn/2026/12/dong-tien-tap-trung-o-nhom-ngan-hang-rut-khoi-bat-dong-san-chung-khoan-830-1521460.htm",
@@ -928,6 +768,118 @@
      "source": "CafeF",
      "url": "https://cafef.vn/nhan-vien-moi-gioi-bat-dong-san-duoc-giao-kpi-ban-lich-tet-cen-land-dang-lam-an-ra-sao-188261207122909344.chn",
      "time": "07/12 13:00"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 5,
+   "reason": "17 bài trong khung giờ, từ 5 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/ha-noi-dat-muc-tieu-hoan-thanh-342-km-duong-sat-do-thi-vao-nam-2030-188261208104054878.chn",
+   "articles": [
+    {
+     "title": "Hà Nội đặt mục tiêu hoàn thành 342 km đường sắt đô thị vào năm 2030",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-dat-muc-tieu-hoan-thanh-342-km-duong-sat-do-thi-vao-nam-2030-188261208104054878.chn",
+     "time": "08/12 11:55"
+    },
+    {
+     "title": "Phê duyệt quy hoạch sân bay Thổ Chu quy mô công suất 1 triệu hành khách/năm",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/phe-duyet-quy-hoach-san-bay-tho-chu-quy-mo-cong-suat-1-trieu-hanh-khach-nam-100261208102321544.htm",
+     "time": "08/12 11:44"
+    },
+    {
+     "title": "Cao Bằng đề xuất xây sân bay quốc tế hơn 9.200 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cao-bang-de-xuat-xay-san-bay-quoc-te-hon-9200-ty-dong-188261208110229803.chn",
+     "time": "08/12 11:21"
+    },
+    {
+     "title": "CENTRAL của ông Trần Quang Tuấn là nhà thầu chính xây dựng dự án 9.000 tỷ đồng tại Đài Loan (Trung Quốc), sau siêu tháp cao 369 m",
+     "source": "CafeF",
+     "url": "https://cafef.vn/central-cua-ong-tran-quang-tuan-la-nha-thau-chinh-xay-dung-du-an-9000-ty-dong-tai-dai-loan-trung-quoc-sau-sieu-thap-cao-369-m-188261208104457517.chn",
+     "time": "08/12 10:53"
+    },
+    {
+     "title": "Chủ đầu tư siêu sân bay 16 tỷ USD chuẩn bị họp bất thường",
+     "source": "CafeF",
+     "url": "https://cafef.vn/chu-dau-tu-sieu-san-bay-16-ty-usd-chuan-bi-hop-bat-thuong-188261208104310631.chn",
+     "time": "08/12 10:48"
+    },
+    {
+     "title": "Diễn biến mới 2 dự án sân bay Vân Phong, Măng Đen",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/dien-bien-moi-2-du-an-san-bay-van-phong-mang-den-100261207100212024.htm",
+     "time": "08/12 10:03"
+    },
+    {
+     "title": "Tỷ phú Johnathan Hạnh Nguyễn có chuỗi 20 cửa hàng phở tại 5 sân bay: Bán cả tô Wagyu giá 274.000 đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ty-phu-johnathan-hanh-nguyen-co-chuoi-20-cua-hang-pho-tai-5-san-bay-ban-ca-to-wagyu-gia-274000-dong-188261208093241595.chn",
+     "time": "08/12 09:52"
+    },
+    {
+     "title": "Yên Bài khởi công 2 dự án hạ tầng phục vụ người dân miền núi",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/yen-bai-khoi-cong-2-du-an-ha-tang-phuc-vu-nguoi-dan-mien-nui-2582368.html",
+     "time": "08/12 09:26"
+    },
+    {
+     "title": "Việt Nam sắp có sân bay trên hòn đảo tiền tiêu ở cực Tây Nam Tổ quốc, quy hoạch ộng hơn 271ha, đường băng dài 2.400m, đón máy bay Airbus A321",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-sap-co-san-bay-tren-hon-dao-tien-tieu-o-cuc-tay-nam-to-quoc-quy-hoach-ong-hon-271ha-duong-bang-dai-2400m-don-may-bay-airbus-a321-188261208082715416.chn",
+     "time": "08/12 08:38"
+    },
+    {
+     "title": "Nâng cấp hạ tầng Làng Đại học Quốc Gia TP.HCM tạo động lực phát triển",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nang-cap-ha-tang-lang-dai-hoc-quoc-gia-tphcm-tao-dong-luc-phat-trien-188261207193801307.chn",
+     "time": "08/12 08:00"
+    },
+    {
+     "title": "Thảm nhựa Vành đai 2,5 qua Yên Hòa, lộ diện tuyến đường rộng 40 m",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tham-nhua-vanh-dai-25-qua-yen-hoa-lo-dien-tuyen-duong-rong-40-m-188261208065053674.chn",
+     "time": "08/12 07:06"
+    },
+    {
+     "title": "Chuyên gia Nhật Bản: TP.HCM không thể chỉ xây metro khi làm TOD",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/chuyen-gia-nhat-ban-tphcm-khong-the-chi-xay-metro-khi-lam-tod-100261207214659165.htm",
+     "time": "08/12 05:15"
+    },
+    {
+     "title": "Việt Nam sắp có cảng hàng không tại tỉnh không có đường thủy, đường sắt, sân bay, muốn đến chỉ có thể đi đường bộ?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-sap-co-cang-hang-khong-tai-tinh-khong-co-duong-thuy-duong-sat-san-bay-muon-den-chi-co-the-di-duong-bo-18826120723173365.chn",
+     "time": "08/12 00:10"
+    },
+    {
+     "title": "Bàn giao mặt bằng Dự án nâng cấp, mở rộng NMLD Dung Quất cho nhà thầu EPC",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ban-giao-mat-bang-du-an-nang-cap-mo-rong-nmld-dung-quat-cho-nha-thau-epc-188261207172025141.chn",
+     "time": "07/12 17:30"
+    },
+    {
+     "title": "Doanh nghiệp Nhật muốn hợp tác làm metro, TOD ở Việt Nam",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/doanh-nghiep-nhat-muon-hop-tac-lam-metro-tod-o-viet-nam-18526120716262598.htm",
+     "time": "07/12 16:59"
+    },
+    {
+     "title": "EVNHCMC gắn biển công trình Cải tạo lưới điện 110 kV khu vực Hiệp Phước",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/evnhcmc-gan-bien-cong-trinh-cai-tao-luoi-dien-110-kv-khu-vuc-hiep-phuoc-185261207170401465.htm",
+     "time": "07/12 16:56"
+    },
+    {
+     "title": "One Era khởi công cụm trường học liên cấp hơn 2,2 ha",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/one-era-khoi-cong-cum-truong-hoc-lien-cap-hon-2-2-ha-5153129.html",
+     "time": "07/12 14:00"
     }
    ]
   },
@@ -1032,58 +984,6 @@
    ]
   },
   {
-   "name": "Công nghệ – viễn thông",
-   "status": "soi-noi",
-   "heat": 3,
-   "reason": "7 bài trong khung giờ, từ 4 nguồn.",
-   "source": "VnEconomy",
-   "url": "https://vneconomy.vn/chung-khoan-my-giam-manh-vi-co-phieu-cong-nghe-tiep-tuc-bi-ban-thao-gia-dau-truot-gan-2.htm",
-   "articles": [
-    {
-     "title": "Chứng khoán Mỹ giảm mạnh vì cổ phiếu công nghệ tiếp tục bị bán tháo, giá dầu trượt gần 2%",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/chung-khoan-my-giam-manh-vi-co-phieu-cong-nghe-tiep-tuc-bi-ban-thao-gia-dau-truot-gan-2.htm",
-     "time": "08/12 08:15"
-    },
-    {
-     "title": "VCBNeo ứng dụng công nghệ, nâng cao năng lực quản trị",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/vcbneo-ung-dung-cong-nghe-nang-cao-nang-luc-quan-tri-5153368.html",
-     "time": "08/12 08:00"
-    },
-    {
-     "title": "Hồ sơ thầu 2 kỹ sư làm 2 ngày, \"đồng nghiệp AI\" làm trong 4 giờ: startup Việt 7 tháng tuổi vào chung kết khởi nghiệp quốc gia",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ho-so-thau-2-ky-su-lam-2-ngay-dong-nghiep-ai-lam-trong-4-gio-startup-viet-7-thang-tuoi-vao-chung-ket-khoi-nghiep-quoc-gia-188261206193004387.chn",
-     "time": "07/12 21:00"
-    },
-    {
-     "title": "Cựu sếp Spotify từng được Netflix đưa lên phim vừa rót vốn vào một startup AI Việt",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cuu-sep-spotify-tung-duoc-netflix-dua-len-phim-vua-rot-von-vao-mot-startup-ai-viet-188261207160705172.chn",
-     "time": "07/12 16:34"
-    },
-    {
-     "title": "Tự chủ công nghệ lõi giúp startup AI Việt hút thêm triệu USD từ quỹ ngoại",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/tu-chu-cong-nghe-loi-giup-startup-ai-viet-hut-them-trieu-usd-tu-quy-ngoai-10026120715144011.htm",
-     "time": "07/12 16:02"
-    },
-    {
-     "title": "CEO một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ceo-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-188261207153827871.chn",
-     "time": "07/12 15:39"
-    },
-    {
-     "title": "Tổng Giám đốc một tập đoàn công nghệ về làm Phó Tổng Giám đốc ngân hàng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tong-giam-doc-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-18826120714483917.chn",
-     "time": "07/12 14:48"
-    }
-   ]
-  },
-  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 3,
@@ -1134,6 +1034,52 @@
      "time": "07/12 12:19"
     }
    ]
+  },
+  {
+   "name": "Nông sản – thực phẩm",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "6 bài trong khung giờ, từ 3 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/gia-ca-dau-ngay-sau-rieng-nghich-vu-tang-gia-rau-bi-nu-80000-dong-kg-100261208095217404.htm",
+   "articles": [
+    {
+     "title": "Giá cả đầu ngày: Sầu riêng nghịch vụ tăng giá, rau bí nụ 80.000 đồng/kg",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-ca-dau-ngay-sau-rieng-nghich-vu-tang-gia-rau-bi-nu-80000-dong-kg-100261208095217404.htm",
+     "time": "08/12 10:06"
+    },
+    {
+     "title": "Trái cây Trung Quốc \"phủ sóng\" từ chợ đầu mối đến kệ hàng cao cấp",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/trai-cay-trung-quoc-phu-song-tu-cho-dau-moi-den-ke-hang-cao-cap-20261207231827840.htm",
+     "time": "08/12 06:46"
+    },
+    {
+     "title": "EUDR sắp áp dụng: Cà phê, gỗ Việt chuẩn bị gì để không bị \"làm khó\"?",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/eudr-sap-ap-dung-ca-phe-go-viet-chuan-bi-gi-de-khong-bi-lam-kho-20261207222951908.htm",
+     "time": "08/12 06:07"
+    },
+    {
+     "title": "Chủ quán cà phê Hà Nội tăng tốc mở thêm quán kinh doanh dịp cuối năm",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/chu-quan-ca-phe-ha-noi-tang-toc-mo-quan-kinh-doanh-dip-cuoi-nam-2582442.html",
+     "time": "08/12 05:30"
+    },
+    {
+     "title": "Ngân hàng Nhà nước kết luận thanh tra Thủy sản Minh Phú Hậu Giang",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/cong-bo-ket-luan-thanh-tra-thuy-san-minh-phu-hau-giang-2582939.html",
+     "time": "07/12 22:55"
+    },
+    {
+     "title": "Báo Tuổi Trẻ mang workshop nâng giá trị cà phê Robusta đến Lâm Đồng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/bao-tuoi-tre-mang-workshop-nang-gia-tri-ca-phe-robusta-den-lam-dong-100261207171902943.htm",
+     "time": "07/12 18:52"
+    }
+   ]
   }
  ],
  "rss": {
@@ -1142,10 +1088,10 @@
    "2026-12-08T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 84,
+   "CafeF": 74,
    "VnEconomy": 20,
-   "Tuổi Trẻ": 16,
    "Dân trí": 14,
+   "Tuổi Trẻ": 13,
    "VnExpress": 10,
    "Vietstock": 9,
    "Thanh Niên": 8,
