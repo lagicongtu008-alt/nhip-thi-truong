@@ -3,12 +3,24 @@
  "label": "Chiều 9/12/2026 (thứ Tư)",
  "date": "2026-12-09",
  "session": "chieu",
- "updatedAt": "2026-12-09T05:23:54+07:00",
+ "updatedAt": "2026-12-09T07:18:00+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 09/12 – 05:23 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 5 bài về ngân hàng – tiền tệ từ 3 nguồn (00:00 09/12 – 07:18 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Ngân hàng hạ dự báo lạm phát, nâng kỳ vọng tỷ giá và lãi suất liên ngân hàng tháng 12",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngan-hang-ha-du-bao-lam-phat-nang-ky-vong-ty-gia-va-lai-suat-lien-ngan-hang-thang-12-188261208195252913.chn"
+   },
+   {
+    "title": "Fed chốt lãi suất cuối năm: Nín thở chờ tín hiệu từ biểu đồ dot plot",
+    "impact": "tich-cuc",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/fed-chot-lai-suat-cuoi-nam-nin-tho-cho-tin-hieu-tu-bieu-do-dot-plot-20261209045203285.htm"
+   },
    {
     "title": "Vietcombank đã chi gần 700 tỷ đồng mua cổ phần một ngân hàng lớn",
     "impact": "trung-tinh",
@@ -30,6 +42,18 @@
   ],
   "articles": [
    {
+    "title": "Ngân hàng hạ dự báo lạm phát, nâng kỳ vọng tỷ giá và lãi suất liên ngân hàng tháng 12",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngan-hang-ha-du-bao-lam-phat-nang-ky-vong-ty-gia-va-lai-suat-lien-ngan-hang-thang-12-188261208195252913.chn",
+    "time": "09/12 06:52"
+   },
+   {
+    "title": "Fed chốt lãi suất cuối năm: Nín thở chờ tín hiệu từ biểu đồ dot plot",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/fed-chot-lai-suat-cuoi-nam-nin-tho-cho-tin-hieu-tu-bieu-do-dot-plot-20261209045203285.htm",
+    "time": "09/12 06:00"
+   },
+   {
     "title": "Vietcombank đã chi gần 700 tỷ đồng mua cổ phần một ngân hàng lớn",
     "source": "CafeF",
     "url": "https://cafef.vn/vietcombank-da-chi-gan-700-ty-dong-mua-co-phan-mot-ngan-hang-lon-188261208223057134.chn",
@@ -50,7 +74,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 9 bài về chứng khoán từ 3 nguồn (00:00 09/12 – 05:23 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 10 bài về chứng khoán từ 4 nguồn (00:00 09/12 – 07:18 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -72,19 +96,25 @@
     "url": "https://cafef.vn/nha-dau-tu-chan-giao-dich-chung-khoan-den-muc-nao-188261208221514573.chn"
    },
    {
+    "title": "09/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "impact": "trung-tinh",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/0912-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522053.htm"
+   },
+   {
     "title": "Ngại gặp bạn bè, giấu bạn đời vì thua lỗ chứng khoán",
     "impact": "tieu-cuc",
     "source": "VnExpress",
     "url": "https://vnexpress.net/ngai-gap-ban-be-giau-ban-doi-vi-thua-lo-chung-khoan-5153914.html"
-   },
-   {
-    "title": "SSI Research lưu ý quan trọng về diễn biến thị trường chứng khoán tháng cuối năm",
-    "impact": "tich-cuc",
-    "source": "CafeF",
-    "url": "https://cafef.vn/ssi-research-luu-y-quan-trong-ve-dien-bien-thi-truong-chung-khoan-thang-cuoi-nam-188261208221606893.chn"
    }
   ],
   "articles": [
+   {
+    "title": "09/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/0912-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522053.htm",
+    "time": "09/12 06:00"
+   },
    {
     "title": "Vietcombank đã chi gần 700 tỷ đồng mua cổ phần một ngân hàng lớn",
     "source": "CafeF",
@@ -144,35 +174,25 @@
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
-   "name": "Bất động sản",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/can-ho-kieu-phap-voi-phong-khach-hinh-tron-72-m2-5153779.html",
-   "articles": [
-    {
-     "title": "Căn hộ kiểu Pháp với phòng khách hình tròn 72 m2",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/can-ho-kieu-phap-voi-phong-khach-hinh-tron-72-m2-5153779.html",
-     "time": "09/12 00:05"
-    },
-    {
-     "title": "Có 3 tỷ đồng, gửi tiết kiệm hay mua chung cư cho thuê?",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/co-3-ty-dong-gui-tiet-kiem-hay-mua-chung-cu-cho-thue-5152961.html",
-     "time": "09/12 00:00"
-    }
-   ]
-  },
-  {
    "name": "Vàng – trang sức",
    "status": "soi-noi",
-   "heat": 1,
-   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-9-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261209035114724.chn",
+   "heat": 2,
+   "reason": "4 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-doi-mat-ap-luc-lon-trong-nua-nam-toi-20261209052508572.htm",
    "articles": [
+    {
+     "title": "Giá vàng thế giới đối mặt áp lực lớn trong nửa năm tới",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-doi-mat-ap-luc-lon-trong-nua-nam-toi-20261209052508572.htm",
+     "time": "09/12 06:12"
+    },
+    {
+     "title": "Giá vàng hôm nay 9/12: SJC tiếp tục giảm, vàng thế giới chờ Fed",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-9-12-sjc-tiep-tuc-giam-vang-the-gioi-cho-fed-2583254.html",
+     "time": "09/12 05:27"
+    },
     {
      "title": "Giá vàng miếng, vàng nhẫn trơn sáng 9/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý",
      "source": "CafeF",
@@ -184,6 +204,34 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/pnj-niem-yet-gia-mua-vang-nhan-thap-hon-33-trieu-dong-luong-so-voi-gia-thi-truong-100261208235625531.htm",
      "time": "09/12 00:01"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 2,
+   "reason": "3 bài trong khung giờ, từ 2 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/tin-tuc-sang-9-12-gia-chao-ban-can-ho-tai-tphcm-giam-39-thuc-hu-ra-sao-100261208190407012.htm",
+   "articles": [
+    {
+     "title": "Tin tức sáng 9-12: Giá chào bán căn hộ tại TP.HCM giảm 39%, thực hư ra sao?",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tin-tuc-sang-9-12-gia-chao-ban-can-ho-tai-tphcm-giam-39-thuc-hu-ra-sao-100261208190407012.htm",
+     "time": "09/12 04:40"
+    },
+    {
+     "title": "Căn hộ kiểu Pháp với phòng khách hình tròn 72 m2",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/can-ho-kieu-phap-voi-phong-khach-hinh-tron-72-m2-5153779.html",
+     "time": "09/12 00:05"
+    },
+    {
+     "title": "Có 3 tỷ đồng, gửi tiết kiệm hay mua chung cư cho thuê?",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/co-3-ty-dong-gui-tiet-kiem-hay-mua-chung-cu-cho-thue-5152961.html",
+     "time": "09/12 00:00"
     }
    ]
   },
@@ -210,6 +258,28 @@
    ]
   },
   {
+   "name": "Nông sản – thực phẩm",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/nu-bi-thu-xa-livestream-ban-nong-san-tim-dau-ra-cho-nguoi-dan-2582036.html",
+   "articles": [
+    {
+     "title": "Nữ bí thư xã livestream bán nông sản: ‘Bà con chưa biết thì mình làm mẫu’",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/nu-bi-thu-xa-livestream-ban-nong-san-tim-dau-ra-cho-nguoi-dan-2582036.html",
+     "time": "09/12 05:42"
+    },
+    {
+     "title": "Giá sầu riêng lên 150.000 đồng một kg",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/gia-sau-rieng-len-150-000-dong-mot-kg-5153815.html",
+     "time": "09/12 00:03"
+    }
+   ]
+  },
+  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 1,
@@ -224,33 +294,21 @@
      "time": "09/12 00:02"
     }
    ]
-  },
-  {
-   "name": "Thép – vật liệu",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/khoi-mai-thep-nang-3350-tan-bang-1-3-thap-eiffel-vua-duoc-nang-len-do-cao-55m-tai-san-van-dong-lon-gap-14-lan-san-my-dinh-188261208235659049.chn",
-   "articles": [
-    {
-     "title": "Khối mái thép nặng 3.350 tấn, bằng 1/3 tháp Eiffel vừa được nâng lên độ cao 55m tại sân vận động lớn gấp 1,4 lần sân Mỹ Đình",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khoi-mai-thep-nang-3350-tan-bang-1-3-thap-eiffel-vua-duoc-nang-len-do-cao-55m-tai-san-van-dong-lon-gap-14-lan-san-my-dinh-188261208235659049.chn",
-     "time": "09/12 00:13"
-    }
-   ]
   }
  ],
  "rss": {
   "window": [
    "2026-12-09T00:00:00+07:00",
-   "2026-12-09T05:23:54+07:00"
+   "2026-12-09T07:18:00+07:00"
   ],
   "sources": {
-   "CafeF": 12,
+   "CafeF": 13,
    "VnExpress": 4,
-   "Tuổi Trẻ": 1
+   "Dân trí": 2,
+   "Tuổi Trẻ": 2,
+   "VietnamNet": 2,
+   "Thanh Niên": 1,
+   "Vietstock": 1
   },
   "failed": []
  }
