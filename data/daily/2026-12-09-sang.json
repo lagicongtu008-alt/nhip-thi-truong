@@ -3,7 +3,7 @@
  "label": "Sáng 9/12/2026 (thứ Tư)",
  "date": "2026-12-09",
  "session": "sang",
- "updatedAt": "2026-12-09T14:56:30+07:00",
+ "updatedAt": "2026-12-09T19:46:12+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 37 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 08/12 – 12:00 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -266,7 +266,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 55 bài về chứng khoán từ 7 nguồn (12:00 08/12 – 12:00 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 54 bài về chứng khoán từ 7 nguồn (12:00 08/12 – 12:00 09/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -548,12 +548,6 @@
     "time": "08/12 16:24"
    },
    {
-    "title": "Một cổ phiếu họ Masan giảm sàn với hơn 4.170 tỉ đồng sang tay, FPT ngược dòng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/mot-co-phieu-ho-masan-giam-san-voi-hon-4170-ti-dong-sang-tay-fpt-nguoc-dong-10026120815442887.htm",
-    "time": "08/12 15:57"
-   },
-   {
     "title": "Cổ phiếu của tập đoàn bán lẻ lớn giảm sàn, bị khối ngoại bán 1.881 tỷ đồng",
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/co-phieu-cua-tap-doan-ban-le-lon-giam-san-bi-khoi-ngoai-ban-1881-ty-dong-20261208154358627.htm",
@@ -639,7 +633,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 6 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/bat-dau-cong-khai-cac-huong-tuyen-vi-tri-nha-ga-du-an-duong-sat-toi-nguoi-dan-188261209115252665.chn",
    "articles": [
@@ -686,12 +680,6 @@
      "time": "09/12 11:13"
     },
     {
-     "title": "Người nộp thuế lưu ý để không bị tạm hoãn xuất cảnh khi ra sân bay",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/luu-y-de-khong-bi-tam-hoan-xuat-canh-khi-ra-san-bay-2583366.html",
-     "time": "09/12 10:42"
-    },
-    {
      "title": "Một số hình ảnh Dự án mở rộng cao tốc Cam Lộ - La Sơn đang tăng tốc thi công",
      "source": "CafeF",
      "url": "https://cafef.vn/mot-so-hinh-anh-du-an-mo-rong-cao-toc-cam-lo-la-son-dang-tang-toc-thi-cong-188261209102848895.chn",
@@ -720,12 +708,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/ha-noi-nang-von-dau-tu-cong-len-hon-178-trieu-ty-dong-188261208223404948.chn",
      "time": "09/12 07:21"
-    },
-    {
-     "title": "Chỉ ít ngày nữa, tuyến cao tốc gần 30.000 tỷ đồng, dài hơn 82km nối Thái Nguyên - Cao Bằng sẽ chính thức khởi công đúng dịp đặc biệt",
-     "source": "CafeF",
-     "url": "https://cafef.vn/chi-it-ngay-nua-tuyen-cao-toc-gan-30000-ty-dong-dai-hon-82km-noi-thai-nguyen-cao-bang-se-chinh-thuc-khoi-cong-dung-dip-dac-biet-188261208235538025.chn",
-     "time": "09/12 00:13"
     },
     {
      "title": "Việt Nam sắp xây công trình hơn 30.000 tỷ đồng sát biển với hai bồn chứa khổng lồ 400.000 m³: Loạt nhà thầu hàng đầu Hàn Quốc, Trung Quốc cùng cạnh tranh",
@@ -762,6 +744,18 @@
      "source": "CafeF",
      "url": "https://cafef.vn/ha-noi-dieu-chinh-chu-truong-dau-tu-du-an-duong-ket-noi-san-bay-gia-binh-188261208134816196.chn",
      "time": "08/12 15:25"
+    },
+    {
+     "title": "Bổ sung cảng cạn, đường sắt đi qua dự án rộng 4.900 ha ở Lạng Sơn",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/bo-sung-cang-can-duong-sat-di-qua-du-an-rong-4900-ha-o-lang-son-185261208124202993.htm",
+     "time": "08/12 14:43"
+    },
+    {
+     "title": "Đồng Nai khởi công dự án nhà điện rác đầu tiên hơn 2.600 tỷ đồng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/dong-nai-khoi-cong-du-an-nha-dien-rac-dau-tien-hon-2-600-ty-dong-2575104.html",
+     "time": "08/12 14:26"
     }
    ]
   },
@@ -769,7 +763,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "18 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/giam-doc-so-ly-giai-nguyen-nhan-69000-can-ho-bi-treo-so-hong-188261209110833204.chn",
    "articles": [
@@ -834,16 +828,10 @@
      "time": "09/12 08:00"
     },
     {
-     "title": "Giá căn hộ, nhà liền thổ giảm mạnh",
+     "title": "Giá căn hộ, nhà liền thổ ra sao?",
      "source": "CafeF",
-     "url": "https://cafef.vn/gia-can-ho-nha-lien-tho-giam-manh-18826120906495268.chn",
+     "url": "https://cafef.vn/gia-can-ho-nha-lien-tho-ra-sao-18826120906495268.chn",
      "time": "09/12 07:45"
-    },
-    {
-     "title": "Hướng thị trường bất động sản về nhu cầu thực",
-     "source": "CafeF",
-     "url": "https://cafef.vn/huong-thi-truong-bat-dong-san-ve-nhu-cau-thuc-188261209065121281.chn",
-     "time": "09/12 07:40"
     },
     {
      "title": "Căn hộ kiểu Pháp với phòng khách hình tròn 72 m2",
@@ -856,12 +844,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/co-3-ty-dong-gui-tiet-kiem-hay-mua-chung-cu-cho-thue-5152961.html",
      "time": "09/12 00:00"
-    },
-    {
-     "title": "Làm gì để bảo đảm an toàn phòng cháy đối với chung cư cũ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/lam-gi-de-bao-dam-an-toan-phong-chay-doi-voi-chung-cu-cu-188261208165749846.chn",
-     "time": "08/12 21:46"
     },
     {
      "title": "2 dự án nhà ở xã hội tại TP.HCM đang nhận hồ sơ mua, thuê trong tháng 12",
@@ -888,10 +870,10 @@
      "time": "08/12 14:35"
     },
     {
-     "title": "Hải Phòng: 99% doanh nghiệp giải thể nằm ngoài khu công nghiệp",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/hai-phong-99-doanh-nghiep-giai-the-nam-ngoai-khu-cong-nghiep-100261208132321691.htm",
-     "time": "08/12 14:10"
+     "title": "Khu công nghiệp đầu tiên tại tỉnh cực Tây Tổ quốc chính thức động thổ, quy mô 104,6 ha, vốn 841 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/khu-cong-nghiep-dau-tien-tai-tinh-cuc-tay-to-quoc-chinh-thuc-dong-tho-quy-mo-1046-ha-von-841-ty-dong-188261208133825916.chn",
+     "time": "08/12 13:43"
     }
    ]
   },
@@ -899,7 +881,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "16 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "15 bài trong khung giờ, từ 6 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/gia-vang-giam-1-trieu-dong-luong-188261209093332427.chn",
    "articles": [
@@ -914,12 +896,6 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-dat-hon-the-gioi-gan-18-trieu-dongluong-20261209094347292.htm",
      "time": "09/12 10:05"
-    },
-    {
-     "title": "Giá vàng hôm nay 9/12: Vàng SJC giảm 500.000 đồng/lượng",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-9-12-sjc-tiep-tuc-giam-vang-the-gioi-cho-fed-2583254.html",
-     "time": "09/12 09:07"
     },
     {
      "title": "Giá vàng 9999 SJC hôm nay 9/12/2026 bao nhiêu 1 chỉ?",
@@ -1005,7 +981,7 @@
    "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "7 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/hoc-hai-chin-so-che-chuan-ca-phe-robusta-ngay-tai-gian-phoi-100261208131944981.htm",
    "articles": [
@@ -1050,20 +1026,14 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/gia-sau-rieng-len-150-000-dong-mot-kg-5153815.html",
      "time": "09/12 00:03"
-    },
-    {
-     "title": "Cách doanh nghiệp Nhật Bản nói về làm TOD: ‘Như ly cà phê sữa đá’",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/cach-doanh-nghiep-nhat-ban-noi-ve-lam-tod-nhu-ly-ca-phe-sua-da-100261208120140688.htm",
-     "time": "08/12 15:58"
     }
    ]
   },
   {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
-   "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 4 nguồn.",
+   "heat": 2,
+   "reason": "5 bài trong khung giờ, từ 4 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/tai-xe-cong-nghe-chia-se-bi-quyet-chay-xe-dien-tiet-kiem-hieu-qua-100261209103049838.htm",
    "articles": [
@@ -1078,12 +1048,6 @@
      "source": "VnEconomy",
      "url": "https://vneconomy.vn/chung-khoan-my-di-len-nho-co-phieu-cong-nghe-hoi-phuc-gia-dau-tang-1.htm",
      "time": "09/12 08:15"
-    },
-    {
-     "title": "Vì sao mặt cầu đi bộ hình lá dừa nước qua sông Sài Gòn cần công nghệ đặc biệt?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/vi-sao-mat-cau-di-bo-hinh-la-dua-nuoc-qua-song-sai-gon-can-cong-nghe-dac-biet-188261208164936584.chn",
-     "time": "08/12 21:04"
     },
     {
      "title": "Tiểu thương TP.HCM được ‘cầm tay chỉ việc’ chuyển đổi số miễn phí",
@@ -1112,12 +1076,12 @@
    "2026-12-09T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 78,
-   "Tuổi Trẻ": 20,
+   "CafeF": 73,
    "Dân trí": 17,
    "VnEconomy": 16,
    "Thanh Niên": 14,
-   "VietnamNet": 14,
+   "Tuổi Trẻ": 14,
+   "VietnamNet": 12,
    "VnExpress": 9,
    "Vietstock": 6
   },
