@@ -3,12 +3,18 @@
  "label": "Chiều 10/12/2026 (thứ Năm)",
  "date": "2026-12-10",
  "session": "chieu",
- "updatedAt": "2026-12-10T07:20:59+07:00",
+ "updatedAt": "2026-12-10T08:29:56+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 8 bài về ngân hàng – tiền tệ từ 4 nguồn (00:00 10/12 – 07:20 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 15 bài về ngân hàng – tiền tệ từ 6 nguồn (00:00 10/12 – 08:29 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Ngân hàng Nhà nước công bố lượng tiền mặt lưu thông trong nền kinh tế: Hơn 370.000 tỷ đồng đã đi đâu?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngan-hang-nha-nuoc-cong-bo-luong-tien-mat-luu-thong-trong-nen-kinh-te-hon-370000-ty-dong-da-di-dau-188261210080109332.chn"
+   },
    {
     "title": "Chờ vốn dài hạn cho tăng trưởng hai con số: Ngân hàng đang vướng ở đâu?",
     "impact": "tich-cuc",
@@ -22,25 +28,49 @@
     "url": "https://cafef.vn/mot-ngan-hang-dang-thang-the-lien-tiep-3-cuoc-dua-nhung-chua-the-vui-mung-doi-thu-tang-94-o-1-hang-muc-188261209202844305.chn"
    },
    {
-    "title": "Giá vàng giảm sau quyết định nâng lãi suất của Fed",
-    "impact": "tieu-cuc",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-sau-quyet-dinh-nang-lai-suat-cua-fed-20261210023456455.htm"
+    "title": "Fed nâng lãi suất, phát tín hiệu có thêm ít nhất hai lần tăng trong năm 2027",
+    "impact": "tich-cuc",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/fed-nang-lai-suat-phat-tin-hieu-co-them-it-nhat-hai-lan-tang-trong-nam-2027.htm"
    },
    {
-    "title": "Chủ tịch Fed: Chúng tôi không hành động đơn độc, các ngân hàng trung ương lớn cùng siết tiền tệ",
-    "impact": "trung-tinh",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/chu-tich-fed-chung-toi-khong-hanh-dong-don-doc-cac-ngan-hang-trung-uong-lon-cung-siet-tien-te-20261210031019544.htm"
-   },
-   {
-    "title": "Fed tăng lãi suất 0,25 điểm phần trăm, dự báo tăng thêm 2 lần năm 2027",
-    "impact": "trung-tinh",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/fed-tang-lai-suat-025-diem-phan-tram-du-bao-tang-them-2-lan-nam-2027-20261210021305652.htm"
+    "title": "Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng",
+    "impact": "tich-cuc",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm"
    }
   ],
   "articles": [
+   {
+    "title": "Ngân hàng Nhà nước công bố lượng tiền mặt lưu thông trong nền kinh tế: Hơn 370.000 tỷ đồng đã đi đâu?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ngan-hang-nha-nuoc-cong-bo-luong-tien-mat-luu-thong-trong-nen-kinh-te-hon-370000-ty-dong-da-di-dau-188261210080109332.chn",
+    "time": "10/12 07:58"
+   },
+   {
+    "title": "Đại gia Vũ Văn Tiền tiếp tục bắt tay ông lớn Trung Quốc sản xuất ô tô, robot, đưa cả ngân hàng vào cuộc chơi",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dai-gia-vu-van-tien-tiep-tuc-bat-tay-ong-lon-trung-quoc-san-xuat-o-to-robot-dua-ca-ngan-hang-vao-cuoc-choi-188261210072800961.chn",
+    "time": "10/12 07:45"
+   },
+   {
+    "title": "OCB ba năm liên tiếp được vinh danh tại CSI, khẳng định chiều sâu chiến lược phát triển bền vững",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ocb-ba-nam-lien-tiep-duoc-vinh-danh-tai-csi-khang-dinh-chieu-sau-chien-luoc-phat-trien-ben-vung-188261210001358496.chn",
+    "time": "10/12 07:30"
+   },
+   {
+    "title": "Dòng thẻ nào của ACB giúp hội viên Bông Sen Vàng tích dặm, nâng hạng từ chi tiêu?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dong-the-nao-cua-acb-giup-hoi-vien-bong-sen-vang-tich-dam-nang-hang-tu-chi-tieu-188261209145417624.chn",
+    "time": "10/12 07:30"
+   },
+   {
+    "title": "Fed nâng lãi suất, phát tín hiệu có thêm ít nhất hai lần tăng trong năm 2027",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/fed-nang-lai-suat-phat-tin-hieu-co-them-it-nhat-hai-lan-tang-trong-nam-2027.htm",
+    "time": "10/12 07:27"
+   },
    {
     "title": "Giá vàng sáng 10/12: Thế giới bật tăng mạnh; vàng SJC, vàng nhẫn 9999 liệu có tăng theo?",
     "source": "CafeF",
@@ -48,10 +78,22 @@
     "time": "10/12 07:07"
    },
    {
+    "title": "Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm",
+    "time": "10/12 07:06"
+   },
+   {
     "title": "Chờ vốn dài hạn cho tăng trưởng hai con số: Ngân hàng đang vướng ở đâu?",
     "source": "CafeF",
     "url": "https://cafef.vn/cho-von-dai-han-cho-tang-truong-hai-con-so-ngan-hang-dang-vuong-o-dau-188261209165038523.chn",
     "time": "10/12 06:32"
+   },
+   {
+    "title": "Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm",
+    "time": "10/12 06:21"
    },
    {
     "title": "Ngân hàng rao bán khu đất hơn trăm tỷ của Công ty An Lạc",
@@ -92,7 +134,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 7 bài về chứng khoán từ 4 nguồn (00:00 10/12 – 07:20 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 10 bài về chứng khoán từ 6 nguồn (00:00 10/12 – 08:29 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -108,36 +150,54 @@
     "url": "https://cafef.vn/vn-index-bat-tang-tu-day-ssi-goi-ten-11-co-phieu-co-co-hoi-don-song-hoi-188261209230944592.chn"
    },
    {
-    "title": "10/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "title": "Chứng khoán Mỹ biến động mạnh vì sự cứng rắn của Fed, giá dầu đi xuống do lượng tồn trữ tăng",
     "impact": "trung-tinh",
-    "source": "Vietstock",
-    "url": "http://vietstock.vn/2026/12/1012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522501.htm"
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chung-khoan-my-bien-dong-manh-vi-su-cung-ran-cua-fed-gia-dau-di-xuong-do-luong-ton-tru-tang.htm"
+   },
+   {
+    "title": "Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường",
+    "impact": "trung-tinh",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm"
    },
    {
     "title": "Cổ phiếu 'họ Vin' dẫn sóng, tỷ phú Phạm Nhật Vượng thêm gần 1 tỷ USD",
     "impact": "tich-cuc",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/co-phieu-ho-vin-dan-song-ty-phu-pham-nhat-vuong-them-1-ty-usd-2583564.html"
-   },
-   {
-    "title": "Hai \"cá mập\" ngoại quy mô hơn 800 triệu USD sẽ săn lùng cổ phiếu nào trong kỳ cơ cấu quý 4?",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/hai-ca-map-ngoai-quy-mo-hon-800-trieu-usd-se-san-lung-co-phieu-nao-trong-ky-co-cau-quy-4-18826120923092109.chn"
    }
   ],
   "articles": [
    {
-    "title": "10/12: Đọc gì trước giờ giao dịch chứng khoán?",
-    "source": "Vietstock",
-    "url": "http://vietstock.vn/2026/12/1012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522501.htm",
-    "time": "10/12 06:00"
+    "title": "Chứng khoán Mỹ biến động mạnh vì sự cứng rắn của Fed, giá dầu đi xuống do lượng tồn trữ tăng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chung-khoan-my-bien-dong-manh-vi-su-cung-ran-cua-fed-gia-dau-di-xuong-do-luong-ton-tru-tang.htm",
+    "time": "10/12 08:19"
    },
    {
     "title": "Cổ phiếu 'họ Vin' dẫn sóng, tỷ phú Phạm Nhật Vượng thêm gần 1 tỷ USD",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/co-phieu-ho-vin-dan-song-ty-phu-pham-nhat-vuong-them-1-ty-usd-2583564.html",
-    "time": "10/12 05:41"
+    "time": "10/12 08:09"
+   },
+   {
+    "title": "Giá vàng bật tăng mạnh sau cuộc họp báo của Chủ tịch Fed, SPDR Gold Trust mua thận trọng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/gia-vang-bat-tang-manh-sau-cuoc-hop-bao-cua-chu-tich-fed-spdr-gold-trust-mua-than-trong.htm",
+    "time": "10/12 07:41"
+   },
+   {
+    "title": "Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm",
+    "time": "10/12 07:17"
+   },
+   {
+    "title": "10/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/1012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522501.htm",
+    "time": "10/12 06:00"
    },
    {
     "title": "'Ông lớn' cảng biển Hải Phòng không còn là cổ đông Eximbank",
@@ -173,6 +233,52 @@
  },
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "6 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/gia-vang-bat-tang-manh-sau-cuoc-hop-bao-cua-chu-tich-fed-spdr-gold-trust-mua-than-trong.htm",
+   "articles": [
+    {
+     "title": "Giá vàng bật tăng mạnh sau cuộc họp báo của Chủ tịch Fed, SPDR Gold Trust mua thận trọng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-bat-tang-manh-sau-cuoc-hop-bao-cua-chu-tich-fed-spdr-gold-trust-mua-than-trong.htm",
+     "time": "10/12 07:41"
+    },
+    {
+     "title": "Giá vàng sáng 10/12: Thế giới bật tăng mạnh; vàng SJC, vàng nhẫn 9999 liệu có tăng theo?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-sang-10-12-the-gioi-bat-tang-manh-vang-sjc-vang-nhan-9999-lieu-co-tang-theo-188261210070738289.chn",
+     "time": "10/12 07:07"
+    },
+    {
+     "title": "Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm",
+     "time": "10/12 07:06"
+    },
+    {
+     "title": "Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm",
+     "time": "10/12 06:21"
+    },
+    {
+     "title": "Giá vàng hôm nay 10/12: Vàng thế giới tăng mạnh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-10-12-vang-the-gioi-tang-manh-2583624.html",
+     "time": "10/12 05:28"
+    },
+    {
+     "title": "Giá vàng giảm sau quyết định nâng lãi suất của Fed",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-sau-quyet-dinh-nang-lai-suat-cua-fed-20261210023456455.htm",
+     "time": "10/12 05:04"
+    }
+   ]
+  },
   {
    "name": "Bất động sản",
    "status": "soi-noi",
@@ -214,52 +320,58 @@
    ]
   },
   {
-   "name": "Vàng – trang sức",
+   "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "3 bài trong khung giờ, từ 3 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-sang-10-12-the-gioi-bat-tang-manh-vang-sjc-vang-nhan-9999-lieu-co-tang-theo-188261210070738289.chn",
+   "reason": "4 bài trong khung giờ, từ 2 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/loat-trung-tam-du-lieu-muon-duoc-hoan-tien-dien-da-tra-theo-gia-cao-20261210075833946.htm",
    "articles": [
     {
-     "title": "Giá vàng sáng 10/12: Thế giới bật tăng mạnh; vàng SJC, vàng nhẫn 9999 liệu có tăng theo?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-sang-10-12-the-gioi-bat-tang-manh-vang-sjc-vang-nhan-9999-lieu-co-tang-theo-188261210070738289.chn",
-     "time": "10/12 07:07"
-    },
-    {
-     "title": "Giá vàng hôm nay 10/12: Vàng thế giới tăng mạnh",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-10-12-vang-the-gioi-tang-manh-2583624.html",
-     "time": "10/12 05:28"
-    },
-    {
-     "title": "Giá vàng giảm sau quyết định nâng lãi suất của Fed",
+     "title": "Loạt trung tâm dữ liệu muốn được hoàn tiền điện đã trả theo giá cao",
      "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-sau-quyet-dinh-nang-lai-suat-cua-fed-20261210023456455.htm",
-     "time": "10/12 05:04"
+     "url": "https://dantri.com.vn/kinh-doanh/loat-trung-tam-du-lieu-muon-duoc-hoan-tien-dien-da-tra-theo-gia-cao-20261210075833946.htm",
+     "time": "10/12 08:20"
+    },
+    {
+     "title": "Nvidia rút khỏi tổ chức tiêu chuẩn khí hậu SBTi: Bài toán khó của chip AI",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/nvidia-rut-khoi-to-chuc-tieu-chuan-khi-hau-sbti-bai-toan-kho-cua-chip-ai-20261210032859028.htm",
+     "time": "10/12 08:04"
+    },
+    {
+     "title": "Công nghệ Probiotics mở thêm tiêu chí chọn gà tươi ngon",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/cong-nghe-probiotics-mo-them-tieu-chi-chon-ga-tuoi-ngon-185261209205512199.htm",
+     "time": "10/12 08:00"
+    },
+    {
+     "title": "Kỹ sư EVN: Tự chủ công nghệ từ những bài toán thực tiễn",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/ky-su-evn-tu-chu-cong-nghe-tu-nhung-bai-toan-thuc-tien-20261209142515179.htm",
+     "time": "10/12 08:00"
     }
    ]
   },
   {
-   "name": "Nông sản – thực phẩm",
+   "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 1,
    "reason": "2 bài trong khung giờ, từ 2 nguồn.",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/sau-rieng-lua-gao-viet-nam-vuon-len-vi-tri-hang-dau-185261209225723885.htm",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-10-12-the-gioi-giam-trong-nuoc-dieu-chinh-2583672.html",
    "articles": [
     {
-     "title": "Sầu riêng, lúa gạo Việt Nam vươn lên vị trí hàng đầu",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/sau-rieng-lua-gao-viet-nam-vuon-len-vi-tri-hang-dau-185261209225723885.htm",
-     "time": "10/12 05:51"
+     "title": "Giá xăng dầu hôm nay 10/12: Thế giới giảm, trong nước chiều nay điều chỉnh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-10-12-the-gioi-giam-trong-nuoc-dieu-chinh-2583672.html",
+     "time": "10/12 08:25"
     },
     {
-     "title": "Không chỉ Highlands Coffee, hai thương hiệu cà phê đình đám khác xuất hiện trong danh sách IPO tiềm năng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn",
-     "time": "10/12 00:07"
+     "title": "Chứng khoán Mỹ biến động mạnh vì sự cứng rắn của Fed, giá dầu đi xuống do lượng tồn trữ tăng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/chung-khoan-my-bien-dong-manh-vi-su-cung-ran-cua-fed-gia-dau-di-xuong-do-luong-ton-tru-tang.htm",
+     "time": "10/12 08:19"
     }
    ]
   },
@@ -267,10 +379,16 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 1,
-   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/ha-noi-day-nhanh-tien-do-truc-canh-quan-song-hong-don-luc-lam-5-tuyen-duong-sat-do-thi-188261210063157741.chn",
+   "url": "https://cafef.vn/giai-ngan-von-dau-tu-cong-cua-tp-ho-chi-minh-uoc-dat-109-ke-hoach-188261210072307189.chn",
    "articles": [
+    {
+     "title": "Giải ngân vốn đầu tư công của TP Hồ Chí Minh ước đạt 109% kế hoạch",
+     "source": "CafeF",
+     "url": "https://cafef.vn/giai-ngan-von-dau-tu-cong-cua-tp-ho-chi-minh-uoc-dat-109-ke-hoach-188261210072307189.chn",
+     "time": "10/12 07:56"
+    },
     {
      "title": "Hà Nội đẩy nhanh tiến độ Trục cảnh quan sông Hồng, dồn lực làm 5 tuyến đường sắt đô thị",
      "source": "CafeF",
@@ -278,35 +396,21 @@
      "time": "10/12 07:00"
     }
    ]
-  },
-  {
-   "name": "Thép – vật liệu",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/viet-nam-co-bon-chua-khi-sieu-lanh-180000-m-dat-tren-1552-coc-dong-sau-50m-dung-30000-m-be-tong-va-3500-tan-thep-188261209225723397.chn",
-   "articles": [
-    {
-     "title": "Việt Nam có bồn chứa khí siêu lạnh 180.000 m³: Đặt trên 1.552 cọc đóng sâu 50m, dùng 30.000 m³ bê tông và 3.500 tấn thép",
-     "source": "CafeF",
-     "url": "https://cafef.vn/viet-nam-co-bon-chua-khi-sieu-lanh-180000-m-dat-tren-1552-coc-dong-sau-50m-dung-30000-m-be-tong-va-3500-tan-thep-188261209225723397.chn",
-     "time": "10/12 00:02"
-    }
-   ]
   }
  ],
  "rss": {
   "window": [
    "2026-12-10T00:00:00+07:00",
-   "2026-12-10T07:20:59+07:00"
+   "2026-12-10T08:29:56+07:00"
   ],
   "sources": {
-   "CafeF": 14,
-   "Dân trí": 3,
-   "VietnamNet": 3,
+   "CafeF": 20,
+   "Dân trí": 6,
+   "VietnamNet": 4,
+   "Thanh Niên": 3,
+   "Tuổi Trẻ": 3,
+   "VnEconomy": 3,
    "VnExpress": 2,
-   "Thanh Niên": 1,
    "Vietstock": 1
   },
   "failed": []
