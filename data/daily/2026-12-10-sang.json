@@ -3,10 +3,10 @@
  "label": "Sáng 10/12/2026 (thứ Năm)",
  "date": "2026-12-10",
  "session": "sang",
- "updatedAt": "2026-12-10T18:33:59+07:00",
+ "updatedAt": "2026-12-10T22:22:57+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 45 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 09/12 – 12:00 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 43 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 09/12 – 12:00 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -144,22 +144,10 @@
     "time": "10/12 07:27"
    },
    {
-    "title": "Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm",
-    "time": "10/12 07:06"
-   },
-   {
     "title": "Chờ vốn dài hạn cho tăng trưởng hai con số: Ngân hàng đang vướng ở đâu?",
     "source": "CafeF",
     "url": "https://cafef.vn/cho-von-dai-han-cho-tang-truong-hai-con-so-ngan-hang-dang-vuong-o-dau-188261209165038523.chn",
     "time": "10/12 06:32"
-   },
-   {
-    "title": "Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm",
-    "time": "10/12 06:21"
    },
    {
     "title": "Ngân hàng rao bán khu đất hơn trăm tỷ của Công ty An Lạc",
@@ -314,7 +302,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 56 bài về chứng khoán từ 7 nguồn (12:00 09/12 – 12:00 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 52 bài về chứng khoán từ 7 nguồn (12:00 09/12 – 12:00 10/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -450,12 +438,6 @@
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/gia-vang-bat-tang-manh-sau-cuoc-hop-bao-cua-chu-tich-fed-spdr-gold-trust-mua-than-trong.htm",
     "time": "10/12 07:41"
-   },
-   {
-    "title": "Đọc nhanh 10-12: Chứng khoán Mỹ đi ngang; Gỗ Trường Thành hủy đại hội cổ đông bất thường",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/doc-nhanh-10-12-chung-khoan-my-di-ngang-go-truong-thanh-huy-dai-hoi-co-dong-bat-thuong-100261210063102794.htm",
-    "time": "10/12 07:17"
    },
    {
     "title": "10/12: Đọc gì trước giờ giao dịch chứng khoán?",
@@ -650,18 +632,6 @@
     "time": "09/12 13:52"
    },
    {
-    "title": "Phó Chủ tịch muốn chi gần 50 tỷ \"gom\" cổ phiếu, đang nắm khối tài sản gần 2000 tỷ đồng",
-    "source": "CafeF",
-    "url": "https://cafef.vn/pho-chu-tich-muon-chi-gan-50-ty-gom-co-phieu-dang-nam-khoi-tai-san-gan-2000-ty-dong-188261209132953885.chn",
-    "time": "09/12 13:29"
-   },
-   {
-    "title": "Dòng tiền bất ngờ đổ bộ vào một nhóm cổ phiếu \"hot\", chuyện gì đang xảy ra?",
-    "source": "CafeF",
-    "url": "https://cafef.vn/dong-tien-bat-ngo-do-bo-vao-mot-nhom-co-phieu-hot-chuyen-gi-dang-xay-ra-188261209120324155.chn",
-    "time": "09/12 12:30"
-   },
-   {
     "title": "Điểm danh các cổ phiếu sắp được hai ETF quy mô hơn 800 triệu USD mua vào nhiều nhất",
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/diem-danh-cac-co-phieu-sap-duoc-hai-etf-quy-mo-hon-800-trieu-usd-mua-vao-nhieu-nhat.htm",
@@ -678,12 +648,6 @@
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/vn-index-linh-xinh-hon-tram-co-phieu-van-lao-doc-nang-tin-hieu-lac-quan-tu-co-phieu-chung-khoan.htm",
     "time": "09/12 12:06"
-   },
-   {
-    "title": "Chứng khoán Rồng Việt đạt Top 10 Báo cáo thường niên tốt nhất tại VLCA 2026",
-    "source": "CafeF",
-    "url": "https://cafef.vn/chung-khoan-rong-viet-dat-top-10-bao-cao-thuong-nien-tot-nhat-tai-vlca-2026-188261209114208775.chn",
-    "time": "09/12 12:00"
    }
   ]
  },
@@ -693,7 +657,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "19 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/cao-toc-bac-nam-phia-dong-hoan-thanh-cac-hang-muc-con-lai-trong-thang-12-2026-188261210105849541.chn",
    "articles": [
@@ -794,12 +758,6 @@
      "time": "09/12 15:41"
     },
     {
-     "title": "Bất ngờ quỹ Mỹ rót 100 triệu USD cho Sunshine Group: Lộ toan tính của ông lớn ôm quỹ đất \"khủng\" tại thủ phủ BĐS hạng sang, nơi tháp Trump Tower đặc biệt nhất Việt Nam sắp khởi công vào năm 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/bat-ngo-quy-my-rot-100-trieu-usd-cho-sunshine-group-lo-toan-tinh-cua-ong-lon-om-quy-dat-khung-tai-thu-phu-bds-hang-sang-noi-thap-trump-tower-dac-biet-nhat-viet-nam-sap-khoi-cong-vao-nam-2027-188261209153134375.chn",
-     "time": "09/12 15:31"
-    },
-    {
      "title": "Người nộp thuế lưu ý để không bị tạm hoãn xuất cảnh khi ra sân bay",
      "source": "VietnamNet",
      "url": "https://vietnamnet.vn/luu-y-de-khong-bi-tam-hoan-xuat-canh-khi-ra-san-bay-2583366.html",
@@ -823,7 +781,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/dien-bien-moi-nhat-thi-truong-chung-cu-tphcm-nguon-cung-moi-tang-gan-4-lan-hon-27000-can-du-kien-ra-mat-trong-thoi-gian-toi-18826121010530396.chn",
    "articles": [
@@ -924,12 +882,6 @@
      "time": "09/12 15:31"
     },
     {
-     "title": "Thành phố có đường bờ biển dài nhất Việt Nam sẽ xây khu đô thị 19.000 tỷ đồng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thanh-pho-co-duong-bo-bien-dai-nhat-viet-nam-se-xay-khu-do-thi-19000-ty-dong-188261209142910941.chn",
-     "time": "09/12 15:28"
-    },
-    {
      "title": "Quy định mới về diện tích nhà ở đăng ký thường trú tại Hà Nội",
      "source": "CafeF",
      "url": "https://cafef.vn/quy-dinh-moi-ve-dien-tich-nha-o-dang-ky-thuong-tru-tai-ha-noi-188261209125300419.chn",
@@ -941,7 +893,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "12 bài trong khung giờ, từ 5 nguồn.",
    "source": "VietnamNet",
    "url": "https://vietnamnet.vn/fed-tang-lai-suat-gia-vang-chao-dao-trien-vong-2027-ra-sao-2583683.html",
    "articles": [
@@ -986,18 +938,6 @@
      "source": "VnEconomy",
      "url": "https://vneconomy.vn/gia-vang-bat-tang-manh-sau-cuoc-hop-bao-cua-chu-tich-fed-spdr-gold-trust-mua-than-trong.htm",
      "time": "10/12 07:41"
-    },
-    {
-     "title": "Fed tăng lãi suất, vàng thế giới bật lên 3.825 USD/ounce, SJC bán giá 136,5 triệu/lượng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/fed-tang-lai-suat-vang-the-gioi-bat-len-3825-usd-sjc-ban-1365-trieu--luong-100261210064659054.htm",
-     "time": "10/12 07:06"
-    },
-    {
-     "title": "Giá vàng thế giới tăng 'ngóng' Fed công bố lãi suất, SJC bán giá 136,5 triệu đồng/lượng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm",
-     "time": "10/12 06:21"
     },
     {
      "title": "Giá vàng giảm sau quyết định nâng lãi suất của Fed",
@@ -1136,13 +1076,13 @@
    "2026-12-10T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 80,
+   "CafeF": 75,
    "Dân trí": 21,
    "VnEconomy": 17,
    "Thanh Niên": 13,
-   "Tuổi Trẻ": 10,
    "VietnamNet": 9,
    "VnExpress": 9,
+   "Tuổi Trẻ": 7,
    "Vietstock": 7
   },
   "failed": []
