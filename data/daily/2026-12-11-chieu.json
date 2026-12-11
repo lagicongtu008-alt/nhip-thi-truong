@@ -1,0 +1,285 @@
+{
+ "key": "2026-12-11-chieu",
+ "label": "Chiều 11/12/2026 (thứ Sáu)",
+ "date": "2026-12-11",
+ "session": "chieu",
+ "updatedAt": "2026-12-11T09:52:33+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 3 nguồn (00:00 11/12 – 09:52 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Lãi suất ngân hàng hôm nay 11/12/2026: Thêm ngân hàng giảm lãi suất huy động",
+    "impact": "tich-cuc",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-11-12-2026-vib-giam-manh-lai-suat-2584081.html"
+   },
+   {
+    "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
+    "impact": "tieu-cuc",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm"
+   },
+   {
+    "title": "Chứng khoán 11-12: VN-Index hụt hơi thanh khoản, thị trường cần sự dẫn dắt của nhóm mạnh ngân hàng",
+    "impact": "tieu-cuc",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/chung-khoan-11-12-vn-index-hut-hoi-thanh-khoan-thi-truong-can-su-dan-dat-cua-nhom-manh-ngan-hang-100261211073709635.htm"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Lãi suất ngân hàng hôm nay 11/12/2026: Thêm ngân hàng giảm lãi suất huy động",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-11-12-2026-vib-giam-manh-lai-suat-2584081.html",
+    "time": "11/12 09:38"
+   },
+   {
+    "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm",
+    "time": "11/12 07:49"
+   },
+   {
+    "title": "Chứng khoán 11-12: VN-Index hụt hơi thanh khoản, thị trường cần sự dẫn dắt của nhóm mạnh ngân hàng",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/chung-khoan-11-12-vn-index-hut-hoi-thanh-khoan-thi-truong-can-su-dan-dat-cua-nhom-manh-ngan-hang-100261211073709635.htm",
+    "time": "11/12 07:45"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 8 bài về chứng khoán từ 5 nguồn (00:00 11/12 – 09:52 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Chứng khoán 11-12: VN-Index hụt hơi thanh khoản, thị trường cần sự dẫn dắt của nhóm mạnh ngân hàng",
+    "impact": "tieu-cuc",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/chung-khoan-11-12-vn-index-hut-hoi-thanh-khoan-thi-truong-can-su-dan-dat-cua-nhom-manh-ngan-hang-100261211073709635.htm"
+   },
+   {
+    "title": "Chứng khoán Mỹ bán tháo khi nhà đầu tư bất an về cơn sốt AI và lạm phát, giá dầu tăng nhẹ",
+    "impact": "tieu-cuc",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chung-khoan-my-ban-thao-khi-nha-dau-tu-bat-an-ve-con-sot-ai-va-lam-phat-gia-dau-tang-nhe.htm"
+   },
+   {
+    "title": "Top cổ phiếu đáng chú ý đầu phiên 11/12",
+    "impact": "tieu-cuc",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1112-830-1522701.htm"
+   },
+   {
+    "title": "Đọc nhanh 11-12: Chứng khoán Mỹ giảm mạnh, một công ty than tính trả cổ tức 254%",
+    "impact": "tieu-cuc",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm"
+   },
+   {
+    "title": "11/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "impact": "trung-tinh",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/1112-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522790.htm"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Chứng khoán Mỹ bán tháo khi nhà đầu tư bất an về cơn sốt AI và lạm phát, giá dầu tăng nhẹ",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chung-khoan-my-ban-thao-khi-nha-dau-tu-bat-an-ve-con-sot-ai-va-lam-phat-gia-dau-tang-nhe.htm",
+    "time": "11/12 08:24"
+   },
+   {
+    "title": "Top cổ phiếu đáng chú ý đầu phiên 11/12",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1112-830-1522701.htm",
+    "time": "11/12 08:00"
+   },
+   {
+    "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm",
+    "time": "11/12 07:49"
+   },
+   {
+    "title": "Chứng khoán 11-12: VN-Index hụt hơi thanh khoản, thị trường cần sự dẫn dắt của nhóm mạnh ngân hàng",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/chung-khoan-11-12-vn-index-hut-hoi-thanh-khoan-thi-truong-can-su-dan-dat-cua-nhom-manh-ngan-hang-100261211073709635.htm",
+    "time": "11/12 07:45"
+   },
+   {
+    "title": "Vàng, chứng khoán Mỹ cùng bị bán tháo",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/vang-chung-khoan-my-cung-bi-ban-thao-5154856.html",
+    "time": "11/12 07:26"
+   },
+   {
+    "title": "Đọc nhanh 11-12: Chứng khoán Mỹ giảm mạnh, một công ty than tính trả cổ tức 254%",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm",
+    "time": "11/12 07:00"
+   },
+   {
+    "title": "11/12: Đọc gì trước giờ giao dịch chứng khoán?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/1112-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1522790.htm",
+    "time": "11/12 06:00"
+   },
+   {
+    "title": "Nhựa Bình Minh, Sabeco, Vinamilk đã chia 1,7 tỷ USD cổ tức cho đại gia Thái",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/nhua-binh-minh-sabeco-vinamilk-da-chia-17-ty-usd-co-tuc-cho-dai-gia-thai-20261210223525586.htm",
+    "time": "11/12 06:00"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "6 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
+   "articles": [
+    {
+     "title": "Giá vàng hôm nay 11/12: Vàng SJC tuột dốc giảm tới 1,2 triệu/lượng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
+     "time": "11/12 09:13"
+    },
+    {
+     "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm",
+     "time": "11/12 07:49"
+    },
+    {
+     "title": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm",
+     "time": "11/12 07:29"
+    },
+    {
+     "title": "Vàng thế giới giảm mạnh nhất hai tuần, chênh lệch với giá SJC lên gần 20 triệu đồng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vang-the-gioi-giam-manh-nhat-hai-tuan-chenh-lech-voi-gia-sjc-len-gan-20-trieu-dong-20261211000925664.htm",
+     "time": "11/12 06:34"
+    },
+    {
+     "title": "Giá vàng mất tới 113 USD/ounce sau khi Mỹ công bố CPI tháng 11",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm",
+     "time": "11/12 05:02"
+    },
+    {
+     "title": "WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html",
+     "time": "11/12 02:56"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/newtown-diamond-don-nhu-cau-nha-o-cua-gioi-chuyen-gia-tai-da-nang-5154370.html",
+   "articles": [
+    {
+     "title": "Newtown Diamond đón nhu cầu nhà ở của giới chuyên gia tại Đà Nẵng",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/newtown-diamond-don-nhu-cau-nha-o-cua-gioi-chuyen-gia-tai-da-nang-5154370.html",
+     "time": "11/12 09:30"
+    },
+    {
+     "title": "Chung cư Sông Cà Ty Phan Thiết có giá bán cao nhất gần 29 triệu đồng một m2",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/chung-cu-song-ca-ty-phan-thiet-co-gia-ban-cao-nhat-gan-29-trieu-dong-mot-m2-5154801.html",
+     "time": "11/12 02:30"
+    }
+   ]
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/chung-khoan-my-ban-thao-khi-nha-dau-tu-bat-an-ve-con-sot-ai-va-lam-phat-gia-dau-tang-nhe.htm",
+   "articles": [
+    {
+     "title": "Chứng khoán Mỹ bán tháo khi nhà đầu tư bất an về cơn sốt AI và lạm phát, giá dầu tăng nhẹ",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/chung-khoan-my-ban-thao-khi-nha-dau-tu-bat-an-ve-con-sot-ai-va-lam-phat-gia-dau-tang-nhe.htm",
+     "time": "11/12 08:24"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-11-12-dau-diesel-duoi-24-000-dong-lit-2584066.html",
+     "time": "11/12 08:05"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/ha-noi-bac-ninh-ha-tinh-dan-dau-ty-le-giai-ngan-von-dau-tu-cong-20261210203545640.htm",
+   "articles": [
+    {
+     "title": "Hà Nội, Bắc Ninh, Hà Tĩnh dẫn đầu tỷ lệ giải ngân vốn đầu tư công",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/ha-noi-bac-ninh-ha-tinh-dan-dau-ty-le-giai-ngan-von-dau-tu-cong-20261210203545640.htm",
+     "time": "11/12 05:46"
+    }
+   ]
+  },
+  {
+   "name": "Nông sản – thực phẩm",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/tin-vui-cua-bau-duc-voi-ca-phe-o-3-thi-truong-kho-tinh-bac-nhat-the-gioi-20261210152536813.htm",
+   "articles": [
+    {
+     "title": "Tin vui của bầu Đức với cà phê ở 3 thị trường khó tính bậc nhất thế giới",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/tin-vui-cua-bau-duc-voi-ca-phe-o-3-thi-truong-kho-tinh-bac-nhat-the-gioi-20261210152536813.htm",
+     "time": "11/12 07:01"
+    }
+   ]
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-11T00:00:00+07:00",
+   "2026-12-11T09:52:33+07:00"
+  ],
+  "sources": {
+   "Dân trí": 5,
+   "Tuổi Trẻ": 4,
+   "VnExpress": 4,
+   "VietnamNet": 3,
+   "Vietstock": 2,
+   "VnEconomy": 2
+  },
+  "failed": [
+   "CafeF https://cafef.vn/thi-truong-chung-khoan.rss",
+   "CafeF https://cafef.vn/tai-chinh-ngan-hang.rss",
+   "CafeF https://cafef.vn/vi-mo-dau-tu.rss",
+   "CafeF https://cafef.vn/doanh-nghiep.rss",
+   "CafeF https://cafef.vn/bat-dong-san.rss",
+   "Thanh Niên https://thanhnien.vn/rss/kinh-te.rss"
+  ]
+ }
+}
