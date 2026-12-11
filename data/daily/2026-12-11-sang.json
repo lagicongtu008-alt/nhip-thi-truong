@@ -3,7 +3,7 @@
  "label": "Sáng 11/12/2026 (thứ Sáu)",
  "date": "2026-12-11",
  "session": "sang",
- "updatedAt": "2026-12-11T19:19:44+07:00",
+ "updatedAt": "2026-12-11T23:24:23+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 39 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 10/12 – 12:00 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -770,12 +770,6 @@
      "time": "11/12 00:01"
     },
     {
-     "title": "TPHCM dự kiến khởi công 2 tuyến metro trong tháng 12",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tphcm-du-kien-khoi-cong-2-tuyen-metro-trong-thang-12-18826121020495797.chn",
-     "time": "10/12 21:49"
-    },
-    {
      "title": "Hải Phòng: Khánh thành nhà ga hàng hóa tại sân bay Cát Bi",
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/hai-phong-khanh-thanh-nha-ga-hang-hoa-tai-san-bay-cat-bi-185261210191850057.htm",
@@ -804,6 +798,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/dien-mao-con-duong-tram-ty-o-trung-tam-dong-nai-sau-gan-1-nam-thi-cong-188261210160906266.chn",
      "time": "10/12 17:30"
+    },
+    {
+     "title": "Chính thức khánh thành nhà ga hàng hóa hơn 724 tỷ đồng, công suất 100.000 tấn/năm tại sân bay quốc tế được xây dựng thời kỳ Pháp thuộc",
+     "source": "CafeF",
+     "url": "https://cafef.vn/chinh-thuc-khanh-thanh-nha-ga-hang-hoa-hon-724-ty-dong-cong-suat-100000-tan-nam-tai-san-bay-quoc-te-duoc-xay-dung-thoi-ky-phap-thuoc-188261210161659754.chn",
+     "time": "10/12 17:13"
     }
    ]
   },
@@ -922,8 +922,8 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 4 nguồn.",
+   "heat": 3,
+   "reason": "9 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/sau-bat-dong-san-ty-phu-goc-thanh-hoa-dang-do-hang-chuc-nghin-ty-vao-cuoc-choi-moi-xay-phim-truong-co-trang-quy-mo-lon-chua-tung-co-tai-viet-nam-bien-giai-tri-thanh-co-may-kiem-tien-188261211112318803.chn",
    "articles": [
@@ -980,12 +980,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/chung-cu-song-ca-ty-phan-thiet-co-gia-ban-cao-nhat-gan-29-trieu-dong-mot-m2-5154801.html",
      "time": "11/12 02:30"
-    },
-    {
-     "title": "Thị trường căn hộ khu vực TP.HCM mở rộng đón gần 9.700 căn mới: Khu vực Bình Dương (cũ) áp đảo, Sun Group đóng góp gần 1.800 căn tại Bà Rịa - Vũng Tàu (cũ)",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thi-truong-can-ho-khu-vuc-tphcm-mo-rong-don-gan-9700-can-moi-khu-vuc-binh-duong-cu-ap-dao-sun-group-dong-gop-gan-1800-can-tai-ba-ria-vung-tau-cu-188261210232436041.chn",
-     "time": "11/12 00:00"
     }
    ]
   },
@@ -1124,7 +1118,7 @@
    "2026-12-11T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 78,
+   "CafeF": 75,
    "Dân trí": 18,
    "Tuổi Trẻ": 15,
    "VnExpress": 15,
