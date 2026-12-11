@@ -3,10 +3,10 @@
  "label": "Chiều 11/12/2026 (thứ Sáu)",
  "date": "2026-12-11",
  "session": "chieu",
- "updatedAt": "2026-12-11T11:23:53+07:00",
+ "updatedAt": "2026-12-11T13:47:16+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 19 bài về ngân hàng – tiền tệ từ 6 nguồn (00:00 11/12 – 11:23 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 24 bài về ngân hàng – tiền tệ từ 7 nguồn (00:00 11/12 – 13:47 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -22,6 +22,12 @@
     "url": "https://cafef.vn/ty-gia-usd-ngan-hang-dong-loat-tang-188261211100928542.chn"
    },
    {
+    "title": "Hai thái cực trong ngành ngân hàng: Nhà băng lớn nhất sàn chứng khoán rơi về đáy 4 năm, một ngân hàng nhỏ lên đỉnh 4 năm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hai-thai-cuc-trong-nganh-ngan-hang-nha-bang-lon-nhat-san-chung-khoan-roi-ve-day-4-nam-mot-ngan-hang-nho-len-dinh-4-nam-188261211112920831.chn"
+   },
+   {
     "title": "Lãi suất neo cao, người dân chuyển số dư thanh toán sang gửi tiết kiệm",
     "impact": "trung-tinh",
     "source": "Dân trí",
@@ -32,15 +38,39 @@
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/nhnn-de-xuat-quy-dinh-moi-ve-quan-ly-ngoai-hoi-trong-kinh-doanh-casino-188261211095722545.chn"
-   },
-   {
-    "title": "Ngân hàng Nhà nước chấp thuận cho SHB nâng vốn điều lệ lên 53.228 tỷ đồng",
-    "impact": "trung-tinh",
-    "source": "VietnamNet",
-    "url": "https://vietnamnet.vn/nhnn-chap-thuan-cho-shb-nang-von-dieu-le-len-53-228-ty-dong-2584137.html"
    }
   ],
   "articles": [
+   {
+    "title": "Triển lãm Quốc phòng Quốc tế 2026: MB khẳng định vị thế doanh nghiệp quân đội",
+    "source": "CafeF",
+    "url": "https://cafef.vn/trien-lam-quoc-phong-quoc-te-2026-mb-khang-dinh-vi-the-doanh-nghiep-quan-doi-188261211131526858.chn",
+    "time": "11/12 13:30"
+   },
+   {
+    "title": "SHB chính thức nâng vốn điều lệ lên 53.228 tỷ đồng và tiếp tục thực hiện tăng vốn lên hơn 58.000 tỷ đồng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/shb-chinh-thuc-nang-von-dieu-le-len-53228-ty-dong-va-tiep-tuc-thuc-hien-tang-von-len-hon-58000-ty-dong-188261211131449797.chn",
+    "time": "11/12 13:30"
+   },
+   {
+    "title": "Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html",
+    "time": "11/12 13:08"
+   },
+   {
+    "title": "HDS mở rộng quy mô hoạt động trước thềm IPO và niêm yết",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hds-mo-rong-quy-mo-hoat-dong-truoc-them-ipo-va-niem-yet-188261211113814826.chn",
+    "time": "11/12 11:38"
+   },
+   {
+    "title": "Hai thái cực trong ngành ngân hàng: Nhà băng lớn nhất sàn chứng khoán rơi về đáy 4 năm, một ngân hàng nhỏ lên đỉnh 4 năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hai-thai-cuc-trong-nganh-ngan-hang-nha-bang-lon-nhat-san-chung-khoan-roi-ve-day-4-nam-mot-ngan-hang-nho-len-dinh-4-nam-188261211112920831.chn",
+    "time": "11/12 11:27"
+   },
    {
     "title": "Ngân hàng Nhà nước chấp thuận cho SHB nâng vốn điều lệ lên 53.228 tỷ đồng",
     "source": "VietnamNet",
@@ -158,7 +188,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 21 bài về chứng khoán từ 6 nguồn (00:00 11/12 – 11:23 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 31 bài về chứng khoán từ 6 nguồn (00:00 11/12 – 13:47 11/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -174,25 +204,85 @@
     "url": "https://cafef.vn/thi-truong-phai-sinh-soi-dong-giua-luc-ndt-chan-chang-buon-giao-dich-co-phieu-co-so-188261210223503135.chn"
    },
    {
+    "title": "Một công ty chứng khoán sắp \"phát\" hơn 500 tỷ cho cổ đông vào đầu năm mới",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-cong-ty-chung-khoan-sap-phat-hon-500-ty-cho-co-dong-vao-dau-nam-moi-188261211114805354.chn"
+   },
+   {
     "title": "Becamex Group chuẩn bị chia cổ tức bằng cổ phiếu tỷ lệ 14%",
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/becamex-group-chuan-bi-chia-co-tuc-bang-co-phieu-ty-le-14-188261211073002803.chn"
    },
    {
-    "title": "Chứng khoán Mỹ bán tháo khi nhà đầu tư bất an về cơn sốt AI và lạm phát, giá dầu tăng nhẹ",
-    "impact": "tieu-cuc",
-    "source": "VnEconomy",
-    "url": "https://vneconomy.vn/chung-khoan-my-ban-thao-khi-nha-dau-tu-bat-an-ve-con-sot-ai-va-lam-phat-gia-dau-tang-nhe.htm"
-   },
-   {
-    "title": "Lịch sử minh chứng mỗi lần Fed tăng lãi suất, diễn biến của VN-Index thường kém tích cực?",
-    "impact": "tich-cuc",
-    "source": "VnEconomy",
-    "url": "https://vneconomy.vn/lich-su-minh-chung-moi-lan-fed-tang-lai-suat-dien-bien-cua-vn-index-thuong-kem-tich-cuc.htm"
+    "title": "Tổng Công ty Bảo Minh chốt ngày đăng ký nhận cổ tức bằng tiền",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tong-cong-ty-bao-minh-chot-ngay-dang-ky-nhan-co-tuc-bang-tien-188261211131807684.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Tổng Công ty Bảo Minh chốt ngày đăng ký nhận cổ tức bằng tiền",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tong-cong-ty-bao-minh-chot-ngay-dang-ky-nhan-co-tuc-bang-tien-188261211131807684.chn",
+    "time": "11/12 13:18"
+   },
+   {
+    "title": "Ông Nguyễn Đỗ Lăng bất ngờ \"quay xe\" không bán 20 triệu cổ phiếu",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-nguyen-do-lang-bat-ngo-quay-xe-khong-ban-20-trieu-co-phieu-188261211131602043.chn",
+    "time": "11/12 13:15"
+   },
+   {
+    "title": "Hai thành viên quỹ Endurance Capital 'sang tay' 5,9 triệu cổ phiếu TNH",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hai-thanh-vien-quy-endurance-capital-sang-tay-59-trieu-co-phieu-tnh-188261211124641758.chn",
+    "time": "11/12 12:59"
+   },
+   {
+    "title": "SCIC tiếp tục bán đấu giá trọn lô hơn 79,2 triệu cổ phiếu SEA của Seaprodex",
+    "source": "CafeF",
+    "url": "https://cafef.vn/scic-tiep-tuc-ban-dau-gia-tron-lo-hon-792-trieu-co-phieu-sea-cua-seaprodex-188261211124610635.chn",
+    "time": "11/12 12:36"
+   },
+   {
+    "title": "Cổ đông Hong Kong nắm 45% vốn công ty ông Phạm Nhật Minh Hoàng",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/co-dong-hong-kong-nam-45-von-cong-ty-ong-pham-nhat-minh-hoang-10026121111062323.htm",
+    "time": "11/12 11:59"
+   },
+   {
+    "title": "Cổ phiếu tăng \"bốc\" hơn 85% chỉ sau chưa đầy 3 tuần, KienlongBank nói gì?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-tang-boc-hon-85-chi-sau-chua-day-3-tuan-kienlongbank-noi-gi-188261211114926854.chn",
+    "time": "11/12 11:58"
+   },
+   {
+    "title": "Một công ty chứng khoán sắp \"phát\" hơn 500 tỷ cho cổ đông vào đầu năm mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-cong-ty-chung-khoan-sap-phat-hon-500-ty-cho-co-dong-vao-dau-nam-moi-188261211114805354.chn",
+    "time": "11/12 11:55"
+   },
+   {
+    "title": "Tập đoàn Mitsubishi của Nhật Bản trở thành cổ đông Masan Consumer",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/tap-doan-mitsubishi-cua-nhat-ban-tro-thanh-co-dong-masan-consumer-100261211112220665.htm",
+    "time": "11/12 11:46"
+   },
+   {
+    "title": "HDS mở rộng quy mô hoạt động trước thềm IPO và niêm yết",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hds-mo-rong-quy-mo-hoat-dong-truoc-them-ipo-va-niem-yet-188261211113814826.chn",
+    "time": "11/12 11:38"
+   },
+   {
+    "title": "Hai thái cực trong ngành ngân hàng: Nhà băng lớn nhất sàn chứng khoán rơi về đáy 4 năm, một ngân hàng nhỏ lên đỉnh 4 năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hai-thai-cuc-trong-nganh-ngan-hang-nha-bang-lon-nhat-san-chung-khoan-roi-ve-day-4-nam-mot-ngan-hang-nho-len-dinh-4-nam-188261211112920831.chn",
+    "time": "11/12 11:27"
+   },
    {
     "title": "Masan Consumer đón cổ đông mới là 'gã khổng lồ' Nhật Bản: Lập đội chuyên trách để đưa hàng Việt ra thế giới",
     "source": "CafeF",
@@ -324,95 +414,49 @@
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 4,
-   "reason": "12 bài trong khung giờ, từ 7 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-hom-nay-11-12-pnj-giam-soc-4-trieu-dong-luong-vang-trong-nuoc-xuong-day-1-tuan-188261211104112366.chn",
-   "articles": [
-    {
-     "title": "Giá vàng hôm nay 11/12: PNJ giảm sốc 4 triệu đồng/lượng, vàng trong nước xuống đáy 1 tuần",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-hom-nay-11-12-pnj-giam-soc-4-trieu-dong-luong-vang-trong-nuoc-xuong-day-1-tuan-188261211104112366.chn",
-     "time": "11/12 10:41"
-    },
-    {
-     "title": "Giá vàng bạc 11/12: SJC, DOJI, Phú Quý, BTMC đồng loạt lao dốc",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-bac-11-12-sjc-doji-phu-quy-btmc-dong-loat-lao-doc-188261211101242239.chn",
-     "time": "11/12 10:22"
-    },
-    {
-     "title": "TPHCM sẽ không tiếp tục nắm giữ vốn tại SJC cùng 60 doanh nghiệp khác",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/tphcm-se-khong-tiep-tuc-nam-giu-von-tai-sjc-cung-60-doanh-nghiep-khac-20261211094659037.htm",
-     "time": "11/12 10:10"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 11/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải, Phú Quý đồng loạt giảm mạnh",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-11-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261211052724139.chn",
-     "time": "11/12 10:00"
-    },
-    {
-     "title": "Giá vàng hôm nay 11/12: Vàng SJC tuột dốc giảm tới 1,2 triệu/lượng",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
-     "time": "11/12 09:13"
-    },
-    {
-     "title": "Giá vàng 9999 Doji hôm nay 11/12/2026 bao nhiêu 1 chỉ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-11-12-2026-bao-nhieu-1-chi-188261211084722978.chn",
-     "time": "11/12 09:03"
-    },
-    {
-     "title": "Giá vàng hôm nay 11.12.2026: Bốc hơi 1,2 triệu đồng sau một đêm",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/gia-vang-hom-nay-11122026-boc-hoi-12-trieu-dong-sau-mot-dem-185261211084155945.htm",
-     "time": "11/12 08:51"
-    },
-    {
-     "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm",
-     "time": "11/12 07:49"
-    },
-    {
-     "title": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm",
-     "time": "11/12 07:29"
-    },
-    {
-     "title": "Vàng thế giới giảm mạnh nhất hai tuần, chênh lệch với giá SJC lên gần 20 triệu đồng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/vang-the-gioi-giam-manh-nhat-hai-tuan-chenh-lech-voi-gia-sjc-len-gan-20-trieu-dong-20261211000925664.htm",
-     "time": "11/12 06:34"
-    },
-    {
-     "title": "Giá vàng mất tới 113 USD/ounce sau khi Mỹ công bố CPI tháng 11",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm",
-     "time": "11/12 05:02"
-    },
-    {
-     "title": "WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html",
-     "time": "11/12 02:56"
-    }
-   ]
-  },
-  {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 3 nguồn.",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/viet-nam-se-co-them-7-san-bay-moi-185261211102208844.htm",
+   "heat": 5,
+   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/tu-127m-tren-cao-den-hon-231000-coc-duoi-dat-ben-trong-cong-truong-san-bay-gia-binh-188261211130643013.chn",
    "articles": [
+    {
+     "title": "Từ 127m trên cao đến hơn 231.000 cọc dưới đất: Bên trong công trường sân bay Gia Bình",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tu-127m-tren-cao-den-hon-231000-coc-duoi-dat-ben-trong-cong-truong-san-bay-gia-binh-188261211130643013.chn",
+     "time": "11/12 13:30"
+    },
+    {
+     "title": "Vành đai 4 phía Bắc Hà Nội tăng tốc thi công các hạng mục trọng điểm",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vanh-dai-4-phia-bac-ha-noi-tang-toc-thi-cong-cac-hang-muc-trong-diem-188261211115126365.chn",
+     "time": "11/12 12:54"
+    },
+    {
+     "title": "Cao tốc Bắc - Nam qua Đắk Lắk xuất hiện ổ gà, bong tróc sau hơn 6 tháng thông xe",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cao-toc-bac-nam-qua-dak-lak-xuat-hien-o-ga-bong-troc-sau-hon-6-thang-thong-xe-188261211102426045.chn",
+     "time": "11/12 12:41"
+    },
+    {
+     "title": "Viettel giới thiệu hạ tầng AI tại Triển lãm Quốc phòng quốc tế",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viettel-gioi-thieu-ha-tang-ai-tai-trien-lam-quoc-phong-quoc-te-188261211115600495.chn",
+     "time": "11/12 11:55"
+    },
+    {
+     "title": "Tập đoàn của tỷ phú Nguyễn Thị Phương Thảo nghiên cứu tuyến metro gần 54km, vốn dự kiến 157.000 tỷ đồng tại TP.HCM, liên danh 4 nhà thầu Hàn - Việt tham gia",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tap-doan-cua-ty-phu-nguyen-thi-phuong-thao-nghien-cuu-tuyen-metro-gan-54km-von-du-kien-157000-ty-dong-tai-tphcm-lien-danh-4-nha-thau-han-viet-tham-gia-188261211113614014.chn",
+     "time": "11/12 11:36"
+    },
+    {
+     "title": "Về Việt Nam chữa ho, ra sân bay về Úc mới biết bị tạm hoãn xuất cảnh, Thuế TP.HCM chỉ đạo xử lý ngay",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/ve-viet-nam-chua-ho-ra-san-bay-ve-uc-moi-biet-bi-tam-hoan-xuat-canh-thue-tphcm-chi-dao-xu-ly-ngay-10026120915453043.htm",
+     "time": "11/12 11:16"
+    },
     {
      "title": "Việt Nam sẽ có thêm 7 sân bay mới",
      "source": "Thanh Niên",
@@ -482,18 +526,160 @@
    ]
   },
   {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 5,
+   "reason": "15 bài trong khung giờ, từ 7 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-11-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261211052724139.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn chiều 11/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải, Phú Quý",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-11-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261211052724139.chn",
+     "time": "11/12 13:42"
+    },
+    {
+     "title": "Giá vàng hôm nay 11/12: SJC giảm 1,2 triệu đồng/lượng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-11-12-sjc-giam-12-trieu-dong-luong-188261211125631543.chn",
+     "time": "11/12 12:56"
+    },
+    {
+     "title": "Giá vàng thế giới mất gần 200 USD/ounce, trong nước giảm 1,2 triệu đồng/lượng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-mat-gan-200-usd-ounce-trong-nuoc-giam-12-trieu-dong-luong-100261211115811059.htm",
+     "time": "11/12 12:05"
+    },
+    {
+     "title": "Vàng trong nước, thế giới đồng loạt giảm mạnh",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vang-trong-nuoc-the-gioi-dong-loat-giam-manh-20261211093558948.htm",
+     "time": "11/12 11:29"
+    },
+    {
+     "title": "Giá vàng hôm nay 11/12: PNJ giảm sốc 4 triệu đồng/lượng, vàng trong nước xuống đáy 1 tuần",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-11-12-pnj-giam-soc-4-trieu-dong-luong-vang-trong-nuoc-xuong-day-1-tuan-188261211104112366.chn",
+     "time": "11/12 10:41"
+    },
+    {
+     "title": "Giá vàng bạc 11/12: SJC, DOJI, Phú Quý, BTMC đồng loạt lao dốc",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-bac-11-12-sjc-doji-phu-quy-btmc-dong-loat-lao-doc-188261211101242239.chn",
+     "time": "11/12 10:22"
+    },
+    {
+     "title": "TPHCM sẽ không tiếp tục nắm giữ vốn tại SJC cùng 60 doanh nghiệp khác",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/tphcm-se-khong-tiep-tuc-nam-giu-von-tai-sjc-cung-60-doanh-nghiep-khac-20261211094659037.htm",
+     "time": "11/12 10:10"
+    },
+    {
+     "title": "Giá vàng hôm nay 11/12: Vàng SJC tuột dốc giảm tới 1,2 triệu/lượng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
+     "time": "11/12 09:13"
+    },
+    {
+     "title": "Giá vàng 9999 Doji hôm nay 11/12/2026 bao nhiêu 1 chỉ?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-11-12-2026-bao-nhieu-1-chi-188261211084722978.chn",
+     "time": "11/12 09:03"
+    },
+    {
+     "title": "Giá vàng hôm nay 11.12.2026: Bốc hơi 1,2 triệu đồng sau một đêm",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-hom-nay-11122026-boc-hoi-12-trieu-dong-sau-mot-dem-185261211084155945.htm",
+     "time": "11/12 08:51"
+    },
+    {
+     "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm",
+     "time": "11/12 07:49"
+    },
+    {
+     "title": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm",
+     "time": "11/12 07:29"
+    },
+    {
+     "title": "Vàng thế giới giảm mạnh nhất hai tuần, chênh lệch với giá SJC lên gần 20 triệu đồng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vang-the-gioi-giam-manh-nhat-hai-tuan-chenh-lech-voi-gia-sjc-len-gan-20-trieu-dong-20261211000925664.htm",
+     "time": "11/12 06:34"
+    },
+    {
+     "title": "Giá vàng mất tới 113 USD/ounce sau khi Mỹ công bố CPI tháng 11",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm",
+     "time": "11/12 05:02"
+    },
+    {
+     "title": "WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html",
+     "time": "11/12 02:56"
+    }
+   ]
+  },
+  {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 3,
-   "reason": "7 bài trong khung giờ, từ 3 nguồn.",
+   "heat": 4,
+   "reason": "14 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/luat-nha-o-nam-2026-dot-pha-chinh-sach-gia-tang-co-hoi-an-cu-188261211111452856.chn",
+   "url": "https://cafef.vn/hodeco-group-va-cach-tiep-can-chat-luong-song-trong-phat-trien-bat-dong-san-188261211110122964.chn",
    "articles": [
+    {
+     "title": "HODECO GROUP và cách tiếp cận chất lượng sống trong phát triển bất động sản",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hodeco-group-va-cach-tiep-can-chat-luong-song-trong-phat-trien-bat-dong-san-188261211110122964.chn",
+     "time": "11/12 13:30"
+    },
+    {
+     "title": "Tây Ninh khởi công khu công nghiệp 5.060 tỉ đồng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/tay-ninh-khoi-cong-khu-cong-nghiep-5060-ti-dong-o-xa-tan-tap-185261211113133661.htm",
+     "time": "11/12 12:52"
+    },
+    {
+     "title": "Sau 5 lần đấu giá, 3.790 căn hộ tái định cư Thủ Thiêm được bán hơn 18.313 tỷ",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sau-5-lan-dau-gia-3790-can-ho-tai-dinh-cu-thu-thiem-duoc-ban-hon-18313-ty-188261211114502505.chn",
+     "time": "11/12 12:40"
+    },
+    {
+     "title": "Gần 3.800 căn hộ ở Thủ Thiêm được đấu giá thành công hơn 18.300 tỷ đồng",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/gan-3-800-can-ho-o-thu-thiem-duoc-dau-gia-thanh-cong-hon-18-300-ty-dong-5155009.html",
+     "time": "11/12 12:24"
+    },
+    {
+     "title": "Sau bất động sản, tỷ phú gốc Thanh Hóa đang đổ hàng chục nghìn tỷ vào cuộc chơi mới: Xây phim trường cổ trang quy mô lớn chưa từng có tại Việt Nam, biến giải trí thành cỗ máy kiếm tiền",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sau-bat-dong-san-ty-phu-goc-thanh-hoa-dang-do-hang-chuc-nghin-ty-vao-cuoc-choi-moi-xay-phim-truong-co-trang-quy-mo-lon-chua-tung-co-tai-viet-nam-bien-giai-tri-thanh-co-may-kiem-tien-188261211112318803.chn",
+     "time": "11/12 11:23"
+    },
+    {
+     "title": "Nhà ở xã hội của Vinhomes ở Hưng Yên hơn 24 triệu một m2",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/nha-o-xa-hoi-cua-vinhomes-o-hung-yen-hon-24-trieu-mot-m2-5154962.html",
+     "time": "11/12 11:18"
+    },
     {
      "title": "Luật Nhà ở năm 2026: Đột phá chính sách, gia tăng cơ hội an cư",
      "source": "CafeF",
      "url": "https://cafef.vn/luat-nha-o-nam-2026-dot-pha-chinh-sach-gia-tang-co-hoi-an-cu-188261211111452856.chn",
      "time": "11/12 11:14"
+    },
+    {
+     "title": "Đồng Tâm Group rót hơn 5.000 tỉ đồng xây thêm khu công nghiệp cạnh Cảng quốc tế Long An",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/dong-tam-group-rot-hon-5000-ti-dong-xay-them-khu-cong-nghiep-canh-cang-quoc-te-long-an-10026121110383576.htm",
+     "time": "11/12 11:11"
     },
     {
      "title": "Căn hộ dưới 50 triệu đồng/m2 giữ đà tăng ở nhiều dự án tại TPHCM",
@@ -537,7 +723,7 @@
    "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "4 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "5 bài trong khung giờ, từ 4 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/bai-toan-thoat-mac-nguyen-lieu-gia-re-cua-ca-phe-robusta-viet-5154737.html",
    "articles": [
@@ -552,6 +738,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/4000-ha-ca-phe-cua-bau-duc-dat-chuan-quoc-te-mo-duong-vao-thi-truong-au-my-nhat-ky-vong-thu-hang-tram-ty-ngay-nam-dau-188261211093051824.chn",
      "time": "11/12 09:59"
+    },
+    {
+     "title": "Giá cả đầu ngày: Tranh gạo tiền triệu đón Tết; Cua gạch có thể lên đến 900.000 đồng/kg",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-ca-dau-ngay-tranh-gao-tien-trieu-don-tet-cua-gach-co-the-len-den-900000-dong-kg-100261211073604789.htm",
+     "time": "11/12 09:39"
     },
     {
      "title": "WinMart giảm giá thực phẩm tươi sống, thêm lựa chọn tiết kiệm dịp cuối năm",
@@ -571,10 +763,16 @@
    "name": "Hàng không – logistics",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "3 bài trong khung giờ, từ 2 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/day-nhanh-tien-do-bao-dam-chat-luong-du-an-cang-hang-khong-quoc-te-gia-binh-188261211081318792.chn",
+   "reason": "4 bài trong khung giờ, từ 3 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/vietjet-mo-duong-bay-ket-noi-ha-noi-almaty-va-berlin-5155011.html",
    "articles": [
+    {
+     "title": "Vietjet mở đường bay kết nối Hà Nội, Almaty và Berlin",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/vietjet-mo-duong-bay-ket-noi-ha-noi-almaty-va-berlin-5155011.html",
+     "time": "11/12 12:00"
+    },
     {
      "title": "Đẩy nhanh tiến độ, bảo đảm chất lượng dự án Cảng hàng không quốc tế Gia Bình",
      "source": "CafeF",
@@ -599,14 +797,14 @@
  "rss": {
   "window": [
    "2026-12-11T00:00:00+07:00",
-   "2026-12-11T11:23:53+07:00"
+   "2026-12-11T13:47:16+07:00"
   ],
   "sources": {
-   "CafeF": 36,
-   "Dân trí": 8,
-   "Thanh Niên": 5,
-   "Tuổi Trẻ": 5,
-   "VnExpress": 5,
+   "CafeF": 55,
+   "Tuổi Trẻ": 11,
+   "Dân trí": 10,
+   "VnExpress": 10,
+   "Thanh Niên": 6,
    "VietnamNet": 4,
    "Vietstock": 4,
    "VnEconomy": 3
