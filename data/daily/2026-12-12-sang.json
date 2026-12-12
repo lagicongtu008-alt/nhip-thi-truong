@@ -3,7 +3,7 @@
  "label": "Sáng 12/12/2026 (thứ Bảy)",
  "date": "2026-12-12",
  "session": "sang",
- "updatedAt": "2026-12-12T19:28:50+07:00",
+ "updatedAt": "2026-12-12T22:36:07+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 29 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 11/12 – 12:00 12/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -218,7 +218,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 42 bài về chứng khoán từ 6 nguồn (12:00 11/12 – 12:00 12/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 40 bài về chứng khoán từ 6 nguồn (12:00 11/12 – 12:00 12/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -404,12 +404,6 @@
     "time": "11/12 18:02"
    },
    {
-    "title": "Đón 'sóng' chuyển sàn HoSE, chuyên gia chỉ ra ba tiêu chí chọn cổ phiếu",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/don-song-chuyen-san-hose-chuyen-gia-chi-ra-ba-tieu-chi-chon-co-phieu-100261211162921088.htm",
-    "time": "11/12 17:21"
-   },
-   {
     "title": "Một mã bất động sản KCN bất ngờ bị bán ròng gần 700 tỷ đồng phiên cuối tuần",
     "source": "CafeF",
     "url": "https://cafef.vn/mot-ma-bat-dong-san-kcn-bat-ngo-bi-ban-rong-gan-700-ty-dong-phien-cuoi-tuan-188261211171628703.chn",
@@ -444,12 +438,6 @@
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/co-phieu-pnj-bat-ngo-tang-tran-truoc-ap-luc-thanh-khoan-kim-cuong-20261211154510245.htm",
     "time": "11/12 15:53"
-   },
-   {
-    "title": "PNJ bất ngờ hút dòng tiền, một cổ phiếu dược giảm sàn 17 phiên liên tiếp",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/pnj-bat-ngo-hut-dong-tien-mot-co-phieu-duoc-giam-san-17-phien-lien-tiep-10026121115411661.htm",
-    "time": "11/12 15:49"
    },
    {
     "title": "Phát hành trái phiếu doanh nghiệp ra công chúng tăng gần 12 lần trong tháng 11, ngân hàng chiếm 69%",
@@ -643,7 +631,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "15 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/viet-nam-dang-xay-dung-tuyen-cao-toc-121km-qua-dia-hinh-hiem-tro-bac-nhat-dong-bac-von-dau-tu-26000-ty-dong-co-64-cay-cau-hang-loat-ham-xuyen-nui-ket-noi-2-tinh-bien-gioi-188261212091901309.chn",
    "articles": [
@@ -736,18 +724,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/tu-127m-tren-cao-den-hon-231000-coc-duoi-dat-ben-trong-cong-truong-san-bay-gia-binh-188261211130643013.chn",
      "time": "11/12 13:30"
-    },
-    {
-     "title": "Vành đai 4 phía Bắc Hà Nội tăng tốc thi công các hạng mục trọng điểm",
-     "source": "CafeF",
-     "url": "https://cafef.vn/vanh-dai-4-phia-bac-ha-noi-tang-toc-thi-cong-cac-hang-muc-trong-diem-188261211115126365.chn",
-     "time": "11/12 12:54"
-    },
-    {
-     "title": "Cao tốc Bắc - Nam qua Đắk Lắk xuất hiện ổ gà, bong tróc sau hơn 6 tháng thông xe",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cao-toc-bac-nam-qua-dak-lak-xuat-hien-o-ga-bong-troc-sau-hon-6-thang-thong-xe-188261211102426045.chn",
-     "time": "11/12 12:41"
     }
    ]
   },
@@ -944,12 +920,12 @@
    "2026-12-12T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 69,
+   "CafeF": 65,
    "Dân trí": 15,
    "VnExpress": 15,
    "Thanh Niên": 12,
-   "Tuổi Trẻ": 12,
    "VietnamNet": 12,
+   "Tuổi Trẻ": 9,
    "VnEconomy": 7,
    "Vietstock": 6
   },
