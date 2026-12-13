@@ -3,7 +3,7 @@
  "label": "Sáng 13/12/2026 (Chủ nhật)",
  "date": "2026-12-13",
  "session": "sang",
- "updatedAt": "2026-12-13T17:17:17+07:00",
+ "updatedAt": "2026-12-13T21:26:34+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 15 bài về ngân hàng – tiền tệ từ 4 nguồn (12:00 12/12 – 12:00 13/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -291,7 +291,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "13 bài trong khung giờ, từ 4 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
    "articles": [
@@ -372,12 +372,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/pho-chu-tich-hdqt-misa-nhieu-chu-doanh-nghiep-nghi-duong-bat-dong-san-da-tu-dung-ai-lam-phan-mem-du-chang-biet-gi-ve-lap-trinh-188261212092853951.chn",
      "time": "12/12 12:31"
-    },
-    {
-     "title": "Phó Thủ tướng Phạm Gia Túc dự khởi công Khu công nghiệp Minh Hưng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/pho-thu-tuong-pham-gia-tuc-du-khoi-cong-khu-cong-nghiep-minh-hung-100261212112412399.htm",
-     "time": "12/12 12:25"
     }
    ]
   },
@@ -519,7 +513,7 @@
    "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "9 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "8 bài trong khung giờ, từ 4 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/ngay-cua-pho-dau-chi-co-moi-pho-con-co-sac-mau-ocop-va-thuc-pham-tien-loi-100261213114042051.htm",
    "articles": [
@@ -570,12 +564,6 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/1347-lo-thuoc-cua-traphaco-dung-phu-gia-thuc-pham-nam-2026-cong-ty-kinh-doanh-ra-sao-100261212111825439.htm",
      "time": "12/12 13:35"
-    },
-    {
-     "title": "Khu vực biển quy hoạch làm du lịch, nuôi trồng thủy sản, logistics... có thể được đấu giá từ 1-7-2027",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/khu-vuc-bien-quy-hoach-lam-du-lich-nuoi-trong-thuy-san-logistics-co-the-duoc-dau-gia-tu-1-7-2027-100261211222707658.htm",
-     "time": "12/12 12:39"
     }
    ]
   },
@@ -634,7 +622,7 @@
   "sources": {
    "CafeF": 37,
    "Dân trí": 12,
-   "Tuổi Trẻ": 12,
+   "Tuổi Trẻ": 10,
    "Thanh Niên": 9,
    "VnExpress": 8,
    "VietnamNet": 6,
