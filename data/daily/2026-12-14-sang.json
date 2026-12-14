@@ -3,7 +3,7 @@
  "label": "Sáng 14/12/2026 (thứ Hai)",
  "date": "2026-12-14",
  "session": "sang",
- "updatedAt": "2026-12-14T17:59:19+07:00",
+ "updatedAt": "2026-12-14T22:38:58+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 24 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 13/12 – 12:00 14/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -512,22 +512,22 @@
      "time": "13/12 20:02"
     },
     {
-     "title": "Hà Nội đề xuất tiếp nhận quản lý hơn 10 km cao tốc Hà Nội - Thái Nguyên",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-de-xuat-tiep-nhan-quan-ly-hon-10-km-cao-toc-ha-noi-thai-nguyen-188261213172928968.chn",
-     "time": "13/12 18:15"
-    },
-    {
-     "title": "Tòa tháp cao 186m mang thương hiệu khách sạn nổi tiếng thế giới lập cột mốc đặc biệt: Hoàn thành sàn tầng 30 chỉ trong 72 giờ, nhà thầu là DN của ông Nguyễn Bá Dương",
-     "source": "CafeF",
-     "url": "https://cafef.vn/toa-thap-cao-186m-mang-thuong-hieu-khach-san-noi-tieng-the-gioi-lap-cot-moc-dac-biet-hoan-thanh-san-tang-30-chi-trong-72-gio-nha-thau-la-dn-cua-ong-nguyen-ba-duong-188261213171322781.chn",
-     "time": "13/12 17:08"
-    },
-    {
      "title": "Vụ ‘về Việt Nam chữa ho, ra sân bay về Úc mới biết bị tạm hoãn xuất cảnh’: Làm sao chặn nạn mạo danh?",
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/vu-ve-viet-nam-chua-ho-ra-san-bay-ve-uc-moi-biet-bi-tam-hoan-xuat-canh-lam-sao-chan-nan-mao-danh-100261212201208745.htm",
      "time": "13/12 15:59"
+    },
+    {
+     "title": "Sân bay Điện Biên hướng tới công suất 3 triệu hành khách mỗi năm",
+     "source": "CafeF",
+     "url": "https://cafef.vn/san-bay-dien-bien-huong-toi-cong-suat-3-trieu-hanh-khach-moi-nam-18826121313325617.chn",
+     "time": "13/12 15:19"
+    },
+    {
+     "title": "SHB khởi công Trụ sở chính tại lõi Thủ đô, kiến tạo điểm nhấn kiến trúc giao thoa bản sắc Việt và tinh thần thời đại",
+     "source": "CafeF",
+     "url": "https://cafef.vn/shb-khoi-cong-tru-so-chinh-tai-loi-thu-do-kien-tao-diem-nhan-kien-truc-giao-thoa-ban-sac-viet-va-tinh-than-thoi-dai-188261213151421122.chn",
+     "time": "13/12 15:14"
     }
    ]
   },
@@ -535,7 +535,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 3 nguồn.",
+   "reason": "12 bài trong khung giờ, từ 3 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/dia-oc-van-xuan-duoc-chuyen-hon-8-100-m2-dat-nong-nghiep-lam-chung-cu-25-tang-5155856.html",
    "articles": [
@@ -598,18 +598,6 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-giam-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
      "time": "13/12 20:20"
-    },
-    {
-     "title": "Nhiều dự án phải rà soát quy hoạch, nghĩa vụ tài chính trước khi cấp sổ",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nhieu-du-an-phai-ra-soat-quy-hoach-nghia-vu-tai-chinh-truoc-khi-cap-so-18826121312173062.chn",
-     "time": "13/12 15:51"
-    },
-    {
-     "title": "Nên giữ hay bán bất động sản cuối năm 2026?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nen-giu-hay-ban-bat-dong-san-cuoi-nam-2026-188261213145744122.chn",
-     "time": "13/12 15:30"
     },
     {
      "title": "Đã nộp đủ tiền sử dụng đất, có được đề nghị tính lại?",
@@ -763,10 +751,16 @@
    "name": "Hàng không – logistics",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 5 nguồn.",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/fedex-va-vietnam-airlines-hop-tac-phat-trien-ha-tang-logistics-thuong-mai-toan-cau-185261214111239424.htm",
+   "reason": "7 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-gap-loat-doanh-nghiep-logistics-hang-khong-my-5155816.html",
    "articles": [
+    {
+     "title": "Tổng Bí thư, Chủ tịch nước gặp loạt doanh nghiệp logistics, hàng không Mỹ",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-gap-loat-doanh-nghiep-logistics-hang-khong-my-5155816.html",
+     "time": "14/12 11:50"
+    },
     {
      "title": "FedEx và Vietnam Airlines hợp tác phát triển hạ tầng logistics thương mại toàn cầu",
      "source": "Thanh Niên",
@@ -812,11 +806,11 @@
    "2026-12-14T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 59,
-   "VnExpress": 13,
+   "CafeF": 55,
+   "VnExpress": 14,
    "Dân trí": 12,
-   "Tuổi Trẻ": 11,
    "Thanh Niên": 8,
+   "Tuổi Trẻ": 7,
    "VnEconomy": 7,
    "VietnamNet": 6,
    "Vietstock": 6
