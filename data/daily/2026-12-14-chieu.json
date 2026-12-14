@@ -3,17 +3,29 @@
  "label": "Chiều 14/12/2026 (thứ Hai)",
  "date": "2026-12-14",
  "session": "chieu",
- "updatedAt": "2026-12-14T08:19:38+07:00",
+ "updatedAt": "2026-12-14T09:28:40+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 6 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 14/12 – 08:19 14/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 8 bài về ngân hàng – tiền tệ từ 4 nguồn (00:00 14/12 – 09:28 14/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chạy chỉ tiêu bán chéo sản phẩm",
+    "impact": "trung-tinh",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chay-chi-tieu-ban-cheo-san-pham-5154790.html"
+   },
    {
     "title": "VIB iDepo Pace: Tiết kiệm gửi góp từ 1 triệu đồng, lãi suất đến 8,5%/năm",
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/vib-idepo-pace-tiet-kiem-gui-gop-tu-1-trieu-dong-lai-suat-den-85-nam-188261213211023135.chn"
+   },
+   {
+    "title": "Giá USD hôm nay 14.12.2026: Tỷ giá trung tâm lần đầu vượt 25.700 đồng",
+    "impact": "trung-tinh",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/gia-usd-hom-nay-14122026-ty-gia-trung-tam-lan-dau-vuot-25700-dong-185261214083559742.htm"
    },
    {
     "title": "Màn lội ngược dòng nghẹt thở và \"mùa hội\" màu cờ sắc áo của giới banker",
@@ -26,21 +38,21 @@
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/ceo-kienlongbank-noi-gi-ve-mo-hinh-ngan-hang-dau-tu-va-quan-ly-gia-san-cao-cap-188261214075341267.chn"
-   },
-   {
-    "title": "Hơn 1.200 phòng chờ, phí ngoại tệ 0,9%: Thẻ ACB Privilege có gì mà cộng đồng review chú ý?",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/hon-1200-phong-cho-phi-ngoai-te-09-the-acb-privilege-co-gi-ma-cong-dong-review-chu-y-188261214072134066.chn"
-   },
-   {
-    "title": "Doanh nghiệp mong giảm lãi suất, tăng đơn hàng để thúc đẩy tăng trưởng",
-    "impact": "tich-cuc",
-    "source": "CafeF",
-    "url": "https://cafef.vn/doanh-nghiep-mong-giam-lai-suat-tang-don-hang-de-thuc-day-tang-truong-188261214073013901.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chạy chỉ tiêu bán chéo sản phẩm",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chay-chi-tieu-ban-cheo-san-pham-5154790.html",
+    "time": "14/12 09:03"
+   },
+   {
+    "title": "Giá USD hôm nay 14.12.2026: Tỷ giá trung tâm lần đầu vượt 25.700 đồng",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/gia-usd-hom-nay-14122026-ty-gia-trung-tam-lan-dau-vuot-25700-dong-185261214083559742.htm",
+    "time": "14/12 08:45"
+   },
    {
     "title": "Màn lội ngược dòng nghẹt thở và \"mùa hội\" màu cờ sắc áo của giới banker",
     "source": "CafeF",
@@ -80,9 +92,15 @@
   ]
  },
  "securities": {
-  "summary": "Có 6 bài về chứng khoán từ 4 nguồn (00:00 14/12 – 08:19 14/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 8 bài về chứng khoán từ 4 nguồn (00:00 14/12 – 09:28 14/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Đọc nhanh 14-12: Giá dầu giảm, Chứng khoán UP lại muốn phát hành cổ phiếu",
+    "impact": "tieu-cuc",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-14-12-gia-dau-giam-chung-khoan-up-lai-muon-phat-hanh-co-phieu-100261214074941413.htm"
+   },
    {
     "title": "Chứng khoán tuần mới: VN-Index chờ dòng tiền 'tiếp sức', kỳ vọng trở lại mốc 1.700 điểm",
     "impact": "tich-cuc",
@@ -96,25 +114,31 @@
     "url": "https://cafef.vn/vn-index-dang-duoi-1700-diem-nhung-mot-con-so-da-len-toi-gan-3700-diem-cao-ky-luc-188261213153001525.chn"
    },
    {
+    "title": "Top cổ phiếu đáng chú ý đầu phiên 14/12",
+    "impact": "tieu-cuc",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1412-830-1523371.htm"
+   },
+   {
     "title": "VN-Index giằng co trong biên độ 1630-1680",
     "impact": "trung-tinh",
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/vn-index-giang-co-trong-bien-do-1630-1680.htm"
-   },
-   {
-    "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn"
-   },
-   {
-    "title": "SGI Capital: Không bán được bất động sản, một bộ phận nhà đầu tư phải bán chứng khoán để trang trải",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/sgi-capital-khong-ban-duoc-bat-dong-san-mot-bo-phan-nha-dau-tu-phai-ban-chung-khoan-de-trang-trai-188261213223227343.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Đọc nhanh 14-12: Giá dầu giảm, Chứng khoán UP lại muốn phát hành cổ phiếu",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/doc-nhanh-14-12-gia-dau-giam-chung-khoan-up-lai-muon-phat-hanh-co-phieu-100261214074941413.htm",
+    "time": "14/12 08:05"
+   },
+   {
+    "title": "Top cổ phiếu đáng chú ý đầu phiên 14/12",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1412-830-1523371.htm",
+    "time": "14/12 08:00"
+   },
    {
     "title": "VN-Index giằng co trong biên độ 1630-1680",
     "source": "VnEconomy",
@@ -159,10 +183,22 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "7 bài trong khung giờ, từ 6 nguồn.",
-   "source": "VnEconomy",
-   "url": "https://vneconomy.vn/gia-vang-tuan-nay-xu-huong-tang-cua-usd-van-la-tro-ngai-lon-nhat.htm",
+   "reason": "8 bài trong khung giờ, từ 7 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-14-12-vang-mieng-sjc-giam-2-trieu-dong-luong-2584413.html",
    "articles": [
+    {
+     "title": "Giá vàng hôm nay 14/12: SJC đi ngang ở mức 136 triệu đồng/lượng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-14-12-vang-mieng-sjc-giam-2-trieu-dong-luong-2584413.html",
+     "time": "14/12 09:11"
+    },
+    {
+     "title": "Giá vàng hôm nay 14.12.2026: Thị trường ảm đạm ngay mùa cao điểm",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-hom-nay-14122026-thi-truong-am-dam-ngay-mua-cao-diem-185261214084400376.htm",
+     "time": "14/12 08:55"
+    },
     {
      "title": "Giá vàng tuần này: Xu hướng tăng của USD vẫn là trở ngại lớn nhất",
      "source": "VnEconomy",
@@ -188,12 +224,6 @@
      "time": "14/12 06:20"
     },
     {
-     "title": "Giá vàng hôm nay 14/12: Thế giới dự báo đi lên, SJC giảm 2 triệu đồng/lượng",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-14-12-vang-mieng-sjc-giam-2-trieu-dong-luong-2584413.html",
-     "time": "14/12 05:16"
-    },
-    {
      "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
      "source": "VnExpress",
      "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html",
@@ -211,10 +241,16 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "4 bài trong khung giờ, từ 2 nguồn.",
+   "reason": "5 bài trong khung giờ, từ 2 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/chan-dung-chu-dau-tu-du-an-khu-nha-o-xa-hoi-vinh-thanh-hon-6257-ty-dong-188261214081608375.chn",
+   "url": "https://cafef.vn/bo-tri-khu-vuc-sac-xe-dien-chung-cu-sao-cho-dung-188261214084030773.chn",
    "articles": [
+    {
+     "title": "Bố trí khu vực sạc xe điện chung cư sao cho đúng?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/bo-tri-khu-vuc-sac-xe-dien-chung-cu-sao-cho-dung-188261214084030773.chn",
+     "time": "14/12 08:40"
+    },
     {
      "title": "'Chân dung' chủ đầu tư Dự án Khu nhà ở xã hội Vĩnh Thanh hơn 6.257 tỷ đồng",
      "source": "CafeF",
@@ -245,10 +281,16 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "3 bài trong khung giờ, từ 1 nguồn.",
+   "reason": "4 bài trong khung giờ, từ 1 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/buoc-tien-moi-trong-noi-dia-hoa-nganh-duong-sat-188261212152151406.chn",
+   "url": "https://cafef.vn/viet-nam-co-1-hon-dao-dep-bac-nhat-chau-a-lien-tuc-duoc-oscar-du-lich-vinh-danh-dang-phat-trien-loat-dai-cong-trinh-co-tong-von-dau-tu-hon-186000-ty-dong-tiem-can-mo-hinh-cua-singapore-dubai-188261214081907539.chn",
    "articles": [
+    {
+     "title": "Việt Nam có 1 hòn đảo đẹp bậc nhất châu Á, liên tục được Oscar du lịch vinh danh: Đang phát triển loạt đại công trình có tổng vốn đầu tư hơn 186.000 tỷ đồng, tiệm cận mô hình của Singapore, Dubai",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-co-1-hon-dao-dep-bac-nhat-chau-a-lien-tuc-duoc-oscar-du-lich-vinh-danh-dang-phat-trien-loat-dai-cong-trinh-co-tong-von-dau-tu-hon-186000-ty-dong-tiem-can-mo-hinh-cua-singapore-dubai-188261214081907539.chn",
+     "time": "14/12 08:18"
+    },
     {
      "title": "Bước tiến mới trong nội địa hóa ngành đường sắt",
      "source": "CafeF",
@@ -272,11 +314,17 @@
   {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
-   "heat": 1,
-   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
-   "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/kangaroo-phat-huy-the-manh-lien-doanh-viet-nhat-nang-tam-cong-nghe-cham-soc-suc-khoe-20261213205149654.htm",
+   "heat": 2,
+   "reason": "3 bài trong khung giờ, từ 2 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/chan-dong-dna-quy-dau-tu-dung-sau-pizza4ps-va-loat-startup-sap-dong-cua-sau-13-nam-hoat-dong-lo-luy-ke-gan-9000-ty-dong-188261214082427056.chn",
    "articles": [
+    {
+     "title": "Chấn động ĐNÁ: Quỹ đầu tư đứng sau Pizza4P’s và loạt startup sắp đóng cửa sau 13 năm hoạt động, lỗ lũy kế gần 9.000 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/chan-dong-dna-quy-dau-tu-dung-sau-pizza4ps-va-loat-startup-sap-dong-cua-sau-13-nam-hoat-dong-lo-luy-ke-gan-9000-ty-dong-188261214082427056.chn",
+     "time": "14/12 09:18"
+    },
     {
      "title": "Kangaroo phát huy thế mạnh liên doanh Việt - Nhật, nâng tầm công nghệ chăm sóc sức khỏe",
      "source": "Dân trí",
@@ -294,11 +342,17 @@
   {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
-   "heat": 1,
-   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
-   "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/gia-dau-roi-ve-day-4-thang-cac-nuoc-vung-vinh-dua-giam-gia-giu-khach-20261214072341437.htm",
+   "heat": 2,
+   "reason": "3 bài trong khung giờ, từ 3 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/doc-nhanh-14-12-gia-dau-giam-chung-khoan-up-lai-muon-phat-hanh-co-phieu-100261214074941413.htm",
    "articles": [
+    {
+     "title": "Đọc nhanh 14-12: Giá dầu giảm, Chứng khoán UP lại muốn phát hành cổ phiếu",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/doc-nhanh-14-12-gia-dau-giam-chung-khoan-up-lai-muon-phat-hanh-co-phieu-100261214074941413.htm",
+     "time": "14/12 08:05"
+    },
     {
      "title": "Giá dầu rơi về đáy 4 tháng, các nước vùng Vịnh đua giảm giá giữ khách",
      "source": "Dân trí",
@@ -317,17 +371,17 @@
  "rss": {
   "window": [
    "2026-12-14T00:00:00+07:00",
-   "2026-12-14T08:19:38+07:00"
+   "2026-12-14T09:28:40+07:00"
   ],
   "sources": {
-   "CafeF": 16,
+   "CafeF": 19,
+   "Dân trí": 4,
    "VietnamNet": 4,
-   "Dân trí": 3,
-   "VnExpress": 3,
-   "Tuổi Trẻ": 2,
-   "VnEconomy": 2,
-   "Thanh Niên": 1,
-   "Vietstock": 1
+   "VnExpress": 4,
+   "Thanh Niên": 3,
+   "Tuổi Trẻ": 3,
+   "Vietstock": 2,
+   "VnEconomy": 2
   },
   "failed": []
  }
