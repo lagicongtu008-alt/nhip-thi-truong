@@ -3,10 +3,10 @@
  "label": "Sáng 16/12/2026 (thứ Tư)",
  "date": "2026-12-16",
  "session": "sang",
- "updatedAt": "2026-12-16T00:02:37+07:00",
+ "updatedAt": "2026-12-16T03:19:54+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 21 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 15/12 – 00:02 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 23 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 15/12 – 03:19 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -41,6 +41,18 @@
    }
   ],
   "articles": [
+   {
+    "title": "Giá vàng nhẫn trơn, vàng miếng sáng 16/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-16-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261215222738424.chn",
+    "time": "16/12 01:00"
+   },
+   {
+    "title": "Làn sóng tăng lãi suất trên toàn cầu",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
+    "time": "16/12 00:10"
+   },
    {
     "title": "Thống đốc trao quyết định điều động và bổ nhiệm lãnh đạo các NHNN khu vực ở miền Tây Nam bộ",
     "source": "CafeF",
@@ -170,7 +182,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 37 bài về chứng khoán từ 6 nguồn (12:00 15/12 – 00:02 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 40 bài về chứng khoán từ 6 nguồn (12:00 15/12 – 03:19 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -205,6 +217,24 @@
    }
   ],
   "articles": [
+   {
+    "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nhieu-co-phieu-dang-re-hiem-thay-trong-10-nam-ngay-ca-thoi-covid-19-cung-chua-tung-chung-kien-188261215231321375.chn",
+    "time": "16/12 00:05"
+   },
+   {
+    "title": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
+    "time": "16/12 00:05"
+   },
+   {
+    "title": "Thanh khoản chứng khoán mất hút, một kênh đầu tư âm thầm hút lượng tiền lớn",
+    "source": "CafeF",
+    "url": "https://cafef.vn/thanh-khoan-chung-khoan-mat-hut-mot-kenh-dau-tu-am-tham-hut-luong-tien-lon-188261215223125422.chn",
+    "time": "16/12 00:04"
+   },
    {
     "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
     "source": "CafeF",
@@ -435,10 +465,22 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "19 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/bo-truong-bo-xay-dung-kiem-tra-tien-do-cao-toc-quy-nhon-pleiku-188261215223016838.chn",
+   "url": "https://cafef.vn/nha-chua-may-bay-co-keo-thep-vuot-nhip-138-m-du-cho-cho-cung-luc-4-may-bay-doanh-nghiep-viet-chi-hon-1100-ty-dong-dung-ngay-san-bay-lon-nhat-viet-nam-188261215225616618.chn",
    "articles": [
+    {
+     "title": "Nhà chứa máy bay có kèo thép vượt nhịp 138 m, đủ chỗ cho cùng lúc 4 máy bay: Doanh nghiệp Việt chi hơn 1.100 tỷ đồng dựng ngay sân bay lớn nhất Việt Nam",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nha-chua-may-bay-co-keo-thep-vuot-nhip-138-m-du-cho-cho-cung-luc-4-may-bay-doanh-nghiep-viet-chi-hon-1100-ty-dong-dung-ngay-san-bay-lon-nhat-viet-nam-188261215225616618.chn",
+     "time": "16/12 00:01"
+    },
+    {
+     "title": "3 tuyến metro do liên danh Vinhomes của tỷ phú Phạm Nhật Vượng làm tổng thầu có chuyển động mới",
+     "source": "CafeF",
+     "url": "https://cafef.vn/3-tuyen-metro-do-lien-danh-vinhomes-cua-ty-phu-pham-nhat-vuong-lam-tong-thau-co-chuyen-dong-moi-188261215221652334.chn",
+     "time": "16/12 00:00"
+    },
     {
      "title": "Bộ trưởng Bộ Xây dựng kiểm tra tiến độ cao tốc Quy Nhơn - Pleiku",
      "source": "CafeF",
@@ -547,10 +589,22 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "12 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "14 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/don-vi-quan-ly-ly-giai-viec-thao-do-via-he-lat-da-tu-nhien-tai-khu-do-thi-moi-trung-van-188261215214625849.chn",
+   "url": "https://cafef.vn/he-lo-nhung-khu-vuc-tai-ha-noi-co-nhieu-du-an-chung-cu-giu-gia-hoac-tang-gia-tot-nhat-188261215221428204.chn",
    "articles": [
+    {
+     "title": "Hé lộ những khu vực tại Hà Nội có nhiều dự án chung cư giữ giá hoặc tăng giá tốt nhất",
+     "source": "CafeF",
+     "url": "https://cafef.vn/he-lo-nhung-khu-vuc-tai-ha-noi-co-nhieu-du-an-chung-cu-giu-gia-hoac-tang-gia-tot-nhat-188261215221428204.chn",
+     "time": "16/12 00:02"
+    },
+    {
+     "title": "Diễn biến mới nhất về giá rao bán đất nền, chung cư và nhà riêng ở Hà Nội",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dien-bien-moi-nhat-ve-gia-rao-ban-dat-nen-chung-cu-va-nha-rieng-o-ha-noi-18826121522175062.chn",
+     "time": "16/12 00:00"
+    },
     {
      "title": "Đơn vị quản lý lý giải việc tháo dỡ vỉa hè lát đá tự nhiên tại khu đô thị mới Trung Văn",
      "source": "CafeF",
@@ -797,16 +851,16 @@
  "rss": {
   "window": [
    "2026-12-15T12:00:00+07:00",
-   "2026-12-16T00:02:37+07:00"
+   "2026-12-16T03:19:54+07:00"
   ],
   "sources": {
-   "CafeF": 53,
+   "CafeF": 61,
    "Tuổi Trẻ": 19,
    "Dân trí": 10,
    "VnEconomy": 9,
    "Thanh Niên": 8,
    "VietnamNet": 7,
-   "VnExpress": 6,
+   "VnExpress": 7,
    "Vietstock": 5
   },
   "failed": []
