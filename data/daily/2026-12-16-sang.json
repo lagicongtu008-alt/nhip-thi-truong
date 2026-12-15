@@ -3,10 +3,10 @@
  "label": "Sáng 16/12/2026 (thứ Tư)",
  "date": "2026-12-16",
  "session": "sang",
- "updatedAt": "2026-12-16T03:19:54+07:00",
+ "updatedAt": "2026-12-16T06:29:19+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 23 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 15/12 – 03:19 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 25 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 15/12 – 06:29 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -14,6 +14,12 @@
     "impact": "trung-tinh",
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/ngan-hang-ruc-rich-chuyen-huong-cho-vay-dua-tren-dong-tien.htm"
+   },
+   {
+    "title": "TS. Đinh Thế Hiển: Muốn giảm lãi suất cho vay bền vững, cần đưa ngân hàng thương mại trở về đúng vai trò",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ts-dinh-the-hien-muon-giam-lai-suat-cho-vay-ben-vung-can-dua-ngan-hang-thuong-mai-tro-ve-dung-vai-tro-188261215212708336.chn"
    },
    {
     "title": "Xử lý nợ xấu: Không chỉ là câu chuyện thu hồi nợ của ngân hàng",
@@ -32,15 +38,21 @@
     "impact": "trung-tinh",
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/5-ngan-hang-niem-yet-lai-suat-gui-tiet-kiem-tren-8nam-di-kem-dieu-kien-20261215122210002.htm"
-   },
-   {
-    "title": "Thống đốc trao quyết định điều động và bổ nhiệm lãnh đạo các NHNN khu vực ở miền Tây Nam bộ",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/thong-doc-trao-quyet-dinh-dieu-dong-va-bo-nhiem-lanh-dao-cac-nhnn-khu-vuc-o-mien-tay-nam-bo-188261215223818934.chn"
    }
   ],
   "articles": [
+   {
+    "title": "TS. Đinh Thế Hiển: Muốn giảm lãi suất cho vay bền vững, cần đưa ngân hàng thương mại trở về đúng vai trò",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ts-dinh-the-hien-muon-giam-lai-suat-cho-vay-ben-vung-can-dua-ngan-hang-thuong-mai-tro-ve-dung-vai-tro-188261215212708336.chn",
+    "time": "16/12 06:25"
+   },
+   {
+    "title": "Áp lực cung ứng vốn đè nặng lên hệ thống ngân hàng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ap-luc-cung-ung-von-de-nang-len-he-thong-ngan-hang-188261215224228622.chn",
+    "time": "16/12 05:42"
+   },
    {
     "title": "Giá vàng nhẫn trơn, vàng miếng sáng 16/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
     "source": "CafeF",
@@ -182,7 +194,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 40 bài về chứng khoán từ 6 nguồn (12:00 15/12 – 03:19 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 41 bài về chứng khoán từ 6 nguồn (12:00 15/12 – 06:29 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -217,6 +229,12 @@
    }
   ],
   "articles": [
+   {
+    "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
+    "time": "16/12 06:03"
+   },
    {
     "title": "Nhiều cổ phiếu đang rẻ hiếm thấy trong 10 năm, ngay cả thời Covid-19 cũng chưa từng chứng kiến",
     "source": "CafeF",
@@ -465,10 +483,22 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "19 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/nha-chua-may-bay-co-keo-thep-vuot-nhip-138-m-du-cho-cho-cung-luc-4-may-bay-doanh-nghiep-viet-chi-hon-1100-ty-dong-dung-ngay-san-bay-lon-nhat-viet-nam-188261215225616618.chn",
+   "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
    "articles": [
+    {
+     "title": "Xây nhà ga rộng 40ha, siêu sân bay, đào hầm cho tàu điện ngầm trên hòn đảo lớn nhất Việt Nam: Những \"ông lớn\" nào đang góp sức tại đại công trường 150.000 tỷ đồng?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/xay-nha-ga-rong-40ha-sieu-san-bay-dao-ham-cho-tau-dien-ngam-tren-hon-dao-lon-nhat-viet-nam-nhung-ong-lon-nao-dang-gop-suc-tai-dai-cong-truong-150000-ty-dong-188261215172032646.chn",
+     "time": "16/12 06:03"
+    },
+    {
+     "title": "Ngành xây dựng trong 'cơn khát' nhân công",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/nganh-xay-dung-trong-con-khat-nhan-cong-185261215203149924.htm",
+     "time": "16/12 06:00"
+    },
     {
      "title": "Nhà chứa máy bay có kèo thép vượt nhịp 138 m, đủ chỗ cho cùng lúc 4 máy bay: Doanh nghiệp Việt chi hơn 1.100 tỷ đồng dựng ngay sân bay lớn nhất Việt Nam",
      "source": "CafeF",
@@ -576,12 +606,6 @@
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/tong-quan-tuyen-metro-di-ngam-vuot-song-sau-nhat-tphcm-ky-luc-chua-tung-co-185261215142654816.htm",
      "time": "15/12 14:52"
-    },
-    {
-     "title": "Phường Phú Thượng lấy ý kiến cộng đồng về hướng tuyến đường sắt đô thị số 2, 10 và 14",
-     "source": "CafeF",
-     "url": "https://cafef.vn/phuong-phu-thuong-lay-y-kien-cong-dong-ve-huong-tuyen-duong-sat-do-thi-so-2-10-va-14-188261215133437757.chn",
-     "time": "15/12 13:34"
     }
    ]
   },
@@ -802,48 +826,54 @@
    ]
   },
   {
-   "name": "Nông sản – thực phẩm",
+   "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 2 nguồn.",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/nong-san-phai-co-can-cuoc-so-nha-vuon-doanh-nghiep-can-chuan-bi-gi-100261215144218672.htm",
+   "reason": "7 bài trong khung giờ, từ 3 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-16-12-ap-luc-bua-vay-vang-sjc-dat-hon-the-gioi-19-trieu-2585614.html",
    "articles": [
     {
-     "title": "Nông sản sẽ có 'căn cước số': nhà vườn, doanh nghiệp cần chuẩn bị gì?",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nong-san-phai-co-can-cuoc-so-nha-vuon-doanh-nghiep-can-chuan-bi-gi-100261215144218672.htm",
-     "time": "15/12 22:08"
+     "title": "Giá vàng hôm nay 16/12: Áp lực bủa vây, vàng SJC đắt hơn thế giới 19 triệu",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-16-12-ap-luc-bua-vay-vang-sjc-dat-hon-the-gioi-19-trieu-2585614.html",
+     "time": "16/12 06:00"
     },
     {
-     "title": "Thủy sản vượt khó, xuất khẩu đạt 12,5 tỉ USD, cao nhất từ trước đến nay",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/thuy-san-vuot-kho-xuat-khau-dat-125-ti-usd-cao-nhat-tu-truoc-den-nay-100261215204504299.htm",
-     "time": "15/12 21:32"
+     "title": "Giá vàng bốc hơi hơn 1.000 USD, áp lực ngầm từ các ‘tay to’",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-boc-hoi-hon-1-000-usd-ap-luc-ngam-tu-cac-tay-to-2585569.html",
+     "time": "16/12 05:30"
     },
     {
-     "title": "Buôn Ma Thuột muốn khẳng định vị thế 'thủ phủ cà phê Robusta thế giới' thông qua lễ hội cà phê",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/buon-ma-thuot-muon-khang-dinh-vi-the-thu-phu-ca-phe-robusta-the-gioi-thong-qua-le-hoi-ca-phe-100261215174902113.htm",
-     "time": "15/12 19:07"
+     "title": "Giá vàng nhẫn trơn, vàng miếng sáng 16/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-16-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261215222738424.chn",
+     "time": "16/12 01:00"
     },
     {
-     "title": "Từ bán thô sang đặc sản, cà phê Đắk Lắk xuất khẩu giá 1,5 triệu đồng/kg",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/tu-ban-tho-sang-dac-san-ca-phe-dak-lak-xuat-khau-gia-15-trieu-dongkg-20261215180804613.htm",
-     "time": "15/12 18:45"
+     "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 15/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-15-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261214223435358.chn",
+     "time": "15/12 20:49"
     },
     {
-     "title": "TP.HCM nắng nóng: Nước giải khát, trái cây giải nhiệt hút khách",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/tphcm-nang-nong-nuoc-giai-khat-trai-cay-giai-nhiet-hut-khach-100261215155656669.htm",
-     "time": "15/12 16:25"
+     "title": "Giá mua, bán vàng miếng SJC lại \"sụt về đáy\" trong 3 tuần",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-mua-ban-vang-mieng-sjc-lai-sut-ve-day-trong-3-tuan.htm",
+     "time": "15/12 16:07"
     },
     {
-     "title": "Tạm giữ hơn 1,6 tấn táo không rõ nguồn gốc tại một vựa trái cây ở Đồng Nai",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/tam-giu-hon-16-tan-tao-khong-ro-nguon-goc-tai-mot-vua-trai-cay-o-dong-nai-100261215143836633.htm",
-     "time": "15/12 16:19"
+     "title": "Giá vàng hôm nay 15/12: Vàng SJC đảo chiều, lấy lại mức giảm từ sáng",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-15-12-the-gioi-quay-dau-giam-vang-chiu-nhieu-suc-ep-2585219.html",
+     "time": "15/12 14:33"
+    },
+    {
+     "title": "Giá vàng giảm sâu, quỹ vàng lớn nhất thế giới bán ròng hơn 5 tấn trong một phiên",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-giam-sau-quy-vang-lon-nhat-the-gioi-ban-rong-hon-5-tan-trong-mot-phien-188261215135421182.chn",
+     "time": "15/12 13:55"
     }
    ]
   }
@@ -851,15 +881,15 @@
  "rss": {
   "window": [
    "2026-12-15T12:00:00+07:00",
-   "2026-12-16T03:19:54+07:00"
+   "2026-12-16T06:29:19+07:00"
   ],
   "sources": {
-   "CafeF": 61,
+   "CafeF": 64,
    "Tuổi Trẻ": 19,
    "Dân trí": 10,
+   "Thanh Niên": 9,
+   "VietnamNet": 9,
    "VnEconomy": 9,
-   "Thanh Niên": 8,
-   "VietnamNet": 7,
    "VnExpress": 7,
    "Vietstock": 5
   },
