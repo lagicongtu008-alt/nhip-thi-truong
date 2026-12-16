@@ -3,10 +3,10 @@
  "label": "Chiều 16/12/2026 (thứ Tư)",
  "date": "2026-12-16",
  "session": "chieu",
- "updatedAt": "2026-12-16T11:30:48+07:00",
+ "updatedAt": "2026-12-16T12:01:27+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 5 nguồn (00:00 16/12 – 11:30 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 5 nguồn (00:00 16/12 – 12:01 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -152,9 +152,15 @@
   ]
  },
  "securities": {
-  "summary": "Có 17 bài về chứng khoán từ 4 nguồn (00:00 16/12 – 11:30 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 18 bài về chứng khoán từ 4 nguồn (00:00 16/12 – 12:01 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Nhà quản lý đề xuất siết trần nắm giữ, công ty chứng khoán nào đang nắm nhiều trái phiếu nhất?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn"
+   },
    {
     "title": "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng",
     "impact": "tieu-cuc",
@@ -178,15 +184,15 @@
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/mot-doanh-nghiep-chot-ngay-chia-co-tuc-tien-mat-khung-hon-24000-dong-cp-thuong-them-co-phieu-ty-le-183-188261216104037055.chn"
-   },
-   {
-    "title": "Một cổ phiếu HoSE “lau sàn” 19 phiên liên tiếp, thủng đáy 7 năm",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/mot-co-phieu-hose-lau-san-19-phien-lien-tiep-thung-day-7-nam-188261215220748294.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Nhà quản lý đề xuất siết trần nắm giữ, công ty chứng khoán nào đang nắm nhiều trái phiếu nhất?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
+    "time": "16/12 11:33"
+   },
    {
     "title": "Một doanh nghiệp chốt ngày chia cổ tức tiền mặt \"khủng\" hơn 24.000 đồng/cp, thưởng thêm cổ phiếu tỷ lệ 183%",
     "source": "CafeF",
@@ -297,10 +303,22 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 3 nguồn.",
+   "reason": "13 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/can-ho-82m-tro-nen-mem-mai-voi-nhung-duong-cong-lay-cam-hung-tu-song-bien-188261216085126162.chn",
+   "url": "https://cafef.vn/pha-do-chung-cu-5-tang-gan-50-nam-tuoi-nhuong-cho-xay-toa-nha-15-tang-von-dau-tu-hon-500-ty-dong-18826121611351191.chn",
    "articles": [
+    {
+     "title": "Phá dỡ chung cư 5 tầng gần 50 năm tuổi, nhường chỗ xây tòa nhà 15 tầng, vốn đầu tư hơn 500 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/pha-do-chung-cu-5-tang-gan-50-nam-tuoi-nhuong-cho-xay-toa-nha-15-tang-von-dau-tu-hon-500-ty-dong-18826121611351191.chn",
+     "time": "16/12 11:35"
+    },
+    {
+     "title": "Một loại hình bất động sản Hà Nội có diễn biến \"lạ\", bất ngờ tăng sức hút cuối năm 2026",
+     "source": "CafeF",
+     "url": "https://cafef.vn/mot-loai-hinh-bat-dong-san-ha-noi-co-dien-bien-la-bat-ngo-tang-suc-hut-cuoi-nam-2026-188261216113224238.chn",
+     "time": "16/12 11:32"
+    },
     {
      "title": "Căn hộ 82m² trở nên mềm mại với những đường cong lấy cảm hứng từ sóng biển",
      "source": "CafeF",
@@ -373,10 +391,16 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 2 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/sau-gan-1-nam-khoi-cong-san-van-dong-135000-cho-ngoi-lon-nhat-hanh-tinh-do-vingroup-cua-ty-phu-pham-nhat-vuong-xay-dung-co-mai-che-dong-mo-tu-dong-hien-ra-sao-18826121611261119.chn",
+   "reason": "12 bài trong khung giờ, từ 4 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
    "articles": [
+    {
+     "title": "Huế hỗ trợ tối đa 30 tỷ đồng xây dựng hạ tầng cụm công nghiệp",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
+     "time": "16/12 11:34"
+    },
     {
      "title": "Sau gần 1 năm khởi công, sân vận động 135.000 chỗ ngồi lớn nhất hành tinh do Vingroup của tỷ phú Phạm Nhật Vượng xây dựng, có mái che đóng mở tự động hiện ra sao?",
      "source": "CafeF",
@@ -388,6 +412,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/toan-canh-gan-15km-vanh-dai-3-tren-cao-truoc-ngay-thong-xe-188261216092254922.chn",
      "time": "16/12 10:15"
+    },
+    {
+     "title": "Nan giải xử lý những chiếc tàu cao tốc nằm bờ dài ngày ở Lý Sơn",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nan-giai-xu-ly-nhung-chiec-tau-cao-toc-nam-bo-dai-ngay-o-ly-son-10026121609383924.htm",
+     "time": "16/12 10:00"
     },
     {
      "title": "Sắp khởi công cao tốc Bắc Kạn - Cao Bằng hơn 29.000 tỷ",
@@ -443,10 +473,16 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "9 bài trong khung giờ, từ 6 nguồn.",
    "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/gia-vang-dan-dau-xu-huong-tin-tuc-tren-google-2026-ubs-du-bao-dat-5000-usd-cuoi-2027-20261216081632338.htm",
+   "url": "https://dantri.com.vn/kinh-doanh/tphcm-se-thoai-sach-von-tai-sjc-thi-truong-vang-co-thay-doi-lon-20261216080900393.htm",
    "articles": [
+    {
+     "title": "TPHCM sẽ thoái sạch vốn tại SJC, thị trường vàng có thay đổi lớn?",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/tphcm-se-thoai-sach-von-tai-sjc-thi-truong-vang-co-thay-doi-lon-20261216080900393.htm",
+     "time": "16/12 11:03"
+    },
     {
      "title": "Giá vàng dẫn đầu xu hướng tin tức trên Google 2026, UBS dự báo đạt 5.000 USD cuối 2027",
      "source": "Dân trí",
@@ -498,6 +534,46 @@
    ]
   },
   {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 2,
+   "reason": "5 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/benh-vien-mat-sai-gon-song-han-trien-khai-cong-nghe-phaco-khong-dao-tai-da-nang-185261216112222724.htm",
+   "articles": [
+    {
+     "title": "Bệnh viện Mắt Sài Gòn Sông Hàn triển khai công nghệ Phaco Không Dao tại Đà Nẵng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/benh-vien-mat-sai-gon-song-han-trien-khai-cong-nghe-phaco-khong-dao-tai-da-nang-185261216112222724.htm",
+     "time": "16/12 11:15"
+    },
+    {
+     "title": "Đa dạng hình thức hỗ trợ, tiếp sức tài xế công nghệ chuyển đổi xanh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/da-dang-hinh-thuc-ho-tro-tiep-suc-tai-xe-cong-nghe-chuyen-doi-xanh-2585710.html",
+     "time": "16/12 10:28"
+    },
+    {
+     "title": "Thủ tướng tham quan công trình bán dẫn 1.800 tỷ đồng ở Đà Nẵng: Công suất 10 triệu sản phẩm/năm, vừa vận hành đã có hợp đồng đóng gói chip cho ô tô",
+     "source": "CafeF",
+     "url": "https://cafef.vn/thu-tuong-tham-quan-cong-trinh-ban-dan-1800-ty-dong-o-da-nang-cong-suat-10-trieu-san-pham-nam-vua-van-hanh-da-co-hop-dong-dong-goi-chip-cho-o-to-18826121609532151.chn",
+     "time": "16/12 09:53"
+    },
+    {
+     "title": "Ngành bán dẫn Việt Nam: Đừng để doanh nghiệp nhỏ kẹt ngoài cổng nhà máy",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nganh-ban-dan-viet-nam-dung-de-doanh-nghiep-nho-ket-ngoai-cong-nha-may-100261212191903274.htm",
+     "time": "16/12 08:46"
+    },
+    {
+     "title": "Khu công nghệ cao tôm Bạc Liêu có nhà đầu tư sau 9 năm 'trùm mền'",
+     "source": "CafeF",
+     "url": "https://cafef.vn/khu-cong-nghe-cao-tom-bac-lieu-co-nha-dau-tu-sau-9-nam-trum-men-188261216064524707.chn",
+     "time": "16/12 06:45"
+    }
+   ]
+  },
+  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 2,
@@ -536,55 +612,21 @@
      "time": "16/12 06:30"
     }
    ]
-  },
-  {
-   "name": "Công nghệ – viễn thông",
-   "status": "soi-noi",
-   "heat": 2,
-   "reason": "4 bài trong khung giờ, từ 3 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/da-dang-hinh-thuc-ho-tro-tiep-suc-tai-xe-cong-nghe-chuyen-doi-xanh-2585710.html",
-   "articles": [
-    {
-     "title": "Đa dạng hình thức hỗ trợ, tiếp sức tài xế công nghệ chuyển đổi xanh",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/da-dang-hinh-thuc-ho-tro-tiep-suc-tai-xe-cong-nghe-chuyen-doi-xanh-2585710.html",
-     "time": "16/12 10:28"
-    },
-    {
-     "title": "Thủ tướng tham quan công trình bán dẫn 1.800 tỷ đồng ở Đà Nẵng: Công suất 10 triệu sản phẩm/năm, vừa vận hành đã có hợp đồng đóng gói chip cho ô tô",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thu-tuong-tham-quan-cong-trinh-ban-dan-1800-ty-dong-o-da-nang-cong-suat-10-trieu-san-pham-nam-vua-van-hanh-da-co-hop-dong-dong-goi-chip-cho-o-to-18826121609532151.chn",
-     "time": "16/12 09:53"
-    },
-    {
-     "title": "Ngành bán dẫn Việt Nam: Đừng để doanh nghiệp nhỏ kẹt ngoài cổng nhà máy",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nganh-ban-dan-viet-nam-dung-de-doanh-nghiep-nho-ket-ngoai-cong-nha-may-100261212191903274.htm",
-     "time": "16/12 08:46"
-    },
-    {
-     "title": "Khu công nghệ cao tôm Bạc Liêu có nhà đầu tư sau 9 năm 'trùm mền'",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khu-cong-nghe-cao-tom-bac-lieu-co-nha-dau-tu-sau-9-nam-trum-men-188261216064524707.chn",
-     "time": "16/12 06:45"
-    }
-   ]
   }
  ],
  "rss": {
   "window": [
    "2026-12-16T00:00:00+07:00",
-   "2026-12-16T11:30:48+07:00"
+   "2026-12-16T12:01:27+07:00"
   ],
   "sources": {
-   "CafeF": 36,
+   "CafeF": 39,
+   "VnExpress": 8,
+   "Tuổi Trẻ": 7,
    "VietnamNet": 7,
-   "VnExpress": 7,
+   "Dân trí": 6,
    "VnEconomy": 6,
-   "Dân trí": 5,
-   "Tuổi Trẻ": 5,
-   "Thanh Niên": 4,
+   "Thanh Niên": 5,
    "Vietstock": 2
   },
   "failed": []
