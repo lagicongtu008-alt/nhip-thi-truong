@@ -3,10 +3,10 @@
  "label": "Sáng 16/12/2026 (thứ Tư)",
  "date": "2026-12-16",
  "session": "sang",
- "updatedAt": "2026-12-16T17:18:07+07:00",
+ "updatedAt": "2026-12-16T19:23:42+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 39 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 15/12 – 12:00 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 36 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 15/12 – 12:00 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -174,18 +174,6 @@
     "time": "15/12 18:49"
    },
    {
-    "title": "Vốn tự có chỉ chiếm 10% tổng tài sản, ngân hàng Việt khó vươn ra biển lớn?",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/von-tu-co-chi-chiem-10-tong-tai-san-ngan-hang-viet-kho-vuon-ra-bien-lon-100261215164412263.htm",
-    "time": "15/12 18:18"
-   },
-   {
-    "title": "Gần 4.400 tỉ đồng sang tay tại 3 mã ngân hàng, cổ phiếu PNJ 'cháy hàng'",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/gan-4400-ti-dong-sang-tay-tai-3-ma-ngan-hang-co-phieu-pnj-chay-hang-100261215154913143.htm",
-    "time": "15/12 18:07"
-   },
-   {
     "title": "Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm",
@@ -258,12 +246,6 @@
     "time": "15/12 13:34"
    },
    {
-    "title": "5 ngân hàng niêm yết lãi suất gửi tiết kiệm trên 8%/năm, đi kèm điều kiện",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/5-ngan-hang-niem-yet-lai-suat-gui-tiet-kiem-tren-8nam-di-kem-dieu-kien-20261215122210002.htm",
-    "time": "15/12 13:31"
-   },
-   {
     "title": "Có một ngân hàng được yêu bằng cả trái tim",
     "source": "CafeF",
     "url": "https://cafef.vn/co-mot-ngan-hang-duoc-yeu-bang-ca-trai-tim-188261215113004521.chn",
@@ -278,7 +260,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 54 bài về chứng khoán từ 6 nguồn (12:00 15/12 – 12:00 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 50 bài về chứng khoán từ 6 nguồn (12:00 15/12 – 12:00 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -476,12 +458,6 @@
     "time": "15/12 18:13"
    },
    {
-    "title": "Gần 4.400 tỉ đồng sang tay tại 3 mã ngân hàng, cổ phiếu PNJ 'cháy hàng'",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/gan-4400-ti-dong-sang-tay-tai-3-ma-ngan-hang-co-phieu-pnj-chay-hang-100261215154913143.htm",
-    "time": "15/12 18:07"
-   },
-   {
     "title": "Nhiều cổ phiếu tăng trần, VN-Index vẫn mất điểm",
     "source": "CafeF",
     "url": "https://cafef.vn/nhieu-co-phieu-tang-tran-vn-index-van-mat-diem-188261215165132224.chn",
@@ -498,18 +474,6 @@
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm",
     "time": "15/12 17:38"
-   },
-   {
-    "title": "131 cổ phiếu dự kiến vào bảng chính HoSE, nhà đầu tư có thêm cơ sở đánh giá",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/131-co-phieu-du-kien-vao-bang-chinh-hose-nha-dau-tu-co-them-co-so-danh-gia-100261215170338574.htm",
-    "time": "15/12 17:27"
-   },
-   {
-    "title": "Metro số 1 Bình Dương - Suối Tiên: các phường niêm yết dự thảo giá bồi thường",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/metro-so-1-binh-duong-suoi-tien-cac-phuong-niem-yet-du-thao-gia-boi-thuong-10026121516204997.htm",
-    "time": "15/12 17:11"
    },
    {
     "title": "Nhịp đập Thị trường 15/12: Lực mua trở lại, VN-Index thu hẹp mức giảm",
@@ -620,12 +584,6 @@
     "time": "15/12 13:40"
    },
    {
-    "title": "5 ngân hàng niêm yết lãi suất gửi tiết kiệm trên 8%/năm, đi kèm điều kiện",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/5-ngan-hang-niem-yet-lai-suat-gui-tiet-kiem-tren-8nam-di-kem-dieu-kien-20261215122210002.htm",
-    "time": "15/12 13:31"
-   },
-   {
     "title": "Phân tích kỹ thuật phiên chiều 15/12: Tâm lý thận trọng vẫn hiện hữu",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1512-tam-ly-than-trong-van-hien-huu-585-1523927.htm",
@@ -645,7 +603,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "19 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/khoi-cong-du-an-tuyen-duong-lon-nhat-ninh-binh-gan-14000-ti-dong-185261216115114859.htm",
    "articles": [
@@ -690,18 +648,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/sap-khoi-cong-cao-toc-bac-kan-cao-bang-hon-29000-ty-188261216074022064.chn",
      "time": "16/12 09:00"
-    },
-    {
-     "title": "Việt Nam có một công trình nặng 200 tấn trên đỉnh núi cao hơn 1.200m, phải vượt gần 1.400 bậc đá mới lên tới nơi, được xây dựng từ năm 1976",
-     "source": "CafeF",
-     "url": "https://cafef.vn/viet-nam-co-mot-cong-trinh-nang-200-tan-tren-dinh-nui-cao-hon-1200m-phai-vuot-gan-1400-bac-da-moi-len-toi-noi-duoc-xay-dung-tu-nam-1976-188261216070239725.chn",
-     "time": "16/12 07:59"
-    },
-    {
-     "title": "Gần 1 km đường ở Hà Nội thi công ì ạch, quá hạn 2 tháng vẫn trơ nền đất",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gan-1-km-duong-o-ha-noi-thi-cong-i-ach-qua-han-2-thang-van-tro-nen-dat-188261216064913989.chn",
-     "time": "16/12 07:48"
     },
     {
      "title": "Lùi tăng phí 3 tuyến cao tốc trọng điểm, giảm áp lực chi phí cận Tết",
@@ -752,12 +698,6 @@
      "time": "15/12 18:00"
     },
     {
-     "title": "Metro số 1 Bình Dương - Suối Tiên: các phường niêm yết dự thảo giá bồi thường",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/metro-so-1-binh-duong-suoi-tien-cac-phuong-niem-yet-du-thao-gia-boi-thuong-10026121516204997.htm",
-     "time": "15/12 17:11"
-    },
-    {
      "title": "Ba tuyến cao tốc đổi lịch tăng phí, có tuyến hoãn cả năm 2027",
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/ba-tuyen-cao-toc-doi-lich-tang-phi-co-tuyen-hoan-ca-nam-2027-20261215164726549.htm",
@@ -768,14 +708,26 @@
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/de-xuat-cap-bach-tuyen-metro-hon-78-ti-usd-xuyen-qua-21-phuong-xa-tai-tphcm-185261215160325245.htm",
      "time": "15/12 16:09"
+    },
+    {
+     "title": "Nóng: Chưa tăng phí 3 cao tốc từ 1.1.2027",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/nong-chua-tang-phi-3-cao-toc-tu-112027-185261215153419707.htm",
+     "time": "15/12 15:43"
+    },
+    {
+     "title": "Tuyến metro đi ngầm vượt sông sâu nhất TP.HCM, kỷ lục chưa từng có",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/tong-quan-tuyen-metro-di-ngam-vuot-song-sau-nhat-tphcm-ky-luc-chua-tung-co-185261215142654816.htm",
+     "time": "15/12 14:52"
     }
    ]
   },
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 5 nguồn.",
+   "heat": 4,
+   "reason": "14 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/pha-do-chung-cu-5-tang-gan-50-nam-tuoi-nhuong-cho-xay-toa-nha-15-tang-von-dau-tu-hon-500-ty-dong-18826121611351191.chn",
    "articles": [
@@ -802,12 +754,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/tphcm-muon-nang-tran-thu-nhap-mua-nha-o-xa-hoi-hon-40-trieu-nguoi-doc-than-nuoi-con-188261216084906118.chn",
      "time": "16/12 09:48"
-    },
-    {
-     "title": "Niềm tin \"bắt đáy\" BĐS lan rộng: 71% người được hỏi tin rằng giá bất động sản đi ngang và sẽ tăng, đây là thời điểm tốt nhất để mua nhà",
-     "source": "CafeF",
-     "url": "https://cafef.vn/niem-tin-bat-day-bds-lan-rong-71-nguoi-duoc-hoi-tin-rang-gia-bat-dong-san-di-ngang-va-se-tang-day-la-thoi-diem-tot-nhat-de-mua-nha-188261216093628866.chn",
-     "time": "16/12 09:36"
     },
     {
      "title": "Hải Phòng: Thêm 1.423 căn hộ nhà ở xã hội cho công nhân, người thu nhập thấp",
@@ -858,24 +804,6 @@
      "time": "15/12 17:58"
     },
     {
-     "title": "Giá bất động sản điều chỉnh, người mua vẫn chờ cơ hội xuống tiền",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-rao-ban-dat-nen-ha-noi-giam-18-chung-cu-giam-13-nguoi-mua-nha-con-cho-gi-100261215154529468.htm",
-     "time": "15/12 17:51"
-    },
-    {
-     "title": "Môi giới bất động sản: Từ săn hoa hồng sang bán lịch Tết, 'lướt' lương cứng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/moi-gioi-bat-dong-san-tu-san-hoa-hong-sang-ban-lich-tet-luot-luong-cung-100261215131201202.htm",
-     "time": "15/12 17:21"
-    },
-    {
-     "title": "Giao dịch bất động sản ở Hà Nội bắt đầu cải thiện",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/giao-dich-bat-dong-san-o-ha-noi-bat-dau-cai-thien-nho-giam-gia-100261215125915507.htm",
-     "time": "15/12 17:16"
-    },
-    {
      "title": "Thủ tướng chứng kiến tỷ phú Trần Bá Dương nhận biên bản ghi nhớ dự án khu công nghiệp 4,8 tỷ USD tại Đà Nẵng",
      "source": "CafeF",
      "url": "https://cafef.vn/thu-tuong-chung-kien-ty-phu-tran-ba-duong-nhan-bien-ban-ghi-nho-du-an-khu-cong-nghiep-48-ty-usd-tai-da-nang-188261215144459552.chn",
@@ -893,7 +821,7 @@
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "10 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/benh-vien-mat-sai-gon-song-han-trien-khai-cong-nghe-phaco-khong-dao-tai-da-nang-185261216112222724.htm",
    "articles": [
@@ -938,12 +866,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/chi-phi-dat-lam-giam-loi-the-thu-hut-du-an-cong-nghe-cua-tp-hcm-5156456.html",
      "time": "15/12 17:52"
-    },
-    {
-     "title": "Cà Mau chấp thuận 3 dự án nuôi tôm công nghệ cao vào khu nông nghiệp",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/ca-mau-chap-thuan-3-du-an-nuoi-tom-cong-nghe-cao-vao-khu-nong-nghiep-100261215171438289.htm",
-     "time": "15/12 17:32"
     },
     {
      "title": "Thủ tướng dự khánh thành phòng thí nghiệm đóng gói chip bán dẫn tại Đà Nẵng",
@@ -1106,13 +1028,13 @@
    "2026-12-16T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 71,
-   "Tuổi Trẻ": 20,
-   "Dân trí": 17,
+   "CafeF": 68,
    "VnEconomy": 16,
+   "Dân trí": 15,
    "VnExpress": 15,
    "Thanh Niên": 14,
    "VietnamNet": 13,
+   "Tuổi Trẻ": 12,
    "Vietstock": 7
   },
   "failed": []
