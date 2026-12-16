@@ -3,7 +3,7 @@
  "label": "Sáng 16/12/2026 (thứ Tư)",
  "date": "2026-12-16",
  "session": "sang",
- "updatedAt": "2026-12-16T19:23:42+07:00",
+ "updatedAt": "2026-12-16T21:38:10+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 36 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 15/12 – 12:00 16/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -603,7 +603,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "19 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/khoi-cong-du-an-tuyen-duong-lon-nhat-ninh-binh-gan-14000-ti-dong-185261216115114859.htm",
    "articles": [
@@ -624,18 +624,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/hue-ho-tro-toi-da-30-ty-dong-xay-dung-ha-tang-cum-cong-nghiep-5156405.html",
      "time": "16/12 11:34"
-    },
-    {
-     "title": "Sau gần 1 năm khởi công, sân vận động 135.000 chỗ ngồi lớn nhất hành tinh do Vingroup của tỷ phú Phạm Nhật Vượng xây dựng, có mái che đóng mở tự động hiện ra sao?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/sau-gan-1-nam-khoi-cong-san-van-dong-135000-cho-ngoi-lon-nhat-hanh-tinh-do-vingroup-cua-ty-phu-pham-nhat-vuong-xay-dung-co-mai-che-dong-mo-tu-dong-hien-ra-sao-18826121611261119.chn",
-     "time": "16/12 11:27"
-    },
-    {
-     "title": "Toàn cảnh gần 15km Vành đai 3 trên cao trước ngày thông xe",
-     "source": "CafeF",
-     "url": "https://cafef.vn/toan-canh-gan-15km-vanh-dai-3-tren-cao-truoc-ngay-thong-xe-188261216092254922.chn",
-     "time": "16/12 10:15"
     },
     {
      "title": "Nan giải xử lý những chiếc tàu cao tốc nằm bờ dài ngày ở Lý Sơn",
@@ -727,34 +715,10 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 4 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/pha-do-chung-cu-5-tang-gan-50-nam-tuoi-nhuong-cho-xay-toa-nha-15-tang-von-dau-tu-hon-500-ty-dong-18826121611351191.chn",
+   "reason": "10 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/hai-phong-them-1423-can-ho-nha-o-xa-hoi-cho-cong-nhan-nguoi-thu-nhap-thap-185261216083809014.htm",
    "articles": [
-    {
-     "title": "Phá dỡ chung cư 5 tầng gần 50 năm tuổi, nhường chỗ xây tòa nhà 15 tầng, vốn đầu tư hơn 500 tỷ đồng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/pha-do-chung-cu-5-tang-gan-50-nam-tuoi-nhuong-cho-xay-toa-nha-15-tang-von-dau-tu-hon-500-ty-dong-18826121611351191.chn",
-     "time": "16/12 11:35"
-    },
-    {
-     "title": "Một loại hình bất động sản Hà Nội có diễn biến \"lạ\", bất ngờ tăng sức hút cuối năm 2026",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mot-loai-hinh-bat-dong-san-ha-noi-co-dien-bien-la-bat-ngo-tang-suc-hut-cuoi-nam-2026-188261216113224238.chn",
-     "time": "16/12 11:32"
-    },
-    {
-     "title": "Căn hộ 82m² trở nên mềm mại với những đường cong lấy cảm hứng từ sóng biển",
-     "source": "CafeF",
-     "url": "https://cafef.vn/can-ho-82m-tro-nen-mem-mai-voi-nhung-duong-cong-lay-cam-hung-tu-song-bien-188261216085126162.chn",
-     "time": "16/12 09:50"
-    },
-    {
-     "title": "TPHCM muốn nâng trần thu nhập mua nhà ở xã hội, hơn 40 triệu người độc thân nuôi con",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tphcm-muon-nang-tran-thu-nhap-mua-nha-o-xa-hoi-hon-40-trieu-nguoi-doc-than-nuoi-con-188261216084906118.chn",
-     "time": "16/12 09:48"
-    },
     {
      "title": "Hải Phòng: Thêm 1.423 căn hộ nhà ở xã hội cho công nhân, người thu nhập thấp",
      "source": "Thanh Niên",
@@ -1028,13 +992,13 @@
    "2026-12-16T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 68,
+   "CafeF": 62,
    "VnEconomy": 16,
    "Dân trí": 15,
    "VnExpress": 15,
    "Thanh Niên": 14,
    "VietnamNet": 13,
-   "Tuổi Trẻ": 12,
+   "Tuổi Trẻ": 11,
    "Vietstock": 7
   },
   "failed": []
