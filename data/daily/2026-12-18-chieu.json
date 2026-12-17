@@ -1,0 +1,174 @@
+{
+ "key": "2026-12-18-chieu",
+ "label": "Chiều 18/12/2026 (thứ Sáu)",
+ "date": "2026-12-18",
+ "session": "chieu",
+ "updatedAt": "2026-12-18T00:13:05+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 18/12 – 00:13 18/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn"
+   },
+   {
+    "title": "Doanh nghiệp Việt gắn bánh xe cho máy đào hầm 850 tấn trượt qua nhà ga ngầm giữa lòng Hà Nội: Mỗi lần rút ngắn 17 ngày, tiết kiệm khoảng 8 tỷ đồng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/doanh-nghiep-viet-gan-banh-xe-cho-may-dao-ham-850-tan-truot-qua-nha-ga-ngam-giua-long-ha-noi-moi-lan-rut-ngan-17-ngay-tiet-kiem-khoang-8-ty-dong-188261217233334831.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+    "time": "18/12 00:02"
+   },
+   {
+    "title": "Doanh nghiệp Việt gắn bánh xe cho máy đào hầm 850 tấn trượt qua nhà ga ngầm giữa lòng Hà Nội: Mỗi lần rút ngắn 17 ngày, tiết kiệm khoảng 8 tỷ đồng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/doanh-nghiep-viet-gan-banh-xe-cho-may-dao-ham-850-tan-truot-qua-nha-ga-ngam-giua-long-ha-noi-moi-lan-rut-ngan-17-ngay-tiet-kiem-khoang-8-ty-dong-188261217233334831.chn",
+    "time": "18/12 00:01"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 18/12 – 00:13 18/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn"
+   },
+   {
+    "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn"
+   },
+   {
+    "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn"
+   },
+   {
+    "title": "Nam A Bank vừa hé lộ khối cổ phiếu \"khủng\" đứng tên Á hậu Dương Trương Thiên Lý",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nam-a-bank-vua-he-lo-khoi-co-phieu-khung-dung-ten-a-hau-duong-truong-thien-ly-18826121723294571.chn"
+   },
+   {
+    "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+    "time": "18/12 00:05"
+   },
+   {
+    "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+    "time": "18/12 00:03"
+   },
+   {
+    "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+    "time": "18/12 00:02"
+   },
+   {
+    "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+    "time": "18/12 00:02"
+   },
+   {
+    "title": "Nam A Bank vừa hé lộ khối cổ phiếu \"khủng\" đứng tên Á hậu Dương Trương Thiên Lý",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nam-a-bank-vua-he-lo-khoi-co-phieu-khung-dung-ten-a-hau-duong-truong-thien-ly-18826121723294571.chn",
+    "time": "18/12 00:00"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+   "articles": [
+    {
+     "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+     "time": "18/12 00:03"
+    }
+   ]
+  },
+  {
+   "name": "Hàng không – logistics",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+   "articles": [
+    {
+     "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+     "time": "18/12 00:03"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-18T00:00:00+07:00",
+   "2026-12-18T00:13:05+07:00"
+  ],
+  "sources": {
+   "CafeF": 7
+  },
+  "failed": []
+ }
+}
