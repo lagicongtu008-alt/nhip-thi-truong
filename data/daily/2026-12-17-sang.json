@@ -3,10 +3,10 @@
  "label": "Sáng 17/12/2026 (thứ Năm)",
  "date": "2026-12-17",
  "session": "sang",
- "updatedAt": "2026-12-17T14:18:01+07:00",
+ "updatedAt": "2026-12-17T17:10:10+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 31 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 16/12 – 12:00 17/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 30 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 16/12 – 12:00 17/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -112,12 +112,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
     "time": "17/12 01:01"
-   },
-   {
-    "title": "Giá vàng nhẫn trơn, vàng miếng sáng 17/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-    "source": "CafeF",
-    "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-17-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261216214448671.chn",
-    "time": "17/12 01:00"
    },
    {
     "title": "Ngân hàng muốn cấp tài chính xanh, nhưng ai thẩm định dự án là xanh?",
@@ -230,7 +224,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 56 bài về chứng khoán từ 7 nguồn (12:00 16/12 – 12:00 17/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 55 bài về chứng khoán từ 7 nguồn (12:00 16/12 – 12:00 17/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -488,12 +482,6 @@
     "time": "16/12 16:06"
    },
    {
-    "title": "Cổ phiếu PNJ nối dài chuỗi tăng trần, nhóm hóa chất và 'họ' GELEX hút tiền",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/co-phieu-pnj-noi-dai-chuoi-tang-tran-nhom-hoa-chat-va-ho-gelex-hut-tien-100261216153221874.htm",
-    "time": "16/12 16:04"
-   },
-   {
     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
     "source": "CafeF",
     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
@@ -668,12 +656,6 @@
      "time": "17/12 07:56"
     },
     {
-     "title": "Phạt người đàn ông tự ý xây 3 công trình, lát đường trên 480m² đất nông nghiệp",
-     "source": "CafeF",
-     "url": "https://cafef.vn/phat-nguoi-dan-ong-tu-y-xay-3-cong-trinh-lat-duong-tren-480m-dat-nong-nghiep-188261217070931176.chn",
-     "time": "17/12 07:15"
-    },
-    {
      "title": "Rà soát gấp hồ sơ điều chỉnh hợp đồng BOT cao tốc Hữu Nghị - Chi Lăng",
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/ra-soat-gap-ho-so-dieu-chinh-hop-dong-bot-cao-toc-huu-nghi-chi-lang-185261216175156072.htm",
@@ -732,124 +714,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/vpbank-tien-phong-ket-noi-ha-tang-thanh-toan-cho-san-du-lieu-quoc-gia-188261216133655544.chn",
      "time": "16/12 13:30"
-    }
-   ]
-  },
-  {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 6 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/gia-vang-di-ngang-ty-gia-trung-tam-cao-nhat-tu-truoc-toi-nay-188261217120525325.chn",
-   "articles": [
-    {
-     "title": "Giá vàng đi ngang, tỷ giá trung tâm cao nhất từ trước tới nay",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-di-ngang-ty-gia-trung-tam-cao-nhat-tu-truoc-toi-nay-188261217120525325.chn",
-     "time": "17/12 12:05"
     },
     {
-     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
-     "time": "17/12 10:46"
-    },
-    {
-     "title": "Giá vàng hôm nay 17/12: Vàng bật tăng gần 50 USD/ounce từ đáy",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-17-12-vang-bat-tang-gan-50-usd-ounce-tu-day-2585950.html",
-     "time": "17/12 09:12"
-    },
-    {
-     "title": "Giá vàng hôm nay 17.12.2026: Thế giới giảm, rẻ hơn trong nước gần 20 triệu đồng",
+     "title": "Khởi công dự án tuyến đường lớn nhất Ninh Bình gần 14.000 tỉ đồng",
      "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/gia-vang-hom-nay-17122026-the-gioi-giam-re-hon-trong-nuoc-gan-20-trieu-dong-185261217082135208.htm",
-     "time": "17/12 09:01"
-    },
-    {
-     "title": "Giá vàng giảm xuống mức thấp nhất hai tuần dưới áp lực từ đồng USD tăng mạnh",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-hai-tuan-duoi-ap-luc-tu-dong-usd-tang-manh.htm",
-     "time": "17/12 07:37"
-    },
-    {
-     "title": "Giá vàng hôm nay 17-12: Vàng thế giới chạm đáy 2 tuần, SJC giữ mốc 135,5 triệu đồng/lượng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-hom-nay-17-12-vang-the-gioi-cham-day-2-tuan-sjc-giu-moc-1355-trieu-dong-luong-10026121707033395.htm",
-     "time": "17/12 07:23"
-    },
-    {
-     "title": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/chenh-lech-giua-gia-vang-the-gioi-va-trong-nuoc-len-gan-20-trieu-dongluong-20261216215531358.htm",
-     "time": "17/12 07:04"
-    },
-    {
-     "title": "Giá vàng thế giới giảm 90 USD/ounce do đồng USD tăng cao",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-the-gioi-giam-90-usd-ounce-do-dong-usd-tang-cao-100261217005422564.htm",
-     "time": "17/12 01:09"
-    },
-    {
-     "title": "Giá vàng nhẫn trơn, vàng miếng sáng 17/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-17-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261216214448671.chn",
-     "time": "17/12 01:00"
-    },
-    {
-     "title": "Giá vàng còn dư địa tăng vượt kỳ vọng, HSBC chỉ ra một chất xúc tác quan trọng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
-     "time": "17/12 00:04"
-    },
-    {
-     "title": "Tối 16/12, giá vàng giảm nhanh khi USD chạm đỉnh 21 tháng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/toi-1612-gia-vang-giam-nhanh-khi-usd-cham-dinh-21-thang-20261216215615649.htm",
-     "time": "16/12 22:24"
-    },
-    {
-     "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 16/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-16-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261215222738424.chn",
-     "time": "16/12 20:56"
-    },
-    {
-     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
-     "time": "16/12 16:00"
-    },
-    {
-     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
-     "time": "16/12 15:58"
-    },
-    {
-     "title": "Giá vàng PNJ tiếp tục gây \"sốc\"",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn",
-     "time": "16/12 15:22"
-    },
-    {
-     "title": "Giá vàng nhẫn \"4 số 9\" đồng loạt giảm giá",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/gia-vang-nhan-4-so-9-dong-loat-giam-gia.htm",
-     "time": "16/12 15:21"
-    },
-    {
-     "title": "Giá vàng hôm nay 16/12: Thế giới lao dốc, xuống sát 3.670 USD/ounce",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-16-12-ap-luc-bua-vay-vang-sjc-dat-hon-the-gioi-19-trieu-2585614.html",
-     "time": "16/12 15:20"
-    },
-    {
-     "title": "Giá vàng hôm nay 16/12: Đồng loạt tăng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-hom-nay-16-12-dong-loat-tang-188261216132432102.chn",
-     "time": "16/12 13:24"
+     "url": "https://thanhnien.vn/khoi-cong-du-an-tuyen-duong-lon-nhat-ninh-binh-gan-14000-ti-dong-185261216115114859.htm",
+     "time": "16/12 12:07"
     }
    ]
   },
@@ -857,7 +727,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "16 bài trong khung giờ, từ 5 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/khu-can-ho-the-westique-residences-mo-ban-gio-hang-dau-5157170.html",
    "articles": [
@@ -952,12 +822,6 @@
      "time": "17/12 04:00"
     },
     {
-     "title": "Hà Nội: Hoàn thành hạ tầng kỹ thuật quỹ đất tái định cư thấp tầng tại hai khu đô thị đa mục tiêu trong quý I-2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-hoan-thanh-ha-tang-ky-thuat-quy-dat-tai-dinh-cu-thap-tang-tai-hai-khu-do-thi-da-muc-tieu-trong-quy-i-2027-188261216200231976.chn",
-     "time": "16/12 20:34"
-    },
-    {
      "title": "Bộ Tài chính trả lời việc hụt thu tiền sử dụng đất tại địa phương",
      "source": "CafeF",
      "url": "https://cafef.vn/bo-tai-chinh-tra-loi-viec-hut-thu-tien-su-dung-dat-tai-dia-phuong-188261216161858717.chn",
@@ -966,10 +830,116 @@
    ]
   },
   {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 5,
+   "reason": "16 bài trong khung giờ, từ 6 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-di-ngang-ty-gia-trung-tam-cao-nhat-tu-truoc-toi-nay-188261217120525325.chn",
+   "articles": [
+    {
+     "title": "Giá vàng đi ngang, tỷ giá trung tâm cao nhất từ trước tới nay",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-di-ngang-ty-gia-trung-tam-cao-nhat-tu-truoc-toi-nay-188261217120525325.chn",
+     "time": "17/12 12:05"
+    },
+    {
+     "title": "Giá vàng hôm nay 17/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Vàng miếng đứng im, vàng nhẫn tăng giảm trái chiều",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-vang-mieng-dung-im-vang-nhan-tang-giam-trai-chieu-188261217104627982.chn",
+     "time": "17/12 10:46"
+    },
+    {
+     "title": "Giá vàng hôm nay 17.12.2026: Thế giới giảm, rẻ hơn trong nước gần 20 triệu đồng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-hom-nay-17122026-the-gioi-giam-re-hon-trong-nuoc-gan-20-trieu-dong-185261217082135208.htm",
+     "time": "17/12 09:01"
+    },
+    {
+     "title": "Giá vàng giảm xuống mức thấp nhất hai tuần dưới áp lực từ đồng USD tăng mạnh",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-hai-tuan-duoi-ap-luc-tu-dong-usd-tang-manh.htm",
+     "time": "17/12 07:37"
+    },
+    {
+     "title": "Giá vàng hôm nay 17-12: Vàng thế giới chạm đáy 2 tuần, SJC giữ mốc 135,5 triệu đồng/lượng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-hom-nay-17-12-vang-the-gioi-cham-day-2-tuan-sjc-giu-moc-1355-trieu-dong-luong-10026121707033395.htm",
+     "time": "17/12 07:23"
+    },
+    {
+     "title": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/chenh-lech-giua-gia-vang-the-gioi-va-trong-nuoc-len-gan-20-trieu-dongluong-20261216215531358.htm",
+     "time": "17/12 07:04"
+    },
+    {
+     "title": "Giá vàng thế giới giảm 90 USD/ounce do đồng USD tăng cao",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-giam-90-usd-ounce-do-dong-usd-tang-cao-100261217005422564.htm",
+     "time": "17/12 01:09"
+    },
+    {
+     "title": "Giá vàng còn dư địa tăng vượt kỳ vọng, HSBC chỉ ra một chất xúc tác quan trọng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
+     "time": "17/12 00:04"
+    },
+    {
+     "title": "Tối 16/12, giá vàng giảm nhanh khi USD chạm đỉnh 21 tháng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/toi-1612-gia-vang-giam-nhanh-khi-usd-cham-dinh-21-thang-20261216215615649.htm",
+     "time": "16/12 22:24"
+    },
+    {
+     "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 16/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-16-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261215222738424.chn",
+     "time": "16/12 20:56"
+    },
+    {
+     "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-9999-doji-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150227032.chn",
+     "time": "16/12 16:00"
+    },
+    {
+     "title": "Giá vàng 9999 SJC hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-9999-sjc-hom-nay-16-12-2026-bao-nhieu-1-chi-188261216150309037.chn",
+     "time": "16/12 15:58"
+    },
+    {
+     "title": "Giá vàng PNJ tiếp tục gây \"sốc\"",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-pnj-tiep-tuc-gay-soc-188261216151948058.chn",
+     "time": "16/12 15:22"
+    },
+    {
+     "title": "Giá vàng nhẫn \"4 số 9\" đồng loạt giảm giá",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/gia-vang-nhan-4-so-9-dong-loat-giam-gia.htm",
+     "time": "16/12 15:21"
+    },
+    {
+     "title": "Giá vàng hôm nay 16/12: Thế giới lao dốc, xuống sát 3.670 USD/ounce",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-16-12-ap-luc-bua-vay-vang-sjc-dat-hon-the-gioi-19-trieu-2585614.html",
+     "time": "16/12 15:20"
+    },
+    {
+     "title": "Giá vàng hôm nay 16/12: Đồng loạt tăng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-16-12-dong-loat-tang-188261216132432102.chn",
+     "time": "16/12 13:24"
+    }
+   ]
+  },
+  {
    "name": "Bảo hiểm",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "7 bài trong khung giờ, từ 4 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
    "articles": [
@@ -1010,12 +980,6 @@
      "time": "16/12 16:16"
     },
     {
-     "title": "Bảo hiểm bắt buộc với xe máy: Cần công khai số tiền thu phí và bồi thường",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/bao-hiem-bat-buoc-voi-xe-may-can-cong-khai-so-tien-thu-phi-va-boi-thuong-100261216144803561.htm",
-     "time": "16/12 15:30"
-    },
-    {
      "title": "Sau doanh thu tỷ USD, Bảo hiểm PVI xác lập cột mốc mới",
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/sau-doanh-thu-ty-usd-bao-hiem-pvi-xac-lap-cot-moc-moi-20261216142413837.htm",
@@ -1026,8 +990,8 @@
   {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
-   "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 6 nguồn.",
+   "heat": 2,
+   "reason": "5 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/vi-sao-gia-ve-xe-khach-cham-giam-theo-gia-xang-dau-100261217110849328.htm",
    "articles": [
@@ -1036,12 +1000,6 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/vi-sao-gia-ve-xe-khach-cham-giam-theo-gia-xang-dau-100261217110849328.htm",
      "time": "17/12 12:01"
-    },
-    {
-     "title": "Giá xăng dầu hôm nay 17/12: Thế giới tăng mạnh, trong nước chiều nay điều chỉnh",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-17-12-the-gioi-tang-trong-nuoc-dieu-chinh-2585978.html",
-     "time": "17/12 08:29"
     },
     {
      "title": "Dow Jones hồi phục sau chuỗi 5 phiên giảm liên tiếp, giá dầu tăng 3%",
@@ -1076,14 +1034,14 @@
    "2026-12-17T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 72,
-   "Tuổi Trẻ": 21,
+   "CafeF": 69,
+   "Tuổi Trẻ": 18,
    "VnEconomy": 15,
    "Dân trí": 10,
    "VnExpress": 10,
    "Thanh Niên": 9,
-   "VietnamNet": 8,
-   "Vietstock": 8
+   "Vietstock": 8,
+   "VietnamNet": 6
   },
   "failed": []
  }
