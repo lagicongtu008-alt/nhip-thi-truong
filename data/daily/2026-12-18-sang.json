@@ -3,10 +3,10 @@
  "label": "Sáng 18/12/2026 (thứ Sáu)",
  "date": "2026-12-18",
  "session": "sang",
- "updatedAt": "2026-12-18T13:34:52+07:00",
+ "updatedAt": "2026-12-18T16:52:37+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 49 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 17/12 – 12:00 18/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 47 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 17/12 – 12:00 18/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -70,12 +70,6 @@
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-thu-10-muon-lap-ngan-hang-con-tai-trung-tam-tai-chinh-quoc-te-20261218104616569.htm",
     "time": "18/12 11:01"
-   },
-   {
-    "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
-    "source": "VietnamNet",
-    "url": "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html",
-    "time": "18/12 10:46"
    },
    {
     "title": "USD ngân hàng biến động trái chiều, tỷ giá trung tâm tăng 8 đồng",
@@ -178,12 +172,6 @@
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/14-ngan-hang-trung-uong-lon-tang-lai-suat-hon-30-lan-trong-nam-2026-20261217230025932.htm",
     "time": "18/12 06:00"
-   },
-   {
-    "title": "Giá vàng nhẫn trơn, vàng miếng sáng 18/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-    "source": "CafeF",
-    "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-18-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261217204149775.chn",
-    "time": "18/12 01:00"
    },
    {
     "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
@@ -338,7 +326,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 40 bài về chứng khoán từ 7 nguồn (12:00 17/12 – 12:00 18/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 39 bài về chứng khoán từ 7 nguồn (12:00 17/12 – 12:00 18/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -378,12 +366,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/mot-co-phieu-hose-bat-ngo-duoc-giai-cuu-sau-chuoi-lau-san-hang-chuc-phien-lien-tiep-188261218113439418.chn",
     "time": "18/12 11:35"
-   },
-   {
-    "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
-    "source": "VietnamNet",
-    "url": "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html",
-    "time": "18/12 10:46"
    },
    {
     "title": "Idico chốt ngày tạm ứng cổ tức tiền mặt tỷ lệ 20%",
@@ -621,7 +603,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/duong-sat-lo-thieu-hut-hon-100000-nhan-luc-18526121811223751.htm",
    "articles": [
@@ -636,12 +618,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/dien-mao-doan-cao-toc-tphcm-long-thanh-voi-10-lan-xe-sau-thoi-gian-nang-cap-188261218112937921.chn",
      "time": "18/12 11:32"
-    },
-    {
-     "title": "CEO Unique Media Group lý giải sức hút của quảng cáo tại nhà ga metro",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/ceo-unique-media-group-ly-giai-suc-hut-cua-quang-cao-tai-nha-ga-metro-2586410.html",
-     "time": "18/12 11:15"
     },
     {
      "title": "Chuyển đổi xe điện cần có hạ tầng sạc đồng bộ",
@@ -744,6 +720,12 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/khoi-cong-to-hop-bao-duong-may-bay-rong-20ha-o-phu-quoc-10026121715160857.htm",
      "time": "17/12 15:39"
+    },
+    {
+     "title": "Hình thành mạng lưới giao thông đa phương thức kết nối sân bay Gia Bình",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hinh-thanh-mang-luoi-giao-thong-da-phuong-thuc-ket-noi-san-bay-gia-binh-188261217144122649.chn",
+     "time": "17/12 15:16"
     }
    ]
   },
@@ -751,7 +733,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "16 bài trong khung giờ, từ 6 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/gia-vang-hom-nay-17-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-tro-lai-muc-dinh-tuan-188261218093605646.chn",
    "articles": [
@@ -810,12 +792,6 @@
      "time": "18/12 06:11"
     },
     {
-     "title": "Giá vàng nhẫn trơn, vàng miếng sáng 18/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-18-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261217204149775.chn",
-     "time": "18/12 01:00"
-    },
-    {
      "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 17/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
      "source": "CafeF",
      "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-17-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261216214448671.chn",
@@ -862,17 +838,11 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 5,
-   "reason": "16 bài trong khung giờ, từ 4 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html",
+   "heat": 4,
+   "reason": "12 bài trong khung giờ, từ 4 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/74-nguoi-mua-ky-vong-thi-truong-bat-dong-san-am-dan-trong-nam-2027-188261218090242834.chn",
    "articles": [
-    {
-     "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html",
-     "time": "18/12 10:46"
-    },
     {
      "title": "74% người mua kỳ vọng thị trường bất động sản ấm dần trong năm 2027",
      "source": "CafeF",
@@ -934,28 +904,10 @@
      "time": "17/12 15:59"
     },
     {
-     "title": "Một dự án ở Đông Anh gây sốc với giá rumor căn hộ tới 151 triệu đồng/m2",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mot-du-an-o-dong-anh-gay-soc-voi-gia-rumor-can-ho-toi-151-trieu-dong-m2-188261217134332216.chn",
-     "time": "17/12 15:29"
-    },
-    {
      "title": "Bộ trả lời việc giảm trừ điểm giải ngân khi địa phương hụt thu tiền sử dụng đất",
      "source": "VietnamNet",
      "url": "https://vietnamnet.vn/bo-tra-loi-viec-giam-tru-diem-giai-ngan-khi-hut-thu-tien-dat-2586140.html",
      "time": "17/12 14:43"
-    },
-    {
-     "title": "Bất động sản nghỉ dưỡng tại Sa Pa thu hút các thương hiệu toàn cầu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/bat-dong-san-nghi-duong-tai-sa-pa-thu-hut-cac-thuong-hieu-toan-cau-188261217115218638.chn",
-     "time": "17/12 13:30"
-    },
-    {
-     "title": "Bộ Quốc phòng đề nghị 41 vị trí đất xây nhà ở tại Hà Nội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/bo-quoc-phong-de-nghi-41-vi-tri-dat-xay-nha-o-tai-ha-noi-188261217124230583.chn",
-     "time": "17/12 12:42"
     },
     {
      "title": "Khu căn hộ The Westique Residences mở bán giỏ hàng đầu",
@@ -969,10 +921,16 @@
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 6 nguồn.",
-   "source": "VnExpress",
-   "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
+   "reason": "12 bài trong khung giờ, từ 6 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/bsr-chuan-bi-ban-213-von-nhieu-ong-lon-dau-khi-duoc-nhac-ten-100261218113709715.htm",
    "articles": [
+    {
+     "title": "BSR chuẩn bị bán 2,13% vốn, nhiều ông lớn dầu khí được nhắc tên",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/bsr-chuan-bi-ban-213-von-nhieu-ong-lon-dau-khi-duoc-nhac-ten-100261218113709715.htm",
+     "time": "18/12 12:07"
+    },
     {
      "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
      "source": "VnExpress",
@@ -1028,12 +986,6 @@
      "time": "17/12 14:55"
     },
     {
-     "title": "Xăng quay đầu giảm, dầu diesel giảm hơn 1.600 đồng/lít",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/xang-quay-dau-giam-dau-diesel-giam-hon-1600-dong-lit-100261217134432505.htm",
-     "time": "17/12 14:51"
-    },
-    {
      "title": "Giá xăng E10 về sát 18.000 đồng một lít",
      "source": "VnExpress",
      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-17-12-5157238.html",
@@ -1044,12 +996,6 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-giam-manh-co-loai-giam-hon-1600-donglit-20261217134623125.htm",
      "time": "17/12 14:39"
-    },
-    {
-     "title": "Giảm khâu trung gian phân phối xăng dầu: Cải tổ mạnh tay, không để đứt gãy nguồn cung",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/giam-khau-trung-gian-phan-phoi-xang-dau-cai-to-manh-tay-khong-de-dut-gay-nguon-cung-100261217112408321.htm",
-     "time": "17/12 13:30"
     }
    ]
   },
@@ -1124,13 +1070,13 @@
    "2026-12-18T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 71,
-   "Tuổi Trẻ": 24,
+   "CafeF": 66,
    "Dân trí": 20,
-   "VietnamNet": 17,
+   "Tuổi Trẻ": 20,
    "VnEconomy": 15,
+   "VietnamNet": 14,
    "Thanh Niên": 13,
-   "VnExpress": 11,
+   "VnExpress": 12,
    "Vietstock": 7
   },
   "failed": []
