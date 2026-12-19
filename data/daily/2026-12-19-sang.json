@@ -3,10 +3,10 @@
  "label": "Sáng 19/12/2026 (thứ Bảy)",
  "date": "2026-12-19",
  "session": "sang",
- "updatedAt": "2026-12-19T09:39:16+07:00",
+ "updatedAt": "2026-12-19T13:12:10+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 25 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 18/12 – 09:39 19/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 31 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 18/12 – 12:00 19/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -14,6 +14,12 @@
     "impact": "tieu-cuc",
     "source": "CafeF",
     "url": "https://cafef.vn/du-bao-no-xau-ngan-hang-trong-thoi-gian-toi-188261219083413421.chn"
+   },
+   {
+    "title": "Triệt phá đường dây 'tín dụng đen' liên tỉnh núp bóng cầm đồ, lãi suất đến 430%/năm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/triet-pha-duong-day-tin-dung-den-lien-tinh-nup-bong-cam-do-lai-suat-den-430-nam-188261219100051236.chn"
    },
    {
     "title": "Ngân hàng Nhà nước đề xuất nâng hạn mức cho vay tiêu dùng lên 400 triệu đồng/người",
@@ -28,19 +34,55 @@
     "url": "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm"
    },
    {
-    "title": "Dự báo mới về lãi suất huy động năm 2027",
+    "title": "‏MB huy động thành công 1,875 tỷ USD vốn trung và dài hạn từ thị trường quốc tế giai đoạn 2025–2026‏",
     "impact": "trung-tinh",
     "source": "CafeF",
-    "url": "https://cafef.vn/du-bao-moi-ve-lai-suat-huy-dong-nam-2027-188261218145342508.chn"
-   },
-   {
-    "title": "Giá USD hôm nay 19.12.2026: Tăng cả trong và ngoài nước",
-    "impact": "trung-tinh",
-    "source": "Thanh Niên",
-    "url": "https://thanhnien.vn/gia-usd-hom-nay-19122026-tang-ca-trong-va-ngoai-nuoc-185261219084618984.htm"
+    "url": "https://cafef.vn/mb-huy-dong-thanh-cong-1875-ty-usd-von-trung-va-dai-han-tu-thi-truong-quoc-te-giai-doan-20252026-188261219094543095.chn"
    }
   ],
   "articles": [
+   {
+    "title": "MB huy động 1,875 tỷ USD vốn quốc tế trung và dài hạn trong giai đoạn 2025-2026",
+    "source": "VietnamNet",
+    "url": "https://vietnamnet.vn/mb-huy-dong-1-875-ty-usd-von-quoc-te-trung-va-dai-han-trong-giai-doan-2025-2026-2586676.html",
+    "time": "19/12 11:30"
+   },
+   {
+    "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/de-xuat-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang-188261219102358121.chn",
+    "time": "19/12 11:23"
+   },
+   {
+    "title": "Triệt phá đường dây 'tín dụng đen' liên tỉnh núp bóng cầm đồ, lãi suất đến 430%/năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/triet-pha-duong-day-tin-dung-den-lien-tinh-nup-bong-cam-do-lai-suat-den-430-nam-188261219100051236.chn",
+    "time": "19/12 10:42"
+   },
+   {
+    "title": "Vikki Digital Bank - Từ đổi mới sáng tạo đến nâng cao quyền năng kinh tế cho phụ nữ Việt Nam",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vikki-digital-bank-tu-doi-moi-sang-tao-den-nang-cao-quyen-nang-kinh-te-cho-phu-nu-viet-nam.htm",
+    "time": "19/12 10:32"
+   },
+   {
+    "title": "‏MB huy động thành công 1,875 tỷ USD vốn trung và dài hạn từ thị trường quốc tế giai đoạn 2025–2026‏",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mb-huy-dong-thanh-cong-1875-ty-usd-von-trung-va-dai-han-tu-thi-truong-quoc-te-giai-doan-20252026-188261219094543095.chn",
+    "time": "19/12 10:30"
+   },
+   {
+    "title": "Fed lùi mốc lạm phát 2% sang năm 2029, sức ép tăng lãi suất từ làn sóng AI",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/fed-lui-moc-lam-phat-2-sang-nam-2029-suc-ep-tang-lai-suat-tu-lan-song-ai-20261219094948349.htm",
+    "time": "19/12 10:30"
+   },
+   {
+    "title": "SCB chính thức lên tiếng về trường hợp khách hàng không thể thanh toán dư nợ thẻ tín dụng đúng hạn do hệ thống bảo trì",
+    "source": "CafeF",
+    "url": "https://cafef.vn/scb-chinh-thuc-len-tieng-ve-truong-hop-khach-hang-khong-the-thanh-toan-du-no-the-tin-dung-dung-han-do-he-thong-bao-tri-188261219095141511.chn",
+    "time": "19/12 09:51"
+   },
    {
     "title": "Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
     "source": "CafeF",
@@ -76,12 +118,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
     "time": "19/12 05:04"
-   },
-   {
-    "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-    "source": "CafeF",
-    "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261218210741481.chn",
-    "time": "19/12 01:05"
    },
    {
     "title": "Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce",
@@ -194,9 +230,15 @@
   ]
  },
  "securities": {
-  "summary": "Có 36 bài về chứng khoán từ 7 nguồn (12:00 18/12 – 09:39 19/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 40 bài về chứng khoán từ 7 nguồn (12:00 18/12 – 12:00 19/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "Becamex Group chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/becamex-group-chot-quyen-phat-hanh-gan-145-trieu-co-phieu-tra-co-tuc-188261219090519849.chn"
+   },
    {
     "title": "Một cá nhân vừa mua thêm 9 triệu cổ phiếu BMS, trở thành cổ đông lớn tại Chứng khoán Bảo Minh",
     "impact": "trung-tinh",
@@ -220,15 +262,33 @@
     "impact": "trung-tinh",
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong-142-ty-dong-phien-cuoi-tuan.htm"
-   },
-   {
-    "title": "Nhịp đập Thị trường 18/12: Áp lực bán phiên chiều gia tăng, VN-Index lui về mốc 1,643 điểm",
-    "impact": "trung-tinh",
-    "source": "Vietstock",
-    "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1812-ap-luc-ban-phien-chieu-gia-tang-vn-index-lui-ve-moc-1643-diem-1636-1525183.htm"
    }
   ],
   "articles": [
+   {
+    "title": "JBSV bị phạt vì vi phạm quy định margin, vừa tạm ngưng giao dịch trực tuyến",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/jbsv-bi-phat-vi-vi-pham-quy-dinh-margin-vua-tam-ngung-giao-dich-truc-tuyen-830-1525575.htm",
+    "time": "19/12 11:23"
+   },
+   {
+    "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/de-xuat-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang-188261219102358121.chn",
+    "time": "19/12 11:23"
+   },
+   {
+    "title": "SAM Holdings đón cổ đông lớn mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/sam-holdings-don-co-dong-lon-moi-188261219090622113.chn",
+    "time": "19/12 10:11"
+   },
+   {
+    "title": "Becamex Group chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức",
+    "source": "CafeF",
+    "url": "https://cafef.vn/becamex-group-chot-quyen-phat-hanh-gan-145-trieu-co-phieu-tra-co-tuc-188261219090519849.chn",
+    "time": "19/12 10:09"
+   },
    {
     "title": "Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
     "source": "CafeF",
@@ -453,10 +513,28 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/tap-doan-onsen-fuji-va-tap-doan-chimcomplex-hop-tac-phat-trien-khu-cong-nghiep-viet-nam-romania-vrip-188261219093056177.chn",
+   "url": "https://cafef.vn/bat-giam-doc-cong-ty-sai-gon-house-lua-dao-gop-von-bat-dong-san-188261219105107025.chn",
    "articles": [
+    {
+     "title": "Bắt Giám đốc Công ty Sài Gòn House lừa đảo góp vốn bất động sản",
+     "source": "CafeF",
+     "url": "https://cafef.vn/bat-giam-doc-cong-ty-sai-gon-house-lua-dao-gop-von-bat-dong-san-188261219105107025.chn",
+     "time": "19/12 11:51"
+    },
+    {
+     "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/de-xuat-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang-188261219102358121.chn",
+     "time": "19/12 11:23"
+    },
+    {
+     "title": "Vụ cháy 7 căn nhà ở Cần Thơ: 5 người trong một gia đình chưa tìm thấy",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vu-chay-7-can-nha-o-can-tho-5-nguoi-trong-mot-gia-dinh-chua-tim-thay-188261219094400812.chn",
+     "time": "19/12 10:43"
+    },
     {
      "title": "Tập đoàn Onsen Fuji và Tập đoàn Chimcomplex hợp tác phát triển Khu công nghiệp Việt Nam - Romania (VRIP)",
      "source": "CafeF",
@@ -504,12 +582,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/to-hop-can-ho-bien-cao-cap-hacom-tower-chinh-thuc-cat-noc-188261218192221505.chn",
      "time": "19/12 08:00"
-    },
-    {
-     "title": "Người Việt mất 32 năm thu nhập mới mua nổi chung cư",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nguoi-viet-mat-32-nam-thu-nhap-moi-mua-noi-chung-cu-100261218181839082.htm",
-     "time": "19/12 07:46"
     },
     {
      "title": "Hạ tầng giao thông sẽ định hình lại bản đồ bất động sản TP HCM",
@@ -564,18 +636,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/tp-hcm-cong-nhan-doanh-nghiep-trung-dau-gia-3-790-can-ho-thu-thiem-5157685.html",
      "time": "18/12 16:47"
-    },
-    {
-     "title": "Hà Nội: Căn nhà ở xã hội 60m2 tại khu đô thị Ciputra dự kiến giá hơn 2,2 tỷ đồng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-can-nha-o-xa-hoi-60m2-tai-khu-do-thi-ciputra-du-kien-gia-hon-22-ty-dong-188261218153209327.chn",
-     "time": "18/12 16:21"
-    },
-    {
-     "title": "Nhà ở xã hội tại Hà Nội lập 'đỉnh mới', giá bán 36,6 triệu đồng/m²",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nha-o-xa-hoi-tai-ha-noi-lap-dinh-moi-gia-ban-366-trieu-dong-m-188261218151753347.chn",
-     "time": "18/12 16:17"
     }
    ]
   },
@@ -583,10 +643,22 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/bo-xay-dung-noi-ve-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-sang-nam-2027-188261219083823915.chn",
+   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm",
    "articles": [
+    {
+     "title": "Sân bay Long Thành lùi ngày khai thác: Chậm một nhịp để tránh rủi ro?",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm",
+     "time": "19/12 11:46"
+    },
+    {
+     "title": "Vì sao lùi khai thác sân bay Long Thành đến tháng 10/2027?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vi-sao-lui-khai-thac-san-bay-long-thanh-den-thang-10-2027-188261219102747393.chn",
+     "time": "19/12 10:59"
+    },
     {
      "title": "Bộ Xây dựng nói về đề xuất lùi mốc khai thác Sân bay Long Thành sang năm 2027",
      "source": "CafeF",
@@ -694,18 +766,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/khong-can-cong-nhan-bang-rung-cho-drone-mang-tai-toi-70-kg-bay-luon-day-qua-tung-cot-dien-tai-2-cong-trinh-154-tru-tren-dao-ngoc-188261218140009968.chn",
      "time": "18/12 14:59"
-    },
-    {
-     "title": "CEO Unique Media Group lý giải sức hút của quảng cáo tại nhà ga metro",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/ceo-unique-media-group-ly-giai-suc-hut-cua-quang-cao-tai-nha-ga-metro-2586410.html",
-     "time": "18/12 14:56"
-    },
-    {
-     "title": "Khởi công cảng biển hơn 3.800 tỷ tại Quảng Ninh",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khoi-cong-cang-bien-hon-3800-ty-tai-quang-ninh-188261218133320317.chn",
-     "time": "18/12 13:41"
     }
    ]
   },
@@ -713,15 +773,27 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "12 bài trong khung giờ, từ 6 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/nghe-thuat-che-tac-trang-suc-cao-cap-tai-mary-le-2586469.html",
+   "reason": "13 bài trong khung giờ, từ 6 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-co-xu-huong-giam-188261218210741481.chn",
    "articles": [
+    {
+     "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải có xu hướng giảm",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-co-xu-huong-giam-188261218210741481.chn",
+     "time": "19/12 11:10"
+    },
     {
      "title": "Nghệ thuật chế tác trang sức cao cấp tại Mary Le",
      "source": "VietnamNet",
      "url": "https://vietnamnet.vn/nghe-thuat-che-tac-trang-suc-cao-cap-tai-mary-le-2586469.html",
      "time": "19/12 09:32"
+    },
+    {
+     "title": "Vàng thế giới, trong nước đồng loạt giảm",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vang-the-gioi-trong-nuoc-dong-loat-giam-20261219085620617.htm",
+     "time": "19/12 09:14"
     },
     {
      "title": "Giá vàng hôm nay 19/12: Vàng miếng SJC và vàng nhẫn hạ nhiệt",
@@ -740,12 +812,6 @@
      "source": "VnEconomy",
      "url": "https://vneconomy.vn/gia-vang-giam-hai-tuan-lien-tiep-spdr-gold-trust-bat-ngo-mua-rong-14-tan-vang-trong-mot-phien.htm",
      "time": "19/12 08:31"
-    },
-    {
-     "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261218210741481.chn",
-     "time": "19/12 01:05"
     },
     {
      "title": "Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce",
@@ -794,11 +860,35 @@
   {
    "name": "Hàng không – logistics",
    "status": "soi-noi",
-   "heat": 3,
-   "reason": "9 bài trong khung giờ, từ 5 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/hang-hang-khong-vietravel-airlines-doi-ten-thanh-viet-phoenix-air-2586650.html",
+   "heat": 4,
+   "reason": "12 bài trong khung giờ, từ 5 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-188261219105012005.chn",
    "articles": [
+    {
+     "title": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-188261219105012005.chn",
+     "time": "19/12 11:30"
+    },
+    {
+     "title": "Viet Phoenix Air – Dấu mốc mới trong chiến lược phát triển hàng không của T&T Group",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-phoenix-air-dau-moc-moi-trong-chien-luoc-phat-trien-hang-khong-cua-tt-group-188261219092731458.chn",
+     "time": "19/12 10:30"
+    },
+    {
+     "title": "Hãng hàng không của bầu Hiển muốn tăng lên 30 tàu bay năm sau",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/hang-hang-khong-cua-bau-hien-muon-tang-len-30-tau-bay-nam-sau-5157844.html",
+     "time": "19/12 09:52"
+    },
+    {
+     "title": "SCB chính thức lên tiếng về trường hợp khách hàng không thể thanh toán dư nợ thẻ tín dụng đúng hạn do hệ thống bảo trì",
+     "source": "CafeF",
+     "url": "https://cafef.vn/scb-chinh-thuc-len-tieng-ve-truong-hop-khach-hang-khong-the-thanh-toan-du-no-the-tin-dung-dung-han-do-he-thong-bao-tri-188261219095141511.chn",
+     "time": "19/12 09:51"
+    },
     {
      "title": "Hãng hàng không Vietravel Airlines đổi tên thành Viet Phoenix Air",
      "source": "VietnamNet",
@@ -846,12 +936,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/vietravel-airlines-cua-chu-tich-do-vinh-quang-doi-ten-thanh-hang-khong-phuong-hoang-viet-von-dieu-le-4250-ty-dong-188261218102722234.chn",
      "time": "18/12 12:27"
-    },
-    {
-     "title": "Hãng hàng không của Bầu Hiển đổi tên",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hang-hang-khong-cua-bau-hien-doi-ten-188261218110700975.chn",
-     "time": "18/12 12:00"
     }
    ]
   },
@@ -899,17 +983,17 @@
  "rss": {
   "window": [
    "2026-12-18T12:00:00+07:00",
-   "2026-12-19T09:39:16+07:00"
+   "2026-12-19T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 70,
-   "Thanh Niên": 13,
-   "VietnamNet": 13,
-   "Tuổi Trẻ": 11,
-   "VnEconomy": 9,
-   "Dân trí": 7,
-   "Vietstock": 6,
-   "VnExpress": 5
+   "CafeF": 76,
+   "Thanh Niên": 14,
+   "VietnamNet": 14,
+   "Dân trí": 10,
+   "Tuổi Trẻ": 10,
+   "VnEconomy": 10,
+   "Vietstock": 7,
+   "VnExpress": 7
   },
   "failed": []
  }
