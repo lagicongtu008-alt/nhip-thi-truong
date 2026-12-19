@@ -3,10 +3,10 @@
  "label": "Sáng 19/12/2026 (thứ Bảy)",
  "date": "2026-12-19",
  "session": "sang",
- "updatedAt": "2026-12-19T13:12:10+07:00",
+ "updatedAt": "2026-12-19T16:27:52+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 31 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 18/12 – 12:00 19/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 29 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 18/12 – 12:00 19/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -214,18 +214,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/du-bao-moi-ve-lai-suat-huy-dong-nam-2027-188261218145342508.chn",
     "time": "18/12 14:53"
-   },
-   {
-    "title": "Viện kiểm sát hỏi bà chủ Nhật Nam: Trả lợi nhuận gấp 10 lần lãi ngân hàng thì 'kinh doanh nào ăn lại được'?",
-    "source": "CafeF",
-    "url": "https://cafef.vn/vien-kiem-sat-hoi-ba-chu-nhat-nam-tra-loi-nhuan-gap-10-lan-lai-ngan-hang-thi-kinh-doanh-nao-an-lai-duoc-188261218133414904.chn",
-    "time": "18/12 13:59"
-   },
-   {
-    "title": "Bất động sản 2027 kỳ vọng ấm lên, lãi suất đóng vai trò dẫn dắt thị trường",
-    "source": "CafeF",
-    "url": "https://cafef.vn/bat-dong-san-2027-ky-vong-am-len-lai-suat-dong-vai-tro-dan-dat-thi-truong-18826121813381973.chn",
-    "time": "18/12 13:42"
    }
   ]
  },
@@ -643,7 +631,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
    "source": "Dân trí",
    "url": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-lui-ngay-khai-thac-cham-mot-nhip-de-tranh-rui-ro-20261219100613306.htm",
    "articles": [
@@ -756,16 +744,16 @@
      "time": "18/12 15:30"
     },
     {
-     "title": "Siêu dự án đường sắt tốc độ cao 350km/h đi qua 15 tỉnh thành, vốn đầu tư 67 tỷ USD, dự kiến khởi công vào cuối năm 2027 được yêu cầu đẩy nhanh một nhiệm vụ quan trọng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/sieu-du-an-duong-sat-toc-do-cao-350km-h-di-qua-15-tinh-thanh-von-dau-tu-67-ty-usd-du-kien-khoi-cong-vao-cuoi-nam-2027-duoc-yeu-cau-day-nhanh-mot-nhiem-vu-quan-trong-188261218142124469.chn",
-     "time": "18/12 15:20"
-    },
-    {
      "title": "Không cần công nhân băng rừng, cho drone mang tải tới 70 kg bay luồn dây qua từng cột điện tại 2 công trình 154 trụ trên đảo ngọc",
      "source": "CafeF",
      "url": "https://cafef.vn/khong-can-cong-nhan-bang-rung-cho-drone-mang-tai-toi-70-kg-bay-luon-day-qua-tung-cot-dien-tai-2-cong-trinh-154-tru-tren-dao-ngoc-188261218140009968.chn",
      "time": "18/12 14:59"
+    },
+    {
+     "title": "CEO Unique Media Group lý giải sức hút của quảng cáo tại nhà ga metro",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/ceo-unique-media-group-ly-giai-suc-hut-cua-quang-cao-tai-nha-ga-metro-2586410.html",
+     "time": "18/12 14:56"
     }
    ]
   },
@@ -986,7 +974,7 @@
    "2026-12-19T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 76,
+   "CafeF": 70,
    "Thanh Niên": 14,
    "VietnamNet": 14,
    "Dân trí": 10,
