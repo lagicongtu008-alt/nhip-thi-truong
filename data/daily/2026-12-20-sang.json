@@ -3,7 +3,7 @@
  "label": "Sáng 20/12/2026 (Chủ nhật)",
  "date": "2026-12-20",
  "session": "sang",
- "updatedAt": "2026-12-20T13:18:49+07:00",
+ "updatedAt": "2026-12-20T16:35:23+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 18 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 19/12 – 12:00 20/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -278,15 +278,15 @@
     "time": "19/12 22:07"
    },
    {
-    "title": "DCL dứt chuỗi giảm sàn",
-    "source": "Vietstock",
-    "url": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
-    "time": "19/12 20:30"
-   },
-   {
     "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
+    "time": "19/12 20:30"
+   },
+   {
+    "title": "DCL dứt chuỗi giảm sàn",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
     "time": "19/12 20:30"
    },
    {
