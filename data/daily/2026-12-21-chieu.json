@@ -1,0 +1,145 @@
+{
+ "key": "2026-12-21-chieu",
+ "label": "Chiều 21/12/2026 (thứ Hai)",
+ "date": "2026-12-21",
+ "session": "chieu",
+ "updatedAt": "2026-12-21T00:54:57+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Chưa có bài về ngân hàng – tiền tệ trong khung giờ này. Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [],
+  "articles": []
+ },
+ "securities": {
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 21/12 – 00:54 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn"
+   },
+   {
+    "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn"
+   },
+   {
+    "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn"
+   },
+   {
+    "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
+    "source": "CafeF",
+    "url": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
+    "time": "21/12 00:05"
+   },
+   {
+    "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
+    "time": "21/12 00:03"
+   },
+   {
+    "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
+    "source": "CafeF",
+    "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn",
+    "time": "21/12 00:02"
+   },
+   {
+    "title": "Giữa làn sóng rút vốn kỷ lục, một nhóm cổ phiếu vẫn hút hàng nghìn tỷ vốn ngoại từ đầu năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/giua-lan-song-rut-von-ky-luc-mot-nhom-co-phieu-van-hut-hang-nghin-ty-von-ngoai-tu-dau-nam-188261220223840408.chn",
+    "time": "21/12 00:01"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/hai-dai-gia-dau-khi-von-hoa-gan-11-ty-usd-con-3-8-thang-de-khac-phuc-dieu-kien-cong-ty-dai-chung-188261220231048491.chn",
+   "articles": [
+    {
+     "title": "Hai đại gia dầu khí vốn hóa gần 11 tỷ USD còn 3 - 8 tháng để khắc phục điều kiện công ty đại chúng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hai-dai-gia-dau-khi-von-hoa-gan-11-ty-usd-con-3-8-thang-de-khac-phuc-dieu-kien-cong-ty-dai-chung-188261220231048491.chn",
+     "time": "21/12 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/viet-nam-quy-hoach-san-bay-quoc-te-voi-duong-bang-thu-2-dai-3200m-tong-dien-tich-hon-514ha-von-dau-tu-du-kien-24400-ty-dong-188261221000402377.chn",
+   "articles": [
+    {
+     "title": "Việt Nam quy hoạch sân bay quốc tế với đường băng thứ 2 dài 3.200m, tổng diện tích hơn 514ha, vốn đầu tư dự kiến 24.400 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-quy-hoach-san-bay-quoc-te-voi-duong-bang-thu-2-dai-3200m-tong-dien-tich-hon-514ha-von-dau-tu-du-kien-24400-ty-dong-188261221000402377.chn",
+     "time": "21/12 00:03"
+    }
+   ]
+  },
+  {
+   "name": "Thép – vật liệu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/qua-nhanh-vingroup-chi-mat-1-nam-de-xay-dung-hinh-hai-san-van-dong-135000-cho-lon-nhat-the-gioi-40000-tan-thep-sap-duoc-nang-len-mai-188261221000259014.chn",
+   "articles": [
+    {
+     "title": "Quá nhanh: Vingroup chỉ mất 1 năm để xây dựng hình hài sân vận động 135.000 chỗ lớn nhất thế giới, 40.000 tấn thép sắp được nâng lên mái",
+     "source": "CafeF",
+     "url": "https://cafef.vn/qua-nhanh-vingroup-chi-mat-1-nam-de-xay-dung-hinh-hai-san-van-dong-135000-cho-lon-nhat-the-gioi-40000-tan-thep-sap-duoc-nang-len-mai-188261221000259014.chn",
+     "time": "21/12 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-21T00:00:00+07:00",
+   "2026-12-21T00:54:57+07:00"
+  ],
+  "sources": {
+   "CafeF": 7
+  },
+  "failed": []
+ }
+}
