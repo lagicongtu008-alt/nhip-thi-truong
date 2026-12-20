@@ -3,10 +3,10 @@
  "label": "Sáng 20/12/2026 (Chủ nhật)",
  "date": "2026-12-20",
  "session": "sang",
- "updatedAt": "2026-12-20T09:22:23+07:00",
+ "updatedAt": "2026-12-20T13:18:49+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 16 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 19/12 – 09:22 20/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 18 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 19/12 – 12:00 20/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -28,19 +28,31 @@
     "url": "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm"
    },
    {
+    "title": "Đồng đô la Mỹ lên đỉnh 21 tháng, giá USD tự do tại Việt Nam lại ngược dòng",
+    "impact": "trung-tinh",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/dong-do-la-my-len-dinh-21-thang-gia-usd-tu-do-tai-viet-nam-lai-nguoc-dong-20261220111304173.htm"
+   },
+   {
     "title": "Người vay ngân hàng qua đời, người thừa kế có phải dùng tài sản riêng trả nợ?",
     "impact": "trung-tinh",
     "source": "CafeF",
     "url": "https://cafef.vn/nguoi-vay-ngan-hang-qua-doi-nguoi-thua-ke-co-phai-dung-tai-san-rieng-tra-no-188261220072948023.chn"
-   },
-   {
-    "title": "Loạt cổ phiếu ngân hàng nhỏ tăng mạnh",
-    "impact": "tich-cuc",
-    "source": "CafeF",
-    "url": "https://cafef.vn/loat-co-phieu-ngan-hang-nho-tang-manh-188261219202910157.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Đồng đô la Mỹ lên đỉnh 21 tháng, giá USD tự do tại Việt Nam lại ngược dòng",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/dong-do-la-my-len-dinh-21-thang-gia-usd-tu-do-tai-viet-nam-lai-nguoc-dong-20261220111304173.htm",
+    "time": "20/12 11:21"
+   },
+   {
+    "title": "Giá vàng tuần tới: Sức ép từ đồng USD và loạt dữ liệu kinh tế Mỹ",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-vang-tuan-toi-suc-ep-tu-dong-usd-va-loat-du-lieu-kinh-te-my-20261220094535135.htm",
+    "time": "20/12 10:25"
+   },
    {
     "title": "Người vay ngân hàng qua đời, người thừa kế có phải dùng tài sản riêng trả nợ?",
     "source": "CafeF",
@@ -140,7 +152,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 18 bài về chứng khoán từ 6 nguồn (12:00 19/12 – 09:22 20/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 23 bài về chứng khoán từ 7 nguồn (12:00 19/12 – 12:00 20/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -175,6 +187,36 @@
    }
   ],
   "articles": [
+   {
+    "title": "Gần 300 cổ phiếu nghỉ giao dịch hai ngày trong tuần tới, nhà đầu tư cần lưu ý gì?",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/gan-300-co-phieu-nghi-giao-dich-hai-ngay-trong-tuan-toi-nha-dau-tu-can-luu-y-gi-100261220113645033.htm",
+    "time": "20/12 11:53"
+   },
+   {
+    "title": "VN-Index dự báo kiểm định đáy 1625 điểm trong tuần tới",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vn-index-du-bao-kiem-dinh-day-1625-diem-trong-tuan-toi.htm",
+    "time": "20/12 10:27"
+   },
+   {
+    "title": "Xu thế dòng tiền: Thị trường có “sóng Noel”?",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/xu-the-dong-tien-thi-truong-co-song-noel.htm",
+    "time": "20/12 10:26"
+   },
+   {
+    "title": "Doanh nghiệp trả cổ tức cao ngất ngưởng trước thềm năm mới",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/doanh-nghiep-tra-co-tuc-cao-ngat-nguong-truoc-them-nam-moi-185261220073902538.htm",
+    "time": "20/12 10:26"
+   },
+   {
+    "title": "AgriS dự kiến mua lại trước hạn lô trái phiếu 500 tỷ đồng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/agris-du-kien-mua-lai-truoc-han-lo-trai-phieu-500-ty-dong-188261220094457007.chn",
+    "time": "20/12 10:03"
+   },
    {
     "title": "Hai doanh nghiệp bán than đồng loạt chia cổ tức tiền mặt trên 240%",
     "source": "CafeF",
@@ -236,15 +278,15 @@
     "time": "19/12 22:07"
    },
    {
-    "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
-    "source": "Vietstock",
-    "url": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
-    "time": "19/12 20:30"
-   },
-   {
     "title": "DCL dứt chuỗi giảm sàn",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
+    "time": "19/12 20:30"
+   },
+   {
+    "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
     "time": "19/12 20:30"
    },
    {
@@ -291,10 +333,40 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/hang-tram-can-ho-nha-pho-duoc-go-vuong-de-cap-so-188261220074917285.chn",
+   "url": "https://cafef.vn/ha-noi-lua-chay-do-ruc-tai-nha-xuong-trong-khu-cong-nghiep-binh-phu-18826122012012854.chn",
    "articles": [
+    {
+     "title": "Hà Nội: Lửa cháy đỏ rực tại nhà xưởng trong Khu công nghiệp Bình Phú",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-lua-chay-do-ruc-tai-nha-xuong-trong-khu-cong-nghiep-binh-phu-18826122012012854.chn",
+     "time": "20/12 12:01"
+    },
+    {
+     "title": "Sau vụ cháy 7 căn nhà ở Cần Thơ, người dân được hỗ trợ ra sao?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sau-vu-chay-7-can-nha-o-can-tho-nguoi-dan-duoc-ho-tro-ra-sao-188261220115148258.chn",
+     "time": "20/12 12:01"
+    },
+    {
+     "title": "Cháy tầng hầm chung cư, cư dân hoảng hốt tháo chạy, cố đưa ô tô ra ngoài",
+     "source": "CafeF",
+     "url": "https://cafef.vn/chay-tang-ham-chung-cu-cu-dan-hoang-hot-thao-chay-co-dua-o-to-ra-ngoai-188261220104711508.chn",
+     "time": "20/12 10:47"
+    },
+    {
+     "title": "Quy định diện tích nhà ở tối thiểu để đăng ký thường trú: Tác động tích cực đến thị trường nhà ở cho thuê",
+     "source": "CafeF",
+     "url": "https://cafef.vn/quy-dinh-dien-tich-nha-o-toi-thieu-de-dang-ky-thuong-tru-tac-dong-tich-cuc-den-thi-truong-nha-o-cho-thue-188261220081157214.chn",
+     "time": "20/12 10:11"
+    },
+    {
+     "title": "Nâng trần thu nhập mua nhà ở xã hội lên 54 triệu đồng: Tỉ lệ ‘chọi’ gay gắt?",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nang-tran-thu-nhap-mua-nha-o-xa-hoi-len-54-trieu-dong-ti-le-choi-gay-gat-100261220090113552.htm",
+     "time": "20/12 09:46"
+    },
     {
      "title": "Hàng trăm căn hộ, nhà phố được gỡ vướng để cấp sổ",
      "source": "CafeF",
@@ -384,35 +456,59 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/qtopia-phuoc-hai-don-nhu-cau-so-huu-can-ho-bien-tai-tp-hcm-5157964.html",
      "time": "19/12 15:00"
-    },
-    {
-     "title": "Người mua nhà TP.HCM sẵn sàng tìm căn hộ ngày càng xa trung tâm",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nguoi-mua-nha-tphcm-san-sang-tim-can-ho-ngay-cang-xa-trung-tam-100261219131049902.htm",
-     "time": "19/12 13:35"
-    },
-    {
-     "title": "Làm sao nhà ở xã hội đến đúng người cần?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/lam-sao-nha-o-xa-hoi-den-dung-nguoi-can-188261219094855185.chn",
-     "time": "19/12 12:48"
-    },
-    {
-     "title": "Nhà ở xã hội đắt nhất Hà Nội: Hơn 36 triệu đồng/m²",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nha-o-xa-hoi-dat-nhat-ha-noi-hon-36-trieu-dong-m-188261219102739526.chn",
-     "time": "19/12 12:27"
     }
    ]
   },
   {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 4 nguồn.",
+   "heat": 5,
+   "reason": "17 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/17-km-duong-tren-cao-ket-noi-tphcm-voi-san-bay-long-thanh-sap-thong-xe-188261220071820098.chn",
+   "url": "https://cafef.vn/thai-nguyen-nghien-cuu-dau-tu-tuyen-cao-toc-quy-mo-4-lan-xe-188261220103130231.chn",
    "articles": [
+    {
+     "title": "Thái Nguyên nghiên cứu đầu tư tuyến cao tốc quy mô 4 làn xe",
+     "source": "CafeF",
+     "url": "https://cafef.vn/thai-nguyen-nghien-cuu-dau-tu-tuyen-cao-toc-quy-mo-4-lan-xe-188261220103130231.chn",
+     "time": "20/12 11:16"
+    },
+    {
+     "title": "Hội thảo AI, Data Center và năng lượng: Hạ tầng cho tăng trưởng hai con số",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/hoi-thao-ai-data-center-va-nang-luong-ha-tang-cho-tang-truong-hai-con-so-20261220095500580.htm",
+     "time": "20/12 11:13"
+    },
+    {
+     "title": "Sau hơn 7 tháng khởi công, Việt Nam đạt bước tiến quan trọng tại công trình hầm xuyên núi dài gần 500m, thuộc dự án 24.000 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sau-hon-7-thang-khoi-cong-viet-nam-dat-buoc-tien-quan-trong-tai-cong-trinh-ham-xuyen-nui-dai-gan-500m-thuoc-du-an-24000-ty-dong-188261220100954645.chn",
+     "time": "20/12 11:00"
+    },
+    {
+     "title": "Hà Nội chấn chỉnh chất lượng thi công, yêu cầu kiểm điểm tại 3 dự án giao thông",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-chan-chinh-chat-luong-thi-cong-yeu-cau-kiem-diem-tai-3-du-an-giao-thong-188261220103352952.chn",
+     "time": "20/12 10:59"
+    },
+    {
+     "title": "Cận cảnh đoạn Vành đai 2,5 rộng 40m ở Hà Nội sau gần 9 tháng thi công",
+     "source": "CafeF",
+     "url": "https://cafef.vn/can-canh-doan-vanh-dai-25-rong-40m-o-ha-noi-sau-gan-9-thang-thi-cong-188261220103534774.chn",
+     "time": "20/12 10:54"
+    },
+    {
+     "title": "Cận cảnh nút giao gần 2.000 tỷ đồng trên Vành đai 3 TP.HCM trước ngày thông xe",
+     "source": "CafeF",
+     "url": "https://cafef.vn/can-canh-nut-giao-gan-2000-ty-dong-tren-vanh-dai-3-tphcm-truoc-ngay-thong-xe-188261220082537331.chn",
+     "time": "20/12 10:00"
+    },
+    {
+     "title": "TP.HCM cấp tập quy hoạch TOD, người có nhà gần ga metro cần chú ý khoản phí này",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tphcm-cap-tap-quy-hoach-tod-nguoi-co-nha-gan-ga-metro-can-chu-y-khoan-phi-nay-188261220075835982.chn",
+     "time": "20/12 09:32"
+    },
     {
      "title": "17 km đường trên cao kết nối TPHCM với sân bay Long Thành sắp thông xe",
      "source": "CafeF",
@@ -479,21 +575,27 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 5 nguồn.",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/gia-vang-hom-nay-20122026-nguoi-mua-lo-nang-sau-mot-tuan-185261219170031199.htm",
+   "reason": "9 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-20-12-the-gioi-quay-dau-giam-sjc-tang-so-voi-tuan-truoc-2586738.html",
    "articles": [
+    {
+     "title": "Giá vàng hôm nay 20/12: Thế giới quay đầu giảm, SJC tăng so với tuần trước",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-20-12-the-gioi-quay-dau-giam-sjc-tang-so-voi-tuan-truoc-2586738.html",
+     "time": "20/12 12:00"
+    },
+    {
+     "title": "Giá vàng tuần tới: Sức ép từ đồng USD và loạt dữ liệu kinh tế Mỹ",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-tuan-toi-suc-ep-tu-dong-usd-va-loat-du-lieu-kinh-te-my-20261220094535135.htm",
+     "time": "20/12 10:25"
+    },
     {
      "title": "Giá vàng hôm nay 20.12.2026: Người mua lỗ nặng sau một tuần",
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/gia-vang-hom-nay-20122026-nguoi-mua-lo-nang-sau-mot-tuan-185261219170031199.htm",
      "time": "20/12 07:13"
-    },
-    {
-     "title": "Giá vàng hôm nay 20/12: Thế giới quay đầu giảm, SJC tăng so với tuần trước",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-20-12-the-gioi-quay-dau-giam-sjc-tang-so-voi-tuan-truoc-2586738.html",
-     "time": "20/12 07:00"
     },
     {
      "title": "Giá bán vàng nhẫn 9999 mất tới 2 triệu đồng/lượng trong tuần",
@@ -537,10 +639,22 @@
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "8 bài trong khung giờ, từ 6 nguồn.",
    "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-20-12-the-gioi-tuan-tang-trong-nuoc-giam-2586805.html",
+   "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-25-11-the-gioi-tang-trong-nuoc-dieu-chinh-2578350.html",
    "articles": [
+    {
+     "title": "Giá xăng dầu hôm nay 25/11: Thế giới đi lên, trong nước mai điều chỉnh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-25-11-the-gioi-tang-trong-nuoc-dieu-chinh-2578350.html",
+     "time": "20/12 11:18"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 26/11: Thế giới tăng, trong nước chiều nay điều chỉnh",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-26-11-the-gioi-tang-trong-nuoc-dieu-chinh-2578750.html",
+     "time": "20/12 11:17"
+    },
     {
      "title": "Giá xăng dầu hôm nay 20/12: Thế giới có tuần tăng mạnh, trong nước giảm sâu",
      "source": "VietnamNet",
@@ -611,17 +725,17 @@
  "rss": {
   "window": [
    "2026-12-19T12:00:00+07:00",
-   "2026-12-20T09:22:23+07:00"
+   "2026-12-20T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 42,
-   "Dân trí": 11,
-   "Thanh Niên": 7,
-   "Tuổi Trẻ": 7,
-   "VnExpress": 6,
-   "VietnamNet": 5,
-   "Vietstock": 3,
-   "VnEconomy": 2
+   "CafeF": 54,
+   "Dân trí": 14,
+   "Tuổi Trẻ": 10,
+   "Thanh Niên": 8,
+   "VietnamNet": 7,
+   "VnExpress": 7,
+   "VnEconomy": 4,
+   "Vietstock": 3
   },
   "failed": []
  }
