@@ -3,10 +3,10 @@
  "label": "Chiều 22/12/2026 (thứ Ba)",
  "date": "2026-12-22",
  "session": "chieu",
- "updatedAt": "2026-12-22T03:13:53+07:00",
+ "updatedAt": "2026-12-22T04:49:42+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 22/12 – 03:13 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 22/12 – 04:49 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -38,7 +38,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 22/12 – 03:13 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 22/12 – 04:49 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -98,11 +98,17 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 1,
-   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/thanh-pho-giau-nhat-mien-bac-sap-co-them-khu-do-thi-gan-40ha-do-lien-danh-flamingo-lam-chu-dau-tu-nam-sat-dai-du-an-42-ty-usd-cua-brg-va-khu-do-thi-385ha-cua-ty-phu-pham-nhat-vuong-188261221233104031.chn",
+   "heat": 2,
+   "reason": "3 bài trong khung giờ, từ 2 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/cai-tao-can-ho-69-m2-theo-nhu-cau-song-doc-than-5158491.html",
    "articles": [
+    {
+     "title": "Cải tạo căn hộ 69 m2 theo nhu cầu sống độc thân",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/cai-tao-can-ho-69-m2-theo-nhu-cau-song-doc-than-5158491.html",
+     "time": "22/12 03:00"
+    },
     {
      "title": "Thành phố giàu nhất miền Bắc sắp có thêm khu đô thị gần 40ha do liên danh Flamingo làm chủ đầu tư, nằm sát đại dự án 4,2 tỷ USD của BRG và khu đô thị 385ha của tỷ phú Phạm Nhật Vượng",
      "source": "CafeF",
@@ -185,11 +191,11 @@
  "rss": {
   "window": [
    "2026-12-22T00:00:00+07:00",
-   "2026-12-22T03:13:53+07:00"
+   "2026-12-22T04:49:42+07:00"
   ],
   "sources": {
    "CafeF": 9,
-   "VnExpress": 1
+   "VnExpress": 2
   },
   "failed": []
  }
