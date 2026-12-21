@@ -3,10 +3,10 @@
  "label": "Chiều 22/12/2026 (thứ Ba)",
  "date": "2026-12-22",
  "session": "chieu",
- "updatedAt": "2026-12-22T02:24:54+07:00",
+ "updatedAt": "2026-12-22T03:13:53+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 22/12 – 02:24 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 22/12 – 03:13 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -38,7 +38,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 22/12 – 02:24 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 22/12 – 03:13 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -166,20 +166,30 @@
    ]
   },
   {
-   "name": "Công nghệ – viễn thông",
+   "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html",
+   "articles": [
+    {
+     "title": "Chợ đầu mối TP HCM có thể được hỗ trợ đến 10 tỷ đồng kiểm soát thực phẩm",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/cho-dau-moi-tp-hcm-co-the-duoc-ho-tro-den-10-ty-dong-kiem-soat-thuc-pham-5158507.html",
+     "time": "22/12 02:54"
+    }
+   ]
   }
  ],
  "rss": {
   "window": [
    "2026-12-22T00:00:00+07:00",
-   "2026-12-22T02:24:54+07:00"
+   "2026-12-22T03:13:53+07:00"
   ],
   "sources": {
-   "CafeF": 9
+   "CafeF": 9,
+   "VnExpress": 1
   },
   "failed": []
  }
