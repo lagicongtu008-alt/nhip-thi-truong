@@ -1,0 +1,186 @@
+{
+ "key": "2026-12-22-chieu",
+ "label": "Chiều 22/12/2026 (thứ Ba)",
+ "date": "2026-12-22",
+ "session": "chieu",
+ "updatedAt": "2026-12-22T02:24:54+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 22/12 – 02:24 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Loạt cổ phiếu ngân hàng vẫn tăng 20 - 90% từ đầu năm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/loat-co-phieu-ngan-hang-van-tang-20-90-tu-dau-nam-188261221230005704.chn"
+   },
+   {
+    "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
+    "time": "22/12 00:03"
+   },
+   {
+    "title": "Loạt cổ phiếu ngân hàng vẫn tăng 20 - 90% từ đầu năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/loat-co-phieu-ngan-hang-van-tang-20-90-tu-dau-nam-188261221230005704.chn",
+    "time": "22/12 00:00"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 22/12 – 02:24 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn"
+   },
+   {
+    "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn"
+   },
+   {
+    "title": "Loạt cổ phiếu ngân hàng vẫn tăng 20 - 90% từ đầu năm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/loat-co-phieu-ngan-hang-van-tang-20-90-tu-dau-nam-188261221230005704.chn"
+   },
+   {
+    "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
+    "time": "22/12 00:10"
+   },
+   {
+    "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
+    "time": "22/12 00:03"
+   },
+   {
+    "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
+    "source": "CafeF",
+    "url": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
+    "time": "22/12 00:01"
+   },
+   {
+    "title": "Loạt cổ phiếu ngân hàng vẫn tăng 20 - 90% từ đầu năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/loat-co-phieu-ngan-hang-van-tang-20-90-tu-dau-nam-188261221230005704.chn",
+    "time": "22/12 00:00"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/thanh-pho-giau-nhat-mien-bac-sap-co-them-khu-do-thi-gan-40ha-do-lien-danh-flamingo-lam-chu-dau-tu-nam-sat-dai-du-an-42-ty-usd-cua-brg-va-khu-do-thi-385ha-cua-ty-phu-pham-nhat-vuong-188261221233104031.chn",
+   "articles": [
+    {
+     "title": "Thành phố giàu nhất miền Bắc sắp có thêm khu đô thị gần 40ha do liên danh Flamingo làm chủ đầu tư, nằm sát đại dự án 4,2 tỷ USD của BRG và khu đô thị 385ha của tỷ phú Phạm Nhật Vượng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/thanh-pho-giau-nhat-mien-bac-sap-co-them-khu-do-thi-gan-40ha-do-lien-danh-flamingo-lam-chu-dau-tu-nam-sat-dai-du-an-42-ty-usd-cua-brg-va-khu-do-thi-385ha-cua-ty-phu-pham-nhat-vuong-188261221233104031.chn",
+     "time": "22/12 00:02"
+    },
+    {
+     "title": "Tỉnh vừa được Sun Group khởi công khu đô thị gần 6.700 tỷ đồng, sắp có thêm khu đô thị sinh thái, du lịch nghỉ dưỡng rộng hơn 1.700ha, quy mô dân số khoảng 20.000 người",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tinh-vua-duoc-sun-group-khoi-cong-khu-do-thi-gan-6700-ty-dong-sap-co-them-khu-do-thi-sinh-thai-du-lich-nghi-duong-rong-hon-1700ha-quy-mo-dan-so-khoang-20000-nguoi-18826122123302146.chn",
+     "time": "22/12 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-22-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-bao-tin-manh-hai-188261221231219605.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn ngày 22/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-22-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-bao-tin-manh-hai-188261221231219605.chn",
+     "time": "22/12 01:11"
+    }
+   ]
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/doanh-nghiep-viet-lap-dat-thanh-cong-cum-thiet-bi-nang-1875-tan-tai-nha-may-loc-dau-9-ty-usd-lon-nhat-viet-nam-188261221235903391.chn",
+   "articles": [
+    {
+     "title": "Doanh nghiệp Việt lắp đặt thành công cụm thiết bị nặng 187,5 tấn tại nhà máy lọc dầu 9 tỷ USD lớn nhất Việt Nam",
+     "source": "CafeF",
+     "url": "https://cafef.vn/doanh-nghiep-viet-lap-dat-thanh-cong-cum-thiet-bi-nang-1875-tan-tai-nha-may-loc-dau-9-ty-usd-lon-nhat-viet-nam-188261221235903391.chn",
+     "time": "22/12 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/tphcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7000-ty-dong-ket-noi-cao-toc-ben-luc-long-thanh-va-vanh-dai-4-188261221233543136.chn",
+   "articles": [
+    {
+     "title": "TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tphcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7000-ty-dong-ket-noi-cao-toc-ben-luc-long-thanh-va-vanh-dai-4-188261221233543136.chn",
+     "time": "22/12 00:03"
+    }
+   ]
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-22T00:00:00+07:00",
+   "2026-12-22T02:24:54+07:00"
+  ],
+  "sources": {
+   "CafeF": 9
+  },
+  "failed": []
+ }
+}
