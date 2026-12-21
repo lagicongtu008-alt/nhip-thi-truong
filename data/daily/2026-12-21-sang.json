@@ -3,10 +3,10 @@
  "label": "Sáng 21/12/2026 (thứ Hai)",
  "date": "2026-12-21",
  "session": "sang",
- "updatedAt": "2026-12-21T14:15:48+07:00",
+ "updatedAt": "2026-12-21T17:55:18+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 26 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 20/12 – 12:00 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 26 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 20/12 – 12:00 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -54,7 +54,7 @@
     "time": "21/12 11:30"
    },
    {
-    "title": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+    "title": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
     "source": "CafeF",
     "url": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
     "time": "21/12 10:59"
@@ -106,6 +106,12 @@
     "source": "Thanh Niên",
     "url": "https://thanhnien.vn/gia-usd-hom-nay-21122026-ty-gia-trung-tam-quay-dau-giam-185261221073529783.htm",
     "time": "21/12 08:38"
+   },
+   {
+    "title": "Chủ tịch Fiingroup: Doanh nghiệp Việt Nam phải vay ngoại tệ lãi suất đắt gấp đôi Indonesia",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chu-tich-fiingroup-doanh-nghiep-viet-nam-phai-vay-ngoai-te-lai-suat-dat-gap-doi-indonesia.htm",
+    "time": "21/12 08:03"
    },
    {
     "title": "Bản lĩnh ngân hàng chủ lực: VietinBank khơi thông nguồn lực tài chính, đồng hành cùng mục tiêu phát triển bền vững",
@@ -160,12 +166,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/bat-dong-san-2027-lai-suat-cao-tiep-tuc-thu-thach-suc-mua-188261220154512981.chn",
     "time": "20/12 17:44"
-   },
-   {
-    "title": "10 kinh nghiệm vay tiền mua nhà hiệu quả do ngân hàng khuyến nghị",
-    "source": "CafeF",
-    "url": "https://cafef.vn/10-kinh-nghiem-vay-tien-mua-nha-hieu-qua-do-ngan-hang-khuyen-nghi-188261220153749095.chn",
-    "time": "20/12 16:37"
    },
    {
     "title": "10 kinh nghiệm vay tiền mua nhà hiệu quả do ngân hàng khuyến nghị",
@@ -242,12 +242,6 @@
     "time": "21/12 12:02"
    },
    {
-    "title": "Nhịp đập Thị trường 21/12: Rung lắc quanh mốc 1,630 điểm",
-    "source": "Vietstock",
-    "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2112-rung-lac-quanh-moc-1630-diem-1636-1525728.htm",
-    "time": "21/12 11:54"
-   },
-   {
     "title": "Cảng Đoạn Xá được chấp thuận niêm yết gần 9 triệu cp thưởng, mở đường phương án huy động 200 tỷ",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
@@ -266,7 +260,7 @@
     "time": "21/12 11:01"
    },
    {
-    "title": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+    "title": "Một ngân hàng sắp hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
     "source": "CafeF",
     "url": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
     "time": "21/12 10:59"
@@ -348,6 +342,12 @@
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/gia-vang-tiep-tuc-duong-dau-ap-luc-giam-trong-nhung-ngay-cuoi-nam.htm",
     "time": "21/12 08:27"
+   },
+   {
+    "title": "Chủ tịch Fiingroup: Doanh nghiệp Việt Nam phải vay ngoại tệ lãi suất đắt gấp đôi Indonesia",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/chu-tich-fiingroup-doanh-nghiep-viet-nam-phai-vay-ngoai-te-lai-suat-dat-gap-doi-indonesia.htm",
+    "time": "21/12 08:03"
    },
    {
     "title": "Chứng khoán Rồng Việt: 20 năm Tiếp nối giá trị, Kiến tạo tương lai",
@@ -492,122 +492,10 @@
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
-   "name": "Bất động sản",
-   "status": "soi-noi",
-   "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 3 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tien-188261219102529476.chn",
-   "articles": [
-    {
-     "title": "Doanh nghiệp trúng đấu giá 3.790 căn hộ tại Thủ Thiêm còn phải nộp bao nhiêu tiền?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tien-188261219102529476.chn",
-     "time": "21/12 11:24"
-    },
-    {
-     "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua chung cư tiền tỷ, giá thuê không vì mục đích lợi nhuận",
-     "source": "CafeF",
-     "url": "https://cafef.vn/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-chung-cu-tien-ty-gia-thue-khong-vi-muc-dich-loi-nhuan-188261221111606036.chn",
-     "time": "21/12 11:15"
-    },
-    {
-     "title": "Nghịch lý thừa – thiếu nhìn từ góc độ giá bán trên thị trường nhà ở",
-     "source": "CafeF",
-     "url": "https://cafef.vn/nghich-ly-thua-thieu-nhin-tu-goc-do-gia-ban-tren-thi-truong-nha-o-188261221100714193.chn",
-     "time": "21/12 10:53"
-    },
-    {
-     "title": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
-     "time": "21/12 09:02"
-    },
-    {
-     "title": "Thị trường chung cư đang bước vào giai đoạn mới",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thi-truong-chung-cu-dang-buoc-vao-giai-doan-moi-188261221075017813.chn",
-     "time": "21/12 07:56"
-    },
-    {
-     "title": "Giá bất động sản hạ nhiệt, nhiều cơ hội cho người có tiền mặt",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-bat-dong-san-ha-nhiet-nhieu-co-hoi-cho-nguoi-co-tien-mat-188261221074553485.chn",
-     "time": "21/12 07:45"
-    },
-    {
-     "title": "Mua chung cư cũ giá 3,8 tỷ, nhận nhà mới thấm cảnh tiền sửa đội gấp đôi",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mua-chung-cu-cu-gia-38-ty-nhan-nha-moi-tham-canh-tien-sua-doi-gap-doi-188261221065850545.chn",
-     "time": "21/12 06:58"
-    },
-    {
-     "title": "Tin tức sáng 21-12: TP.HCM tìm phương án xử lý 64 chung cư cũ; Giá nhà riêng ở Hà Nội giảm",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/tin-tuc-sang-21-12-tphcm-tim-phuong-an-xu-ly-64-chung-cu-cu-gia-nha-rieng-o-ha-noi-giam-100261220160611869.htm",
-     "time": "21/12 06:23"
-    },
-    {
-     "title": "Những chính sách thay đổi thị trường bất động sản năm 2027",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/nhung-chinh-sach-thay-doi-thi-truong-bat-dong-san-nam-2027-5156083.html",
-     "time": "21/12 06:00"
-    },
-    {
-     "title": "9 ngân hàng 'ôm' hơn 4,5 triệu tỉ đồng bất động sản thế chấp",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/9-ngan-hang-om-hon-45-trieu-ti-dong-bat-dong-san-the-chap-100261220183733391.htm",
-     "time": "20/12 21:01"
-    },
-    {
-     "title": "Bất động sản 2027: Lãi suất cao tiếp tục thử thách sức mua",
-     "source": "CafeF",
-     "url": "https://cafef.vn/bat-dong-san-2027-lai-suat-cao-tiep-tuc-thu-thach-suc-mua-188261220154512981.chn",
-     "time": "20/12 17:44"
-    },
-    {
-     "title": "Gỡ điểm nghẽn thực thi, tạo động lực mới cho thị trường bất động sản",
-     "source": "CafeF",
-     "url": "https://cafef.vn/go-diem-nghen-thuc-thi-tao-dong-luc-moi-cho-thi-truong-bat-dong-san-188261220154348846.chn",
-     "time": "20/12 17:43"
-    },
-    {
-     "title": "Quy định mới về bán, cho thuê mua, cho thuê nhà ở xã hội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-188261220132456574.chn",
-     "time": "20/12 13:33"
-    },
-    {
-     "title": "Masterise Group kiến tạo hệ sinh thái bất động sản tại Global Gate Hà Nội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/masterise-group-kien-tao-he-sinh-thai-bat-dong-san-tai-global-gate-ha-noi-188261220125819637.chn",
-     "time": "20/12 13:30"
-    },
-    {
-     "title": "Cháy tầng hầm chung cư ở TPHCM, hàng trăm cư dân phải sơ tán",
-     "source": "CafeF",
-     "url": "https://cafef.vn/chay-tang-ham-chung-cu-o-tphcm-hang-tram-cu-dan-phai-so-tan-18826122011425856.chn",
-     "time": "20/12 12:32"
-    },
-    {
-     "title": "Hà Nội: Lửa cháy đỏ rực tại nhà xưởng trong Khu công nghiệp Bình Phú",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-lua-chay-do-ruc-tai-nha-xuong-trong-khu-cong-nghiep-binh-phu-18826122012012854.chn",
-     "time": "20/12 12:01"
-    },
-    {
-     "title": "Sau vụ cháy 7 căn nhà ở Cần Thơ, người dân được hỗ trợ ra sao?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/sau-vu-chay-7-can-nha-o-can-tho-nguoi-dan-duoc-ho-tro-ra-sao-188261220115148258.chn",
-     "time": "20/12 12:01"
-    }
-   ]
-  },
-  {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "15 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/ong-lon-nganh-xay-dung-viet-nam-chi-mat-16-ngay-duc-phien-dam-nang-750-tan-tren-tuyen-duong-sat-toc-do-cao-56-ty-usd-cua-ty-phu-pham-nhat-vuong-188261221104126323.chn",
    "articles": [
@@ -696,22 +584,98 @@
      "time": "20/12 16:55"
     },
     {
-     "title": "Cận cảnh nút giao gần 2.000 tỷ đồng trên Vành đai 3 TP.HCM sắp về đích",
-     "source": "CafeF",
-     "url": "https://cafef.vn/can-canh-nut-giao-gan-2000-ty-dong-tren-vanh-dai-3-tphcm-sap-ve-dich-188261220125112487.chn",
-     "time": "20/12 15:56"
-    },
-    {
      "title": "Khởi công cao tốc hơn 29.000 tỉ đồng, mở đường kết nối vùng Đông Bắc",
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/khoi-cong-cao-toc-hon-29000-ti-dong-mo-duong-ket-noi-vung-dong-bac-100261220124655441.htm",
      "time": "20/12 13:21"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "13 bài trong khung giờ, từ 3 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tien-188261219102529476.chn",
+   "articles": [
+    {
+     "title": "Doanh nghiệp trúng đấu giá 3.790 căn hộ tại Thủ Thiêm còn phải nộp bao nhiêu tiền?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tien-188261219102529476.chn",
+     "time": "21/12 11:24"
     },
     {
-     "title": "Khởi công tuyến đường bộ cao tốc gần 30.000 tỷ đồng Bắc Kạn - Cao Bằng",
+     "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua chung cư tiền tỷ, giá thuê không vì mục đích lợi nhuận",
      "source": "CafeF",
-     "url": "https://cafef.vn/khoi-cong-tuyen-duong-bo-cao-toc-gan-30000-ty-dong-bac-kan-cao-bang-188261220115404216.chn",
-     "time": "20/12 12:53"
+     "url": "https://cafef.vn/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-chung-cu-tien-ty-gia-thue-khong-vi-muc-dich-loi-nhuan-188261221111606036.chn",
+     "time": "21/12 11:15"
+    },
+    {
+     "title": "Nghịch lý thừa – thiếu nhìn từ góc độ giá bán trên thị trường nhà ở",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nghich-ly-thua-thieu-nhin-tu-goc-do-gia-ban-tren-thi-truong-nha-o-188261221100714193.chn",
+     "time": "21/12 10:53"
+    },
+    {
+     "title": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
+     "time": "21/12 09:02"
+    },
+    {
+     "title": "Thị trường chung cư đang bước vào giai đoạn mới",
+     "source": "CafeF",
+     "url": "https://cafef.vn/thi-truong-chung-cu-dang-buoc-vao-giai-doan-moi-188261221075017813.chn",
+     "time": "21/12 07:56"
+    },
+    {
+     "title": "Dòng tiền sẵn có trở thành lợi thế trên thị trường bất động sản",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-bat-dong-san-ha-nhiet-nhieu-co-hoi-cho-nguoi-co-tien-mat-188261221074553485.chn",
+     "time": "21/12 07:45"
+    },
+    {
+     "title": "Mua chung cư cũ giá 3,8 tỷ, nhận nhà mới thấm cảnh tiền sửa đội gấp đôi",
+     "source": "CafeF",
+     "url": "https://cafef.vn/mua-chung-cu-cu-gia-38-ty-nhan-nha-moi-tham-canh-tien-sua-doi-gap-doi-188261221065850545.chn",
+     "time": "21/12 06:58"
+    },
+    {
+     "title": "Tin tức sáng 21-12: TP.HCM tìm phương án xử lý 64 chung cư cũ; Giá nhà riêng ở Hà Nội giảm",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tin-tuc-sang-21-12-tphcm-tim-phuong-an-xu-ly-64-chung-cu-cu-gia-nha-rieng-o-ha-noi-giam-100261220160611869.htm",
+     "time": "21/12 06:23"
+    },
+    {
+     "title": "Những chính sách thay đổi thị trường bất động sản năm 2027",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/nhung-chinh-sach-thay-doi-thi-truong-bat-dong-san-nam-2027-5156083.html",
+     "time": "21/12 06:00"
+    },
+    {
+     "title": "9 ngân hàng 'ôm' hơn 4,5 triệu tỉ đồng bất động sản thế chấp",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/9-ngan-hang-om-hon-45-trieu-ti-dong-bat-dong-san-the-chap-100261220183733391.htm",
+     "time": "20/12 21:01"
+    },
+    {
+     "title": "Bất động sản 2027: Lãi suất cao tiếp tục thử thách sức mua",
+     "source": "CafeF",
+     "url": "https://cafef.vn/bat-dong-san-2027-lai-suat-cao-tiep-tuc-thu-thach-suc-mua-188261220154512981.chn",
+     "time": "20/12 17:44"
+    },
+    {
+     "title": "Gỡ điểm nghẽn thực thi, tạo động lực mới cho thị trường bất động sản",
+     "source": "CafeF",
+     "url": "https://cafef.vn/go-diem-nghen-thuc-thi-tao-dong-luc-moi-cho-thi-truong-bat-dong-san-188261220154348846.chn",
+     "time": "20/12 17:43"
+    },
+    {
+     "title": "Quy định mới về bán, cho thuê mua, cho thuê nhà ở xã hội",
+     "source": "CafeF",
+     "url": "https://cafef.vn/quy-dinh-moi-ve-ban-cho-thue-mua-cho-thue-nha-o-xa-hoi-188261220132456574.chn",
+     "time": "20/12 13:33"
     }
    ]
   },
@@ -884,14 +848,14 @@
    "2026-12-21T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 66,
+   "CafeF": 59,
    "Dân trí": 12,
    "Tuổi Trẻ": 11,
    "VietnamNet": 9,
-   "Vietstock": 8,
    "VnExpress": 8,
+   "Vietstock": 7,
    "Thanh Niên": 5,
-   "VnEconomy": 4
+   "VnEconomy": 5
   },
   "failed": []
  }
