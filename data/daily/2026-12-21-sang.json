@@ -3,10 +3,10 @@
  "label": "Sáng 21/12/2026 (thứ Hai)",
  "date": "2026-12-21",
  "session": "sang",
- "updatedAt": "2026-12-21T09:40:10+07:00",
+ "updatedAt": "2026-12-21T14:15:48+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 20 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 20/12 – 09:40 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 26 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 20/12 – 12:00 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -28,19 +28,55 @@
     "url": "https://cafef.vn/du-bao-lai-suat-huy-dong-niem-yet-va-lai-suat-ngan-hang-thuc-tra-nam-2027-188261220175915016.chn"
    },
    {
+    "title": "Lãi suất qua đêm giảm sâu về 1,5%, các ngân hàng vẫn phải trả lãi trên 8% để có vốn qua năm mới",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn"
+   },
+   {
     "title": "Lãi suất ngân hàng hôm nay 21/12/2026: Giảm mạnh kỳ hạn 6-36 tháng",
     "impact": "tieu-cuc",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-21-12-2026-giam-ky-han-6-36-thang-2586983.html"
-   },
-   {
-    "title": "Nâng cao chất lượng tín dụng từ xử lý và phòng ngừa nợ xấu",
-    "impact": "tieu-cuc",
-    "source": "CafeF",
-    "url": "https://cafef.vn/nang-cao-chat-luong-tin-dung-tu-xu-ly-va-phong-ngua-no-xau-18826122108112298.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Huy động nguồn điện giá cao tăng mạnh, chi phí mua điện của EVN tăng thêm 200 đồng/kWh",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/huy-dong-nguon-dien-gia-cao-tang-manh-chi-phi-mua-dien-cua-evn-tang-them-200-dong-kwh-100261221102813549.htm",
+    "time": "21/12 11:52"
+   },
+   {
+    "title": "Cảng Đoạn Xá được chấp thuận niêm yết gần 9 triệu cp thưởng, mở đường phương án huy động 200 tỷ",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
+    "time": "21/12 11:30"
+   },
+   {
+    "title": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
+    "time": "21/12 10:59"
+   },
+   {
+    "title": "Lãi suất qua đêm giảm sâu về 1,5%, các ngân hàng vẫn phải trả lãi trên 8% để có vốn qua năm mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn",
+    "time": "21/12 10:58"
+   },
+   {
+    "title": "Đầu tư gì năm 2027: Chọn cổ phiếu, gửi tiết kiệm hay chốt lời vàng?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
+    "time": "21/12 10:53"
+   },
+   {
+    "title": "Việt Nam huy động gần 1.500 người và hàng trăm máy móc làm tuyến đường rộng tới 120m kết nối Hà Nội với sân bay quốc tế mới gần 2.000ha, lớn nhất miền Bắc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/viet-nam-huy-dong-gan-1500-nguoi-va-hang-tram-may-moc-lam-tuyen-duong-rong-toi-120m-ket-noi-ha-noi-voi-san-bay-quoc-te-moi-gan-2000ha-lon-nhat-mien-bac-188261221100936499.chn",
+    "time": "21/12 10:10"
+   },
    {
     "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động",
     "source": "CafeF",
@@ -164,7 +200,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 30 bài về chứng khoán từ 5 nguồn (12:00 20/12 – 09:40 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 42 bài về chứng khoán từ 6 nguồn (12:00 20/12 – 12:00 21/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -186,19 +222,91 @@
     "url": "https://cafef.vn/viconship-chot-ngay-phat-hanh-them-gan-206-trieu-co-phieu-188261220135530127.chn"
    },
    {
+    "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+    "impact": "tich-cuc",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
+   },
+   {
     "title": "Khối ngoại bán ròng 40.000 tỷ đồng sau nâng hạng, Chủ tịch FiinGroup tiết lộ một dòng tiền đang âm thầm chảy vào chứng khoán",
     "impact": "tich-cuc",
     "source": "CafeF",
     "url": "https://cafef.vn/khoi-ngoai-ban-rong-40000-ty-dong-sau-nang-hang-chu-tich-fiingroup-tiet-lo-mot-dong-tien-dang-am-tham-chay-vao-chung-khoan-188261220234847561.chn"
-   },
-   {
-    "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
-    "impact": "tich-cuc",
-    "source": "VnEconomy",
-    "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm"
    }
   ],
   "articles": [
+   {
+    "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
+    "time": "21/12 12:02"
+   },
+   {
+    "title": "Nhịp đập Thị trường 21/12: Rung lắc quanh mốc 1,630 điểm",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2112-rung-lac-quanh-moc-1630-diem-1636-1525728.htm",
+    "time": "21/12 11:54"
+   },
+   {
+    "title": "Cảng Đoạn Xá được chấp thuận niêm yết gần 9 triệu cp thưởng, mở đường phương án huy động 200 tỷ",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/cang-doan-xa-duoc-chap-thuan-niem-yet-gan-9-trieu-cp-thuong-mo-duong-phuong-an-huy-dong-200-ty-830-1525737.htm",
+    "time": "21/12 11:30"
+   },
+   {
+    "title": "Nhà đầu tư chứng khoán phải kiên nhẫn đến bao giờ?",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/nha-dau-tu-chung-khoan-phai-kien-nhan-den-bao-gio-20261221111406328.htm",
+    "time": "21/12 11:25"
+   },
+   {
+    "title": "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vn-index-truoc-nguy-co-lap-ky-luc-buon-lieu-co-4-thang-giam-lien-tiep-lan-dau-sau-20-nam.htm",
+    "time": "21/12 11:01"
+   },
+   {
+    "title": "Một ngân hàng phải hoàn trả hơn 200 tỷ đồng cho 118 nhân viên sau khi phát hành cổ phiếu ESOP",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-ngan-hang-phai-hoan-tra-hon-200-ty-dong-cho-118-nhan-vien-sau-khi-phat-hanh-co-phieu-esop-188261221105926109.chn",
+    "time": "21/12 10:59"
+   },
+   {
+    "title": "Tập đoàn Khách sạn Đông Á không còn là cổ đông Chứng khoán SmartInvest",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tap-doan-khach-san-dong-a-khong-con-la-co-dong-chung-khoan-smartinvest-188261221103224349.chn",
+    "time": "21/12 10:59"
+   },
+   {
+    "title": "Đầu tư gì năm 2027: Chọn cổ phiếu, gửi tiết kiệm hay chốt lời vàng?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dau-tu-gi-nam-2027-chon-co-phieu-gui-tiet-kiem-hay-chot-loi-vang-188261221095617556.chn",
+    "time": "21/12 10:53"
+   },
+   {
+    "title": "Chứng khoán Việt Nam đứng trước phép thử chưa từng có trong 20 năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chung-khoan-viet-nam-dung-truoc-phep-thu-chua-tung-co-trong-20-nam-18826122110235631.chn",
+    "time": "21/12 10:24"
+   },
+   {
+    "title": "Ông Lê Quang Vinh lần đầu tiên đăng ký mua cổ phiếu Vietcombank kể từ khi lên làm Tổng Giám đốc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-le-quang-vinh-lan-dau-tien-dang-ky-mua-co-phieu-vietcombank-ke-tu-khi-len-lam-tong-giam-doc-188261221102318531.chn",
+    "time": "21/12 10:23"
+   },
+   {
+    "title": "Siêu dự án đường sắt 290.000 tỷ: Một doanh nghiệp trên sàn chứng khoán vừa cùng đối tác ký hợp đồng “khủng”, giá trị gấp 6 lần doanh thu 9 tháng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
+    "time": "21/12 10:20"
+   },
+   {
+    "title": "Tuần 21-25/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/tuan-21-25122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525571.htm",
+    "time": "21/12 10:00"
+   },
    {
     "title": "Lịch chốt quyền trả cổ tức trong tuần từ ngày 21/12-25/12, tỷ lệ cao nhất 60%",
     "source": "CafeF",
@@ -386,11 +494,29 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 3 nguồn.",
+   "heat": 5,
+   "reason": "17 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
+   "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tien-188261219102529476.chn",
    "articles": [
+    {
+     "title": "Doanh nghiệp trúng đấu giá 3.790 căn hộ tại Thủ Thiêm còn phải nộp bao nhiêu tiền?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/doanh-nghiep-trung-dau-gia-3790-can-ho-tai-thu-thiem-con-phai-nop-bao-nhieu-tien-188261219102529476.chn",
+     "time": "21/12 11:24"
+    },
+    {
+     "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua chung cư tiền tỷ, giá thuê không vì mục đích lợi nhuận",
+     "source": "CafeF",
+     "url": "https://cafef.vn/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-chung-cu-tien-ty-gia-thue-khong-vi-muc-dich-loi-nhuan-188261221111606036.chn",
+     "time": "21/12 11:15"
+    },
+    {
+     "title": "Nghịch lý thừa – thiếu nhìn từ góc độ giá bán trên thị trường nhà ở",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nghich-ly-thua-thieu-nhin-tu-goc-do-gia-ban-tren-thi-truong-nha-o-188261221100714193.chn",
+     "time": "21/12 10:53"
+    },
     {
      "title": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
      "source": "CafeF",
@@ -480,11 +606,41 @@
   {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "12 bài trong khung giờ, từ 4 nguồn.",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/de-xuat-lui-khai-thac-san-bay-long-thanh-sang-cuoi-2027-185261220205835039.htm",
+   "heat": 5,
+   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/ong-lon-nganh-xay-dung-viet-nam-chi-mat-16-ngay-duc-phien-dam-nang-750-tan-tren-tuyen-duong-sat-toc-do-cao-56-ty-usd-cua-ty-phu-pham-nhat-vuong-188261221104126323.chn",
    "articles": [
+    {
+     "title": "“Ông lớn” ngành xây dựng Việt Nam chỉ mất 16 ngày đúc phiến dầm nặng 750 tấn trên tuyến đường sắt tốc độ cao 5,6 tỷ USD của tỷ phú Phạm Nhật Vượng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ong-lon-nganh-xay-dung-viet-nam-chi-mat-16-ngay-duc-phien-dam-nang-750-tan-tren-tuyen-duong-sat-toc-do-cao-56-ty-usd-cua-ty-phu-pham-nhat-vuong-188261221104126323.chn",
+     "time": "21/12 10:55"
+    },
+    {
+     "title": "Hà Nội định hướng quy hoạch 18 tuyến đường sắt đi ngầm",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-dinh-huong-quy-hoach-18-tuyen-duong-sat-di-ngam-188261221101234305.chn",
+     "time": "21/12 10:25"
+    },
+    {
+     "title": "Siêu dự án đường sắt 290.000 tỷ: Một doanh nghiệp trên sàn chứng khoán vừa cùng đối tác ký hợp đồng “khủng”, giá trị gấp 6 lần doanh thu 9 tháng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sieu-du-an-duong-sat-290000-ty-mot-doanh-nghiep-tren-san-chung-khoan-vua-cung-doi-tac-ky-hop-dong-khung-gia-tri-gap-6-lan-doanh-thu-9-thang-188261221102027.chn",
+     "time": "21/12 10:20"
+    },
+    {
+     "title": "Việt Nam huy động gần 1.500 người và hàng trăm máy móc làm tuyến đường rộng tới 120m kết nối Hà Nội với sân bay quốc tế mới gần 2.000ha, lớn nhất miền Bắc",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-huy-dong-gan-1500-nguoi-va-hang-tram-may-moc-lam-tuyen-duong-rong-toi-120m-ket-noi-ha-noi-voi-san-bay-quoc-te-moi-gan-2000ha-lon-nhat-mien-bac-188261221100936499.chn",
+     "time": "21/12 10:10"
+    },
+    {
+     "title": "Vì sao giải ngân vốn đầu tư công ở Huế thấp hơn bình quân cả nước?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vi-sao-giai-ngan-von-dau-tu-cong-o-hue-thap-hon-binh-quan-ca-nuoc-18826122108565341.chn",
+     "time": "21/12 09:55"
+    },
     {
      "title": "Đề xuất lùi khai thác sân bay Long Thành sang cuối 2027",
      "source": "Thanh Niên",
@@ -563,10 +719,22 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 7 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/gia-vang-hom-nay-21-12-the-gioi-giam-vang-sjc-it-bien-dong-2586937.html",
+   "reason": "12 bài trong khung giờ, từ 7 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-bat-dong-co-nen-mua-vao-188261221103059303.chn",
    "articles": [
+    {
+     "title": "Giá vàng bất động, có nên mua vào?",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-bat-dong-co-nen-mua-vao-188261221103059303.chn",
+     "time": "21/12 10:41"
+    },
+    {
+     "title": "Giá vàng hôm nay 21/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Duy trì đà đi ngang",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-hom-nay-21-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-duy-tri-da-di-ngang-188261221103730994.chn",
+     "time": "21/12 10:37"
+    },
     {
      "title": "Giá vàng hôm nay 21/12: Thế giới tăng mạnh rồi hạ nhiệt, SJC chờ động lực mới",
      "source": "VietnamNet",
@@ -584,12 +752,6 @@
      "source": "VnEconomy",
      "url": "https://vneconomy.vn/gia-vang-tiep-tuc-duong-dau-ap-luc-giam-trong-nhung-ngay-cuoi-nam.htm",
      "time": "21/12 08:27"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 21/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-21-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-18826122022554557.chn",
-     "time": "21/12 08:11"
     },
     {
      "title": "Giá vàng hôm nay 21-12: Vàng thế giới nhích giá lên đầu tuần, SJC còn đứng im",
@@ -679,10 +841,22 @@
    "name": "Hàng không – logistics",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "3 bài trong khung giờ, từ 3 nguồn.",
-   "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/hang-bay-viet-tap-doan-lon-dung-sau-loi-the-ra-sao-20261219223611760.htm",
+   "reason": "5 bài trong khung giờ, từ 4 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/vietjet-mo-them-hai-duong-bay-quoc-te-tu-da-nang-ket-noi-osaka-va-jakarta-2587075.html",
    "articles": [
+    {
+     "title": "Vietjet mở thêm hai đường bay quốc tế từ Đà Nẵng, kết nối Osaka và Jakarta",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/vietjet-mo-them-hai-duong-bay-quoc-te-tu-da-nang-ket-noi-osaka-va-jakarta-2587075.html",
+     "time": "21/12 11:50"
+    },
+    {
+     "title": "Vietjet khai trương hai đường bay quốc tế mới, kết nối Đà Nẵng với Osaka và Jakarta",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/vietjet-khai-truong-hai-duong-bay-quoc-te-moi-ket-noi-da-nang-voi-osaka-va-jakarta-185261221110709052.htm",
+     "time": "21/12 10:51"
+    },
     {
      "title": "Hãng bay Việt: Tập đoàn lớn đứng sau, lợi thế ra sao?",
      "source": "Dân trí",
@@ -707,17 +881,17 @@
  "rss": {
   "window": [
    "2026-12-20T12:00:00+07:00",
-   "2026-12-21T09:40:10+07:00"
+   "2026-12-21T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 50,
-   "Dân trí": 11,
-   "Tuổi Trẻ": 10,
-   "VietnamNet": 8,
-   "Vietstock": 5,
-   "VnExpress": 5,
-   "Thanh Niên": 4,
-   "VnEconomy": 3
+   "CafeF": 66,
+   "Dân trí": 12,
+   "Tuổi Trẻ": 11,
+   "VietnamNet": 9,
+   "Vietstock": 8,
+   "VnExpress": 8,
+   "Thanh Niên": 5,
+   "VnEconomy": 4
   },
   "failed": []
  }
