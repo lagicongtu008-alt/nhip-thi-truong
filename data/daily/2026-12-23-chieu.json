@@ -3,10 +3,10 @@
  "label": "Chiều 23/12/2026 (thứ Tư)",
  "date": "2026-12-23",
  "session": "chieu",
- "updatedAt": "2026-12-23T00:12:39+07:00",
+ "updatedAt": "2026-12-23T00:58:06+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 23/12 – 00:12 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 23/12 – 00:58 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -26,7 +26,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 6 bài về chứng khoán từ 1 nguồn (00:00 23/12 – 00:12 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 7 bài về chứng khoán từ 1 nguồn (00:00 23/12 – 00:58 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -61,6 +61,12 @@
    }
   ],
   "articles": [
+   {
+    "title": "Ông Tô Hải tạm lỗ hơn 160 tỷ đồng sau 4 tháng \"bắt đáy\" 31 triệu cổ phiếu Vietcap",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ong-to-hai-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn",
+    "time": "23/12 00:15"
+   },
    {
     "title": "Không được cấp margin, khối ngoại bán ròng 19/20 phiên, một cổ phiếu ngân hàng vẫn tăng 154% trong chưa đầy một tháng",
     "source": "CafeF",
@@ -101,6 +107,22 @@
  },
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html",
+   "articles": [
+    {
+     "title": "Vì sao dòng tiền chưa 'bắt đáy' bất động sản?",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html",
+     "time": "23/12 00:00"
+    }
+   ]
+  },
   {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
@@ -150,13 +172,6 @@
    ]
   },
   {
-   "name": "Bất động sản",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
-  },
-  {
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 1,
@@ -167,10 +182,11 @@
  "rss": {
   "window": [
    "2026-12-23T00:00:00+07:00",
-   "2026-12-23T00:12:39+07:00"
+   "2026-12-23T00:58:06+07:00"
   ],
   "sources": {
-   "CafeF": 9
+   "CafeF": 10,
+   "VnExpress": 1
   },
   "failed": []
  }
