@@ -3,7 +3,7 @@
  "label": "Sáng 22/12/2026 (thứ Ba)",
  "date": "2026-12-22",
  "session": "sang",
- "updatedAt": "2026-12-22T14:32:39+07:00",
+ "updatedAt": "2026-12-22T17:30:56+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 34 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 21/12 – 12:00 22/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -296,9 +296,9 @@
     "time": "22/12 11:39"
    },
    {
-    "title": "Vingroup chiếm 1/4 VN-Index, quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
+    "title": "Quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
     "source": "CafeF",
-    "url": "https://cafef.vn/vingroup-chiem-1-4-vn-index-quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
+    "url": "https://cafef.vn/quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
     "time": "22/12 11:26"
    },
    {
@@ -621,7 +621,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 6 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/chuyen-dat-nong-nghiep-sang-dat-o-truong-hop-nao-duoc-tinh-30-chenh-lech-tien-su-dung-dat-188261217070318339.chn",
    "articles": [
@@ -716,34 +716,16 @@
      "time": "21/12 20:30"
     },
     {
-     "title": "Đấu giá cho thuê đất nông nghiệp công ích:",
-     "source": "CafeF",
-     "url": "https://cafef.vn/dau-gia-cho-thue-dat-nong-nghiep-cong-ich-188261221160456168.chn",
-     "time": "21/12 17:00"
+     "title": "Hiến kế phát triển TP.HCM: Dùng cơ chế đặc thù giải bài toán việc làm và nhà ở cho người dân",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-dung-co-che-dac-thu-giai-bai-toan-viec-lam-va-nha-o-cho-nguoi-dan-100261221135341453.htm",
+     "time": "21/12 14:34"
     },
     {
-     "title": "Có hơn 761 tỷ đồng nợ phải thu của các quỹ nhà ở Hà Nội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/co-hon-761-ty-dong-no-phai-thu-cua-cac-quy-nha-o-ha-noi-188261221162016109.chn",
-     "time": "21/12 16:30"
-    },
-    {
-     "title": "Lập quỹ nhà ở cho người chưa đủ tiền mua nhà",
-     "source": "CafeF",
-     "url": "https://cafef.vn/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-188261221152803006.chn",
-     "time": "21/12 16:10"
-    },
-    {
-     "title": "DAC Hà Nội được giao đất làm nhà ở xã hội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/dac-ha-noi-duoc-giao-dat-lam-nha-o-xa-hoi-188261221152302741.chn",
-     "time": "21/12 15:48"
-    },
-    {
-     "title": "Chung cư lúng túng với quy định mới về chỗ sạc xe điện",
-     "source": "CafeF",
-     "url": "https://cafef.vn/chung-cu-lung-tung-voi-quy-dinh-moi-ve-cho-sac-xe-dien-18826122115241163.chn",
-     "time": "21/12 15:44"
+     "title": "Chủ tịch VSDC: Cần chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/chu-tich-vsdc-can-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang.htm",
+     "time": "21/12 14:27"
     }
    ]
   },
@@ -751,7 +733,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "19 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/ha-noi-chuan-bi-mo-rong-thi-diem-vung-phat-thai-thap-trong-vanh-dai-1-188261222112008545.chn",
    "articles": [
@@ -828,18 +810,6 @@
      "time": "21/12 19:23"
     },
     {
-     "title": "Sân bay Cà Mau dự kiến khai thác trở lại từ ngày 24/12",
-     "source": "CafeF",
-     "url": "https://cafef.vn/san-bay-ca-mau-du-kien-khai-thac-tro-lai-tu-ngay-24-12-188261221181514517.chn",
-     "time": "21/12 18:30"
-    },
-    {
-     "title": "Khởi công cầu Đại lộ Minh Giang, gia tăng lợi thế kết nối cho The Sensia",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khoi-cong-cau-dai-lo-minh-giang-gia-tang-loi-the-ket-noi-cho-the-sensia-188261221170601159.chn",
-     "time": "21/12 17:30"
-    },
-    {
      "title": "CEO Unique Media Group: Quảng cáo đô thị dịch chuyển theo hành trình metro",
      "source": "VietnamNet",
      "url": "https://vietnamnet.vn/ceo-unique-media-group-quang-cao-do-thi-dich-chuyen-theo-hanh-trinh-metro-2587176.html",
@@ -875,7 +845,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "11 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "10 bài trong khung giờ, từ 6 nguồn.",
    "source": "VnEconomy",
    "url": "https://vneconomy.vn/gia-vang-quay-dau-lao-doc-sau-6-phien-troi-sut.htm",
    "articles": [
@@ -896,12 +866,6 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-giam-1-trieu-dongluong-sau-nhieu-ngay-di-ngang-20261222081356017.htm",
      "time": "22/12 10:13"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 22/12 đồng loạt giảm tại SJC, PNJ, DOJI, Phú Quý",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-22-12-dong-loat-giam-tai-sjc-pnj-doji-phu-quy-188261221231219605.chn",
-     "time": "22/12 09:07"
     },
     {
      "title": "Giá vàng hôm nay 22.12.2026: Vàng nhẫn PNJ xuống dưới 130 triệu đồng/lượng",
@@ -951,7 +915,7 @@
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 3,
-   "reason": "9 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "8 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/bsr-dat-giai-nhi-cuoc-thi-doi-moi-sang-tao-chuyen-doi-so-nganh-cong-thuong-nam-2026-188261222104319716.chn",
    "articles": [
@@ -990,12 +954,6 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/startup-ca-men-ve-tay-chu-moi-tiep-tuc-dem-dac-san-viet-ra-the-gioi-100261221134425367.htm",
      "time": "21/12 15:57"
-    },
-    {
-     "title": "Khởi công tổ hợp công nghệ AI gần 7.600 tỷ đồng tại Hòa Lạc",
-     "source": "CafeF",
-     "url": "https://cafef.vn/khoi-cong-to-hop-cong-nghe-ai-gan-7600-ty-dong-tai-hoa-lac-188261221150048441.chn",
-     "time": "21/12 15:46"
     },
     {
      "title": "Thế giới chạy đua về chip 1nm nhưng Việt Nam lại chọn chế tạo chip 32nm, chuyên gia nói gì?",
@@ -1070,7 +1028,7 @@
    "2026-12-22T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 80,
+   "CafeF": 70,
    "VnEconomy": 18,
    "Dân trí": 12,
    "VnExpress": 11,
