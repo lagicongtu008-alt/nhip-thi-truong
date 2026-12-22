@@ -3,12 +3,18 @@
  "label": "Chiều 23/12/2026 (thứ Tư)",
  "date": "2026-12-23",
  "session": "chieu",
- "updatedAt": "2026-12-23T00:58:06+07:00",
+ "updatedAt": "2026-12-23T02:59:54+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 23/12 – 00:58 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 23/12 – 02:59 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "So găng VPBank, Techcombank và MB: Ngân hàng nào đứng đầu nhiều chỉ tiêu nhất?",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/so-gang-vpbank-techcombank-va-mb-ngan-hang-nao-dung-dau-nhieu-chi-tieu-nhat-188261222223119029.chn"
+   },
    {
     "title": "Không được cấp margin, khối ngoại bán ròng 19/20 phiên, một cổ phiếu ngân hàng vẫn tăng 154% trong chưa đầy một tháng",
     "impact": "trung-tinh",
@@ -18,6 +24,12 @@
   ],
   "articles": [
    {
+    "title": "So găng VPBank, Techcombank và MB: Ngân hàng nào đứng đầu nhiều chỉ tiêu nhất?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/so-gang-vpbank-techcombank-va-mb-ngan-hang-nao-dung-dau-nhieu-chi-tieu-nhat-188261222223119029.chn",
+    "time": "23/12 01:30"
+   },
+   {
     "title": "Không được cấp margin, khối ngoại bán ròng 19/20 phiên, một cổ phiếu ngân hàng vẫn tăng 154% trong chưa đầy một tháng",
     "source": "CafeF",
     "url": "https://cafef.vn/khong-duoc-cap-margin-khoi-ngoai-ban-rong-19-20-phien-mot-co-phieu-ngan-hang-van-tang-154-trong-chua-day-mot-thang-188261222232759076.chn",
@@ -26,7 +38,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 7 bài về chứng khoán từ 1 nguồn (00:00 23/12 – 00:58 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 7 bài về chứng khoán từ 1 nguồn (00:00 23/12 – 02:59 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -182,10 +194,10 @@
  "rss": {
   "window": [
    "2026-12-23T00:00:00+07:00",
-   "2026-12-23T00:58:06+07:00"
+   "2026-12-23T02:59:54+07:00"
   ],
   "sources": {
-   "CafeF": 10,
+   "CafeF": 11,
    "VnExpress": 1
   },
   "failed": []
