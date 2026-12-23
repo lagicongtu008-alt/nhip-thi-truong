@@ -3,10 +3,10 @@
  "label": "Chiều 24/12/2026 (thứ Năm)",
  "date": "2026-12-24",
  "session": "chieu",
- "updatedAt": "2026-12-24T00:54:06+07:00",
+ "updatedAt": "2026-12-24T02:41:24+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 24/12 – 00:54 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 24/12 – 02:41 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -14,9 +14,21 @@
     "impact": "tich-cuc",
     "source": "CafeF",
     "url": "https://cafef.vn/mot-chi-nhanh-bidv-bao-lai-hon-2200-ty-cao-hon-ca-loi-nhuan-hop-nhat-cua-nhieu-ngan-hang-chu-tich-le-ngoc-lam-gui-hoa-chuc-mung-188261223214111459.chn"
+   },
+   {
+    "title": "Hơn 434 triệu cổ phiếu SHB sắp về tài khoản nhà đầu tư ngay trước thềm năm mới 2027",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hon-434-trieu-co-phieu-shb-sap-ve-tai-khoan-nha-dau-tu-ngay-truoc-them-nam-moi-2027-188261223225010661.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Hơn 434 triệu cổ phiếu SHB sắp về tài khoản nhà đầu tư ngay trước thềm năm mới 2027",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hon-434-trieu-co-phieu-shb-sap-ve-tai-khoan-nha-dau-tu-ngay-truoc-them-nam-moi-2027-188261223225010661.chn",
+    "time": "24/12 01:48"
+   },
    {
     "title": "Một chi nhánh BIDV báo lãi hơn 2.200 tỷ, cao hơn cả lợi nhuận hợp nhất của nhiều ngân hàng: Chủ tịch Lê Ngọc Lâm gửi hoa chúc mừng",
     "source": "CafeF",
@@ -26,7 +38,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 24/12 – 00:54 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 24/12 – 02:41 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -52,9 +64,21 @@
     "impact": "tieu-cuc",
     "source": "CafeF",
     "url": "https://cafef.vn/con-trai-mot-dai-gia-bat-dong-san-tam-lo-80-ty-sau-cu-bat-day-co-phieu-188261223225035258.chn"
+   },
+   {
+    "title": "Hơn 434 triệu cổ phiếu SHB sắp về tài khoản nhà đầu tư ngay trước thềm năm mới 2027",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hon-434-trieu-co-phieu-shb-sap-ve-tai-khoan-nha-dau-tu-ngay-truoc-them-nam-moi-2027-188261223225010661.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Hơn 434 triệu cổ phiếu SHB sắp về tài khoản nhà đầu tư ngay trước thềm năm mới 2027",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hon-434-trieu-co-phieu-shb-sap-ve-tai-khoan-nha-dau-tu-ngay-truoc-them-nam-moi-2027-188261223225010661.chn",
+    "time": "24/12 01:48"
+   },
    {
     "title": "Con trai một đại gia bất động sản tạm lỗ 80 tỷ sau cú bắt đáy cổ phiếu",
     "source": "CafeF",
@@ -131,10 +155,10 @@
  "rss": {
   "window": [
    "2026-12-24T00:00:00+07:00",
-   "2026-12-24T00:54:06+07:00"
+   "2026-12-24T02:41:24+07:00"
   ],
   "sources": {
-   "CafeF": 5
+   "CafeF": 6
   },
   "failed": []
  }
