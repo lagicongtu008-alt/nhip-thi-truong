@@ -3,10 +3,10 @@
  "label": "Sáng 23/12/2026 (thứ Tư)",
  "date": "2026-12-23",
  "session": "sang",
- "updatedAt": "2026-12-23T14:14:36+07:00",
+ "updatedAt": "2026-12-23T17:30:10+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 31 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 22/12 – 12:00 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 29 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 22/12 – 12:00 23/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -41,12 +41,6 @@
    }
   ],
   "articles": [
-   {
-    "title": "Tổng huy động vốn trên địa bàn TP. Hồ Chí Minh đạt hơn 6,1 triệu tỉ đồng",
-    "source": "VnEconomy",
-    "url": "https://vneconomy.vn/tong-huy-dong-von-tren-dia-ban-tp-ho-chi-minh-dat-hon-61-trieu-ti-dong.htm",
-    "time": "23/12 11:58"
-   },
    {
     "title": "Ba chương trình tín dụng ưu đãi lớn đang được triển khai ra sao?",
     "source": "VnEconomy",
@@ -156,7 +150,7 @@
     "time": "23/12 01:30"
    },
    {
-    "title": "Không được cấp margin, khối ngoại bán ròng 19/20 phiên, một cổ phiếu ngân hàng vẫn tăng 154% trong chưa đầy một tháng",
+    "title": "Một cổ phiếu ngân hàng tăng 154% trong chưa đầy một tháng",
     "source": "CafeF",
     "url": "https://cafef.vn/khong-duoc-cap-margin-khoi-ngoai-ban-rong-19-20-phien-mot-co-phieu-ngan-hang-van-tang-154-trong-chua-day-mot-thang-188261222232759076.chn",
     "time": "23/12 00:07"
@@ -220,12 +214,6 @@
     "source": "CafeF",
     "url": "https://cafef.vn/muon-giam-tai-cho-ngan-hang-phai-nang-chuan-thi-truong-von-188261222133923628.chn",
     "time": "22/12 13:39"
-   },
-   {
-    "title": "Cuối năm, gửi tiết kiệm ở ngân hàng nào để có lãi cao nhất?",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/cuoi-nam-gui-tiet-kiem-o-ngan-hang-nao-de-co-lai-cao-nhat-20261222111846459.htm",
-    "time": "22/12 12:02"
    }
   ]
  },
@@ -398,7 +386,7 @@
     "time": "23/12 00:15"
    },
    {
-    "title": "Không được cấp margin, khối ngoại bán ròng 19/20 phiên, một cổ phiếu ngân hàng vẫn tăng 154% trong chưa đầy một tháng",
+    "title": "Một cổ phiếu ngân hàng tăng 154% trong chưa đầy một tháng",
     "source": "CafeF",
     "url": "https://cafef.vn/khong-duoc-cap-margin-khoi-ngoai-ban-rong-19-20-phien-mot-co-phieu-ngan-hang-van-tang-154-trong-chua-day-mot-thang-188261222232759076.chn",
     "time": "23/12 00:07"
@@ -633,7 +621,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 4 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/lui-tang-phi-cao-toc-nguoi-dan-tiet-kiem-chi-phi-nha-xe-bot-ap-luc-dip-tet-100261223083338861.htm",
    "articles": [
@@ -710,12 +698,6 @@
      "time": "22/12 19:47"
     },
     {
-     "title": "Vừa được chấp thuận đầu tư siêu dự án hơn 1 tỷ USD tại Huế, Sunshine Group tiếp tục khởi công tổ hợp nghỉ dưỡng đậm chất Santorini tại Mũi Né",
-     "source": "CafeF",
-     "url": "https://cafef.vn/vua-duoc-chap-thuan-dau-tu-sieu-du-an-hon-1-ty-usd-tai-hue-sunshine-group-tiep-tuc-khoi-cong-to-hop-nghi-duong-dam-chat-santorini-tai-mui-ne-188261222194536804.chn",
-     "time": "22/12 19:45"
-    },
-    {
      "title": "Đường dẫn cao tốc vừa thu phí hơn 2 tháng đã chi chít ổ gà",
      "source": "CafeF",
      "url": "https://cafef.vn/duong-dan-cao-toc-vua-thu-phi-hon-2-thang-da-chi-chit-o-ga-188261222141159594.chn",
@@ -751,7 +733,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "13 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-vua-gom-lai-10-trieu-co-phieu-sau-quang-lien-tuc-bi-ban-giai-chap-188261223110844579.chn",
    "articles": [
@@ -798,12 +780,6 @@
      "time": "22/12 17:30"
     },
     {
-     "title": "Hai yếu tố cần ưu tiên tháo gỡ, khơi thông thị trường bất động sản",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hai-yeu-to-can-uu-tien-thao-go-khoi-thong-thi-truong-bat-dong-san-188261222163122215.chn",
-     "time": "22/12 17:01"
-    },
-    {
      "title": "Quy định về bảng giá đất, hệ số điều chỉnh giá đất",
      "source": "CafeF",
      "url": "https://cafef.vn/quy-dinh-ve-bang-gia-dat-he-so-dieu-chinh-gia-dat-18826122215231485.chn",
@@ -845,7 +821,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "12 bài trong khung giờ, từ 6 nguồn.",
    "source": "VnEconomy",
    "url": "https://vneconomy.vn/gia-mua-ban-vang-mieng-sjc-o-vung-thap-nhat-mot-thang.htm",
    "articles": [
@@ -866,12 +842,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/gia-vang-hom-nay-23-12-pnj-van-mua-vang-nhan-thap-nhat-thi-truong-188261223093745067.chn",
      "time": "23/12 09:38"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn sáng 23/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Phú Quý và Bảo Tín Mạnh Hải",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-sang-23-12-tai-sjc-pnj-doji-bao-tin-minh-chau-phu-quy-va-bao-tin-manh-hai-188261223073944884.chn",
-     "time": "23/12 09:15"
     },
     {
      "title": "Giá vàng năm 2027: Chờ tín hiệu đảo chiều, kỳ vọng cú tăng nghìn USD",
@@ -932,8 +902,8 @@
   {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 5 nguồn.",
+   "heat": 3,
+   "reason": "9 bài trong khung giờ, từ 5 nguồn.",
    "source": "Dân trí",
    "url": "https://dantri.com.vn/kinh-doanh/tpbank-duoc-vinh-danh-ngan-hang-noi-bat-trong-quan-tri-cong-nghe-va-chuyen-doi-so-20261219110221912.htm",
    "articles": [
@@ -954,12 +924,6 @@
      "source": "VnEconomy",
      "url": "https://vneconomy.vn/chung-khoan-my-mat-diem-vi-co-phieu-chip-lai-bi-xa-gia-dau-leo-thang-manh.htm",
      "time": "23/12 08:27"
-    },
-    {
-     "title": "Ít người biết cây cầu hơn 13.600 tỷ đồng tại Hà Nội được xây bằng công nghệ hiện đại: Hàng loạt cọc thép khổng lồ cắm sâu 38m dưới lòng sông, dựng 5 trụ tháp cao tương đương toà nhà 37 tầng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/it-nguoi-biet-cay-cau-hon-13600-ty-dong-tai-ha-noi-duoc-xay-bang-cong-nghe-hien-dai-hang-loat-coc-thep-khong-lo-cam-sau-38m-duoi-long-song-dung-5-tru-thap-cao-tuong-duong-toa-nha-37-tang-188261222223727222.chn",
-     "time": "23/12 00:02"
     },
     {
      "title": "Tân Hiệp Phát đầu tư công nghệ, nâng chuẩn chất lượng đồ uống",
@@ -1070,10 +1034,10 @@
    "2026-12-23T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 77,
-   "VnEconomy": 18,
-   "Dân trí": 15,
+   "CafeF": 73,
+   "VnEconomy": 17,
    "Tuổi Trẻ": 15,
+   "Dân trí": 14,
    "VietnamNet": 12,
    "Thanh Niên": 10,
    "VnExpress": 8,
