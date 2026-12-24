@@ -3,10 +3,10 @@
  "label": "Sáng 24/12/2026 (thứ Năm)",
  "date": "2026-12-24",
  "session": "sang",
- "updatedAt": "2026-12-24T14:26:06+07:00",
+ "updatedAt": "2026-12-24T17:42:55+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 43 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 23/12 – 12:00 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 38 bài về ngân hàng – tiền tệ từ 8 nguồn (12:00 23/12 – 12:00 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -54,12 +54,6 @@
     "time": "24/12 10:41"
    },
    {
-    "title": "Ngân hàng số Timo gián đoạn dịch vụ giữa cao điểm thanh toán cuối năm",
-    "source": "VietnamNet",
-    "url": "https://vietnamnet.vn/ngan-hang-so-timo-gian-doan-dich-vu-giua-cao-diem-thanh-toan-cuoi-nam-2588119.html",
-    "time": "24/12 10:39"
-   },
-   {
     "title": "Lãi suất ngân hàng hôm nay 24/12: Giảm 0,5 điểm %, cao nhất còn 5,1%/năm",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-24-12-giam-tu-ky-han-6-thang-2588077.html",
@@ -88,12 +82,6 @@
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm",
     "time": "24/12 09:02"
-   },
-   {
-    "title": "Đường sắt đô thị: Huy động nguồn lực cho giai đoạn đầu tư lớn",
-    "source": "CafeF",
-    "url": "https://cafef.vn/duong-sat-do-thi-huy-dong-nguon-luc-cho-giai-doan-dau-tu-lon-188261224083742809.chn",
-    "time": "24/12 08:37"
    },
    {
     "title": "UBND TP. Hà Nội trao Bằng khen cho SHB và lãnh đạo Ngân hàng",
@@ -204,12 +192,6 @@
     "time": "23/12 16:12"
    },
    {
-    "title": "Bớt phun thuốc, giảm giống gieo sạ, nông dân Đồng Tháp tiết kiệm 20-30% chi phí",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/bot-phun-thuoc-giam-giong-gieo-sa-nong-dan-dong-thap-tiet-kiem-20-30-chi-phi-100261223084600707.htm",
-    "time": "23/12 16:09"
-   },
-   {
     "title": "Phiên 23/12: Khối ngoại lại bán ròng, \"xả\" 200 tỷ đồng tại hai mã ngân hàng",
     "source": "CafeF",
     "url": "https://cafef.vn/phien-23-12-khoi-ngoai-lai-ban-rong-xa-200-ty-dong-tai-hai-ma-ngan-hang-188261223153648305.chn",
@@ -252,12 +234,6 @@
     "time": "23/12 13:54"
    },
    {
-    "title": "Tín dụng đạt gần 21,5 triệu tỉ đồng, Ngân hàng Nhà nước định hướng điều hành năm 2027",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/tin-dung-dat-gan-215-trieu-ti-dong-ngan-hang-nha-nuoc-dinh-huong-dieu-hanh-nam-2027-100261223131411502.htm",
-    "time": "23/12 13:49"
-   },
-   {
     "title": "Dư nợ tín dụng đến 21/12 khoảng 21,49 triệu tỷ đồng, tăng 15,5%",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/du-no-tin-dung-den-21-12-khoang-21-49-trieu-ty-dong-tang-15-5-2587745.html",
@@ -268,12 +244,6 @@
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/5-thach-thuc-doi-voi-cac-ngan-hang-trung-uong-lon-trong-nam-2027.htm",
     "time": "23/12 13:42"
-   },
-   {
-    "title": "Người có nhiều tài khoản ngân hàng, nghi ngờ lừa đảo sẽ được mời đến đối chiếu thông tin",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/nguoi-co-nhieu-tai-khoan-ngan-hang-se-duoc-moi-den-doi-chieu-thong-tin-xac-minh-dong-tien-10026122312503424.htm",
-    "time": "23/12 13:39"
    },
    {
     "title": "Tăng trưởng huy động toàn hệ thống ngân hàng cao hiếm thấy",
@@ -302,7 +272,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 60 bài về chứng khoán từ 6 nguồn (12:00 23/12 – 12:00 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 59 bài về chứng khoán từ 6 nguồn (12:00 23/12 – 12:00 24/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -324,16 +294,16 @@
     "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm"
    },
    {
-    "title": "VN-Index về vùng thấp nhất gần 9 tháng, HNX-Index 'chia tay' trong sắc xanh",
-    "impact": "trung-tinh",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-ve-vung-thap-nhat-gan-9-thang-hnx-index-chia-tay-trong-sac-xanh-100261223153617069.htm"
-   },
-   {
     "title": "Chứng khoán Mỹ lấy lại đà tăng nhờ cổ phiếu Nvidia, giá dầu giảm mạnh sau tin về Iran",
     "impact": "tich-cuc",
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm"
+   },
+   {
+    "title": "Một cổ phiếu bất ngờ ghi nhận thanh khoản gấp 400 lần chỉ sau một ngày",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-co-phieu-bat-ngo-ghi-nhan-thanh-khoan-gap-400-lan-chi-sau-mot-ngay-188261223224915354.chn"
    }
   ],
   "articles": [
@@ -656,12 +626,6 @@
     "time": "23/12 16:12"
    },
    {
-    "title": "VN-Index về vùng thấp nhất gần 9 tháng, HNX-Index 'chia tay' trong sắc xanh",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-ve-vung-thap-nhat-gan-9-thang-hnx-index-chia-tay-trong-sac-xanh-100261223153617069.htm",
-    "time": "23/12 16:08"
-   },
-   {
     "title": "Phiên 23/12: Khối ngoại lại bán ròng, \"xả\" 200 tỷ đồng tại hai mã ngân hàng",
     "source": "CafeF",
     "url": "https://cafef.vn/phien-23-12-khoi-ngoai-lai-ban-rong-xa-200-ty-dong-tai-hai-ma-ngan-hang-188261223153648305.chn",
@@ -705,7 +669,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "20 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/ca-mau-don-chuyen-bay-dau-tien-sau-khi-nang-cap-san-bay-hon-2399-ti-dong-185261224105641019.htm",
    "articles": [
@@ -764,12 +728,6 @@
      "time": "24/12 08:42"
     },
     {
-     "title": "Đường sắt đô thị: Huy động nguồn lực cho giai đoạn đầu tư lớn",
-     "source": "CafeF",
-     "url": "https://cafef.vn/duong-sat-do-thi-huy-dong-nguon-luc-cho-giai-doan-dau-tu-lon-188261224083742809.chn",
-     "time": "24/12 08:37"
-    },
-    {
      "title": "Đường Vành đai 1 tăng tốc về đích đúng hẹn cuối năm 2026",
      "source": "CafeF",
      "url": "https://cafef.vn/duong-vanh-dai-1-tang-toc-ve-dich-dung-hen-cuoi-nam-2026-188261224075620537.chn",
@@ -786,12 +744,6 @@
      "source": "VietnamNet",
      "url": "https://vietnamnet.vn/quang-cao-metro-va-loi-the-tiep-can-nguoi-tieu-dung-tren-hanh-trinh-moi-ngay-2587533.html",
      "time": "24/12 08:00"
-    },
-    {
-     "title": "Cao tốc Hữu Nghị - Chi Lăng dự kiến thông xe một phần đầu năm 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cao-toc-huu-nghi-chi-lang-du-kien-thong-xe-mot-phan-dau-nam-2027-188261224070549004.chn",
-     "time": "24/12 07:05"
     },
     {
      "title": "Những điểm nhấn của hội thảo quản trị hạ tầng chiến lược trong kỷ nguyên AI",
@@ -828,6 +780,18 @@
      "source": "CafeF",
      "url": "https://cafef.vn/lui-thoi-diem-tang-gia-dich-vu-su-dung-duong-bo-tai-5-tuyen-cao-toc-bot-188261223150745445.chn",
      "time": "23/12 16:30"
+    },
+    {
+     "title": "Siêu sân bay lớn nhất Việt Nam đón tin vui mới",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sieu-san-bay-lon-nhat-viet-nam-don-tin-vui-moi-188261223142542416.chn",
+     "time": "23/12 15:43"
+    },
+    {
+     "title": "Khởi công dự án Rita Võ Plaza hơn 3.000 tỷ đồng",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/khoi-cong-du-an-rita-vo-plaza-hon-3-000-ty-dong-5159336.html",
+     "time": "23/12 15:00"
     }
    ]
   },
@@ -835,7 +799,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "13 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/gia-vang-bat-tang-185261218082748831.htm",
    "articles": [
@@ -850,12 +814,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/gia-vang-the-gioi-bat-tang-sjc-van-dung-im-188261224110117989.chn",
      "time": "24/12 11:04"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn sáng ngày 24/12",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-ngay-24-12-188261224001806745.chn",
-     "time": "24/12 09:54"
     },
     {
      "title": "Giá vàng hôm nay 24/12: Đi ngang ở mốc đáy 3 tuần",
@@ -926,10 +884,92 @@
    ]
   },
   {
+   "name": "Hàng không – logistics",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "12 bài trong khung giờ, từ 5 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/bamboo-airways-tim-duong-bay-lai-bang-viec-xin-xoa-no-ngan-ti-10026122411135009.htm",
+   "articles": [
+    {
+     "title": "Bamboo Airways tìm đường bay lại bằng việc xin xóa nợ ngàn tỉ",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/bamboo-airways-tim-duong-bay-lai-bang-viec-xin-xoa-no-ngan-ti-10026122411135009.htm",
+     "time": "24/12 11:30"
+    },
+    {
+     "title": "Lý do tuyến tàu container Cần Thơ - Trung Quốc 4 tháng chỉ có 2 chuyến",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ly-do-tuyen-tau-container-can-tho-trung-quoc-4-thang-chi-co-2-chuyen-188261224071326471.chn",
+     "time": "24/12 07:31"
+    },
+    {
+     "title": "Vừa khai thác, tuyến tàu container quốc tế đầu tiên ở Cần Thơ đã gặp khó",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vua-khai-thac-tuyen-tau-container-quoc-te-dau-tien-o-can-tho-da-gap-kho-20261223185729719.htm",
+     "time": "23/12 19:37"
+    },
+    {
+     "title": "ACV và SOVICO hợp tác phát triển hệ sinh thái kinh tế hàng không",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/acv-va-sovico-hop-tac-phat-trien-he-sinh-thai-kinh-te-hang-khong-100261223183339133.htm",
+     "time": "23/12 19:00"
+    },
+    {
+     "title": "Hàng hóa miền Tây có cơ hội giảm từ 18-30% chi phí logistics khi xuất sang Trung Quốc",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/hang-hoa-mien-tay-co-co-hoi-giam-tu-18-30-chi-phi-logistics-khi-xuat-sang-trung-quoc-100261223162524735.htm",
+     "time": "23/12 17:32"
+    },
+    {
+     "title": "Việt Nam và UAE trao đổi kinh nghiệm, phát triển Cảng hàng không quốc tế Gia Bình",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/viet-nam-va-uae-trao-doi-kinh-nghiem-phat-trien-cang-hang-khong-quoc-te-gia-binh-185261223154247832.htm",
+     "time": "23/12 15:34"
+    },
+    {
+     "title": "ACV và SOVICO hợp tác kiến tạo hệ sinh thái kinh tế hàng không Việt Nam",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/acv-va-sovico-hop-tac-kien-tao-he-sinh-thai-kinh-te-hang-khong-viet-nam-185261223151009146.htm",
+     "time": "23/12 14:59"
+    },
+    {
+     "title": "ACV hợp tác SOVICO, góp phần kiến tạo hệ sinh thái kinh tế hàng không Việt Nam",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/acv-hop-tac-sovico-gop-phan-kien-tao-he-sinh-thai-kinh-te-hang-khong-viet-nam-20261223144702541.htm",
+     "time": "23/12 14:50"
+    },
+    {
+     "title": "Việt Nam và UAE trao đổi kinh nghiệm hàng không, khảo sát dự án Gia Bình",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/viet-nam-va-uae-trao-doi-kinh-nghiem-hang-khong-khao-sat-du-an-gia-binh-2587836.html",
+     "time": "23/12 14:30"
+    },
+    {
+     "title": "Hai giấy phép hàng không quan trọng của Bamboo Airways sắp đến hạn",
+     "source": "CafeF",
+     "url": "https://cafef.vn/hai-giay-phep-hang-khong-quan-trong-cua-bamboo-airways-sap-den-han-18826122313401019.chn",
+     "time": "23/12 13:40"
+    },
+    {
+     "title": "Interlink khẳng định vị thế doanh nghiệp kiến tạo giá trị bền vững ngành Logistics",
+     "source": "CafeF",
+     "url": "https://cafef.vn/interlink-khang-dinh-vi-the-doanh-nghiep-kien-tao-gia-tri-ben-vung-nganh-logistics-188261223104205547.chn",
+     "time": "23/12 13:30"
+    },
+    {
+     "title": "Hộ kinh doanh bán hàng không rõ nguồn gốc có thể bị phạt tới 100 triệu đồng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/ho-kinh-doanh-ban-hang-khong-ro-nguon-goc-co-the-bi-phat-toi-100-trieu-dong-20261223114437599.htm",
+     "time": "23/12 12:29"
+    }
+   ]
+  },
+  {
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "11 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/doanh-nghiep-muon-lam-du-an-nha-o-xa-hoi-hon-38000-ty-o-tphcm-188261224105821055.chn",
    "articles": [
@@ -950,18 +990,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/tung-bi-hoai-nghi-khi-xay-can-ho-tai-binh-duong-nam-2018-nguyen-giang-vien-dai-hoc-bach-khoa-nay-da-ban-hon-20000-can-moi-nam-tung-them-5000-6000-can-ra-thi-truong-188261224104415948.chn",
      "time": "24/12 10:51"
-    },
-    {
-     "title": "Hơn 700 dự án được gỡ vướng, nguồn cung nhà ở sẽ tăng từ 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hon-700-du-an-duoc-go-vuong-nguon-cung-nha-o-se-tang-tu-2027-188261224070947923.chn",
-     "time": "24/12 07:22"
-    },
-    {
-     "title": "Bán được nhà, môi giới bất động sản lại thành chủ nợ bất đắc dĩ",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ban-duoc-nha-moi-gioi-bat-dong-san-lai-thanh-chu-no-bat-dac-di-188261224070858456.chn",
-     "time": "24/12 07:08"
     },
     {
      "title": "Nhà ở vừa túi tiền có 'cứu' thanh khoản bất động sản?",
@@ -1014,98 +1042,10 @@
    ]
   },
   {
-   "name": "Hàng không – logistics",
-   "status": "soi-noi",
-   "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 5 nguồn.",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/bamboo-airways-tim-duong-bay-lai-bang-viec-xin-xoa-no-ngan-ti-10026122411135009.htm",
-   "articles": [
-    {
-     "title": "Bamboo Airways tìm đường bay lại bằng việc xin xóa nợ ngàn tỉ",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/bamboo-airways-tim-duong-bay-lai-bang-viec-xin-xoa-no-ngan-ti-10026122411135009.htm",
-     "time": "24/12 11:30"
-    },
-    {
-     "title": "Lý do tuyến tàu container Cần Thơ - Trung Quốc 4 tháng chỉ có 2 chuyến",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ly-do-tuyen-tau-container-can-tho-trung-quoc-4-thang-chi-co-2-chuyen-188261224071326471.chn",
-     "time": "24/12 07:31"
-    },
-    {
-     "title": "Vừa khai thác, tuyến tàu container quốc tế đầu tiên ở Cần Thơ đã gặp khó",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/vua-khai-thac-tuyen-tau-container-quoc-te-dau-tien-o-can-tho-da-gap-kho-20261223185729719.htm",
-     "time": "23/12 19:37"
-    },
-    {
-     "title": "ACV và SOVICO hợp tác phát triển hệ sinh thái kinh tế hàng không",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/acv-va-sovico-hop-tac-phat-trien-he-sinh-thai-kinh-te-hang-khong-100261223183339133.htm",
-     "time": "23/12 19:00"
-    },
-    {
-     "title": "Hàng hóa miền Tây có cơ hội giảm từ 18-30% chi phí logistics khi xuất sang Trung Quốc",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/hang-hoa-mien-tay-co-co-hoi-giam-tu-18-30-chi-phi-logistics-khi-xuat-sang-trung-quoc-100261223162524735.htm",
-     "time": "23/12 17:32"
-    },
-    {
-     "title": "Việt Nam và UAE trao đổi kinh nghiệm, phát triển Cảng hàng không quốc tế Gia Bình",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/viet-nam-va-uae-trao-doi-kinh-nghiem-phat-trien-cang-hang-khong-quoc-te-gia-binh-185261223154247832.htm",
-     "time": "23/12 15:34"
-    },
-    {
-     "title": "Việt Nam – UAE tăng cường trao đổi kinh nghiệm hàng không, gắn với phát triển sân bay Gia Bình",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/viet-nam-uae-tang-cuong-trao-doi-kinh-nghiem-hang-khong-gan-voi-phat-trien-san-bay-gia-binh-100261223144146279.htm",
-     "time": "23/12 15:00"
-    },
-    {
-     "title": "ACV và SOVICO hợp tác kiến tạo hệ sinh thái kinh tế hàng không Việt Nam",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/acv-va-sovico-hop-tac-kien-tao-he-sinh-thai-kinh-te-hang-khong-viet-nam-185261223151009146.htm",
-     "time": "23/12 14:59"
-    },
-    {
-     "title": "ACV hợp tác SOVICO, góp phần kiến tạo hệ sinh thái kinh tế hàng không Việt Nam",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/acv-hop-tac-sovico-gop-phan-kien-tao-he-sinh-thai-kinh-te-hang-khong-viet-nam-20261223144702541.htm",
-     "time": "23/12 14:50"
-    },
-    {
-     "title": "Việt Nam và UAE trao đổi kinh nghiệm hàng không, khảo sát dự án Gia Bình",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/viet-nam-va-uae-trao-doi-kinh-nghiem-hang-khong-khao-sat-du-an-gia-binh-2587836.html",
-     "time": "23/12 14:30"
-    },
-    {
-     "title": "Hai giấy phép hàng không quan trọng của Bamboo Airways sắp đến hạn",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hai-giay-phep-hang-khong-quan-trong-cua-bamboo-airways-sap-den-han-18826122313401019.chn",
-     "time": "23/12 13:40"
-    },
-    {
-     "title": "Interlink khẳng định vị thế doanh nghiệp kiến tạo giá trị bền vững ngành Logistics",
-     "source": "CafeF",
-     "url": "https://cafef.vn/interlink-khang-dinh-vi-the-doanh-nghiep-kien-tao-gia-tri-ben-vung-nganh-logistics-188261223104205547.chn",
-     "time": "23/12 13:30"
-    },
-    {
-     "title": "Hộ kinh doanh bán hàng không rõ nguồn gốc có thể bị phạt tới 100 triệu đồng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/ho-kinh-doanh-ban-hang-khong-ro-nguon-goc-co-the-bi-phat-toi-100-trieu-dong-20261223114437599.htm",
-     "time": "23/12 12:29"
-    }
-   ]
-  },
-  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 7 nguồn.",
+   "heat": 3,
+   "reason": "9 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/de-xuat-thu-thue-gia-tri-gia-tang-tu-2027-xang-co-the-tang-gan-2000-dong-lit-185261223165117905.htm",
    "articles": [
@@ -1162,12 +1102,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
      "time": "23/12 14:10"
-    },
-    {
-     "title": "Trước ngày điều chỉnh giá, giá xăng dầu tại Petrolimex, PV Oil, Saigon Petro ra sao?",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/truoc-ngay-dieu-chinh-gia-gia-xang-dau-tai-petrolimex-pv-oil-saigon-petro-ra-sao-100261223121011942.htm",
-     "time": "23/12 13:55"
     }
    ]
   }
@@ -1178,12 +1112,12 @@
    "2026-12-24T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 73,
+   "CafeF": 67,
    "Dân trí": 19,
-   "Tuổi Trẻ": 18,
    "VnEconomy": 17,
    "Thanh Niên": 14,
-   "VietnamNet": 14,
+   "VietnamNet": 13,
+   "Tuổi Trẻ": 12,
    "Vietstock": 10,
    "VnExpress": 9
   },
