@@ -3,7 +3,7 @@
  "label": "Sáng 25/12/2026 (thứ Sáu)",
  "date": "2026-12-25",
  "session": "sang",
- "updatedAt": "2026-12-25T14:39:41+07:00",
+ "updatedAt": "2026-12-25T17:50:51+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 42 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 24/12 – 12:00 25/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -296,7 +296,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 49 bài về chứng khoán từ 7 nguồn (12:00 24/12 – 12:00 25/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 46 bài về chứng khoán từ 7 nguồn (12:00 24/12 – 12:00 25/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -512,12 +512,6 @@
     "time": "24/12 16:18"
    },
    {
-    "title": "VN-Index 'đỏ lửa' phiên Giáng sinh, lùi về vùng thấp nhất hơn 16 tháng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm",
-    "time": "24/12 16:05"
-   },
-   {
     "title": "Chứng khoán giảm 34 điểm xuống thấp nhất hơn 16 tháng",
     "source": "VnExpress",
     "url": "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html",
@@ -560,22 +554,10 @@
     "time": "24/12 15:27"
    },
    {
-    "title": "Tài khoản chứng khoán 'rơi' 30-50%: Nên cắt lỗ, trung bình giá hay tiếp tục nắm giữ?",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/tai-khoan-chung-khoan-roi-30-50-nen-cat-lo-trung-binh-gia-hay-tiep-tuc-nam-giu-100261224144702111.htm",
-    "time": "24/12 15:25"
-   },
-   {
     "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
     "source": "CafeF",
     "url": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
     "time": "24/12 15:16"
-   },
-   {
-    "title": "HD Securities chào sàn HOSE ngày 31-12, vốn hóa 1,8 tỉ USD sau thương vụ IPO kỷ lục",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/hd-securities-chao-san-hose-ngay-31-12-von-hoa-18-ti-usd-sau-thuong-vu-ipo-ky-luc-100261224150053437.htm",
-    "time": "24/12 14:00"
    },
    {
     "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu",
@@ -716,12 +698,6 @@
      "time": "24/12 21:40"
     },
     {
-     "title": "Một doanh nghiệp Việt Nam vừa rót hơn 60 triệu USD vào siêu công trình 10.000 m² ở Campuchia",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mot-doanh-nghiep-viet-nam-vua-rot-hon-60-trieu-usd-vao-sieu-cong-trinh-10000-m-o-campuchia-188261223171731562.chn",
-     "time": "24/12 21:35"
-    },
-    {
      "title": "Phê duyệt gần 143.000 tỷ đồng đầu tư 36 công trình lưới điện cấp bách",
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/phe-duyet-gan-143000-ty-dong-dau-tu-36-cong-trinh-luoi-dien-cap-bach-20261224191119070.htm",
@@ -756,6 +732,12 @@
      "source": "CafeF",
      "url": "https://cafef.vn/vietcombank-chinh-thuc-khoi-cong-tru-so-chinh-moi-cao-35-tang-lay-y-tuong-tu-ruong-bac-thang-vi-tri-ba-mat-tien-tai-cau-giay-188261224161322629.chn",
      "time": "24/12 16:19"
+    },
+    {
+     "title": "Vốn công dẫn dắt, Phú Quốc hoàn thiện hạ tầng đón APEC 2027",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/von-cong-dan-dat-phu-quoc-hoan-thien-ha-tang-don-apec-2027-185261224143704316.htm",
+     "time": "24/12 15:51"
     }
    ]
   },
@@ -763,7 +745,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "19 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "15 bài trong khung giờ, từ 4 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/khu-do-thi-da-muc-tieu-cua-vinhomes-du-kien-co-86-toa-chung-cu-5160040.html",
    "articles": [
@@ -792,9 +774,9 @@
      "time": "25/12 11:00"
     },
     {
-     "title": "Dự án chung cư từng chiết khấu \"khủng\", căn hộ từ 3,3 tỷ giảm còn 1,85 tỷ đồng ở Hà Nội có diễn biến mới: Hưng Thịnh rút toàn bộ vốn góp",
+     "title": "Dự án chung cư từng chiết khấu \"khủng\", căn hộ từ 3,3 tỷ giảm còn 1,85 tỷ đồng ở Hà Nội có diễn biến mới: Hưng Thịnh rút toàn bộ vốn góp, DN mới nắm 95% vốn chủ đầu tư",
      "source": "CafeF",
-     "url": "https://cafef.vn/du-an-chung-cu-tung-chiet-khau-khung-can-ho-tu-33-ty-giam-con-185-ty-dong-o-ha-noi-co-dien-bien-moi-hung-thinh-rut-toan-bo-von-gop-188261225105422145.chn",
+     "url": "https://cafef.vn/du-an-chung-cu-tung-chiet-khau-khung-can-ho-tu-33-ty-giam-con-185-ty-dong-o-ha-noi-co-dien-bien-moi-hung-thinh-rut-toan-bo-von-gop-dn-moi-nam-95-von-chu-dau-tu-188261225105422145.chn",
      "time": "25/12 10:54"
     },
     {
@@ -822,34 +804,16 @@
      "time": "25/12 08:05"
     },
     {
-     "title": "Từng là “siêu chiến binh” nhận thưởng tết cả trăm triệu nay môi giới bất động sản chật vật tìm “đường thoát”, có nơi nghỉ Tết từ giữa năm",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tung-la-sieu-chien-binh-nhan-thuong-tet-ca-tram-trieu-nay-moi-gioi-bat-dong-san-chat-vat-tim-duong-thoat-co-noi-nghi-tet-tu-giua-nam-188261224233007439.chn",
-     "time": "25/12 00:03"
-    },
-    {
      "title": "Viglacera sắp mở bán 2.633 căn nhà ở xã hội ở Hà Nội với giá gần 30 triệu/m2",
      "source": "CafeF",
      "url": "https://cafef.vn/viglacera-sap-mo-ban-2633-can-nha-o-xa-hoi-o-ha-noi-voi-gia-gan-30-trieu-m2-188261224231858638.chn",
      "time": "24/12 23:18"
     },
     {
-     "title": "Đất ao có sổ đỏ từ 2007, muốn chuyển sang đất ở: Tiền sử dụng đất tính thế nào?",
-     "source": "CafeF",
-     "url": "https://cafef.vn/dat-ao-co-so-do-tu-2007-muon-chuyen-sang-dat-o-tien-su-dung-dat-tinh-the-nao-188261224204231018.chn",
-     "time": "24/12 21:42"
-    },
-    {
      "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
      "source": "CafeF",
      "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
      "time": "24/12 21:24"
-    },
-    {
-     "title": "Dự án Golden Bay của đại gia Đường bia: Hàng loạt căn hộ chưa được cấp sổ, Đà Nẵng ra thời hạn xử lý",
-     "source": "CafeF",
-     "url": "https://cafef.vn/du-an-golden-bay-cua-dai-gia-duong-bia-hang-loat-can-ho-chua-duoc-cap-so-da-nang-ra-thoi-han-xu-ly-188261224205626951.chn",
-     "time": "24/12 20:56"
     },
     {
      "title": "Sức hấp dẫn của nhà ở xã hội Viglacera",
@@ -862,12 +826,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/dau-an-phat-trien-can-ho-cua-van-xuan-group-tai-tp-hcm-5159755.html",
      "time": "24/12 15:00"
-    },
-    {
-     "title": "Khu công nghiệp Thành Thành Công duy trì không gian xanh, gắn kết cộng đồng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/khu-cong-nghiep-thanh-thanh-cong-duy-tri-khong-gian-xanh-gan-ket-cong-dong-100261224124841469.htm",
-     "time": "24/12 13:57"
     },
     {
      "title": "Ninh Bình xây chung cư 15 tầng, thay khu nhà 'ổ chuột' gần 50 năm",
@@ -886,8 +844,8 @@
   {
    "name": "Vàng – trang sức",
    "status": "soi-noi",
-   "heat": 5,
-   "reason": "15 bài trong khung giờ, từ 6 nguồn.",
+   "heat": 4,
+   "reason": "14 bài trong khung giờ, từ 6 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/gia-vang-bac-25-12-sjc-phu-quy-bao-tin-manh-hai-doji-tang-rat-manh-gia-bac-vuot-423-trieu-dong-kg-188261225095333616.chn",
    "articles": [
@@ -902,12 +860,6 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/roi-vang-giay-luc-mua-144-tan-tai-trung-quoc-do-gia-vang-ra-sao-20261225092157708.htm",
      "time": "25/12 10:10"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-phu-quy-va-bao-tin-minh-chau-188261225001812576.chn",
-     "time": "25/12 09:48"
     },
     {
      "title": "Giá vàng ngày 25/12: Tín hiệu mới sau phiên tăng mạnh",
@@ -984,98 +936,10 @@
    ]
   },
   {
-   "name": "Dầu khí – xăng dầu",
-   "status": "soi-noi",
-   "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 7 nguồn.",
-   "source": "VnEconomy",
-   "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
-   "articles": [
-    {
-     "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
-     "time": "25/12 08:49"
-    },
-    {
-     "title": "Giá xăng dầu hôm nay 25/12: Xăng E5RON92 lên sát 18.000 đồng/lít",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-25-12-xang-e5ron92-len-sat-18-000-dong-lit-2588413.html",
-     "time": "25/12 08:24"
-    },
-    {
-     "title": "Dầu khí Nam Sông Hậu bị tòa buộc nộp gần 1.619 tỷ đồng tiền nợ thuế",
-     "source": "CafeF",
-     "url": "https://cafef.vn/dau-khi-nam-song-hau-bi-toa-buoc-nop-gan-1619-ty-dong-tien-no-thue-188261224192042581.chn",
-     "time": "24/12 20:19"
-    },
-    {
-     "title": "Dầu khí Nam Sông Hậu bị tòa buộc nộp gần 1.619 tỷ đồng tiền nợ thuế",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/dau-khi-nam-song-hau-bi-toa-buoc-nop-gan-1-619-ty-tien-no-thue-2587776.html",
-     "time": "24/12 19:11"
-    },
-    {
-     "title": "Mỹ chính thức cho bán xăng E15 quanh năm",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/my-chinh-thuc-cho-ban-xang-e15-quanh-nam-nguoi-dan-tiet-kiem-18-chi-phi-doxang-2588249.html",
-     "time": "24/12 18:12"
-    },
-    {
-     "title": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
-     "time": "24/12 16:46"
-    },
-    {
-     "title": "Giá xăng dầu mới nhất, áp dụng từ 15 giờ hôm nay 24.12",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-tu-15-gio-hom-nay-2412-185261224150807776.htm",
-     "time": "24/12 15:15"
-    },
-    {
-     "title": "Đề xuất thu trở lại thuế VAT 10% với xăng dầu từ 2027, giá xăng có thể tăng 1.900 đồng/lít",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/de-xuat-thu-tro-lai-thue-vat-10-voi-xang-dau-tu-2027-gia-xang-co-the-tang-1900-dong-lit-100261224144513034.htm",
-     "time": "24/12 14:58"
-    },
-    {
-     "title": "Đồng loạt tăng giá tất cả các mặt hàng xăng dầu từ 15 giờ chiều nay",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/dong-loat-tang-gia-tat-ca-cac-mat-hang-xang-dau-tu-15-gio-chieu-nay-100261224144419339.htm",
-     "time": "24/12 14:56"
-    },
-    {
-     "title": "Giá xăng dầu đồng loạt tăng, có loại tăng gần 600 đồng/lít",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-dong-loat-tang-co-loai-tang-gan-600-donglit-20261224142527242.htm",
-     "time": "24/12 14:39"
-    },
-    {
-     "title": "Giá xăng, dầu cùng tăng",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
-     "time": "24/12 14:38"
-    },
-    {
-     "title": "Giá xăng dầu đồng loạt tăng, xăng E10 đắt thêm gần 600 đồng/lít",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-xang-dau-dong-loat-tang-xang-e10-dat-them-gan-600-dong-lit-2588180.html",
-     "time": "24/12 14:37"
-    },
-    {
-     "title": "Các ngân hàng Phố Wall dự báo giá dầu giảm trong năm 2027",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm",
-     "time": "24/12 13:43"
-    }
-   ]
-  },
-  {
    "name": "Hàng không – logistics",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "12 bài trong khung giờ, từ 6 nguồn.",
    "source": "Thanh Niên",
    "url": "https://thanhnien.vn/chkqt-gia-binh-cua-ngo-hang-khong-moi-huong-toi-trai-nghiem-khac-biet-cho-hanh-khach-185261225102944413.htm",
    "articles": [
@@ -1102,12 +966,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/viet-nam-se-co-sieu-cang-container-gan-14800-ty-dong-xay-tai-dac-khu-cach-ha-noi-hon-130-km-188261225070426195.chn",
      "time": "25/12 07:04"
-    },
-    {
-     "title": "Lập quy hoạch chi tiết Cảng hàng không quốc tế Cao Bằng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/lap-quy-hoach-chi-tiet-cang-hang-khong-quoc-te-cao-bang-188261224202533776.chn",
-     "time": "24/12 20:59"
     },
     {
      "title": "VietPhoenixAir khai trương đường bay Hà Nội - Cà Mau, đón thêm tàu bay Airbus",
@@ -1158,6 +1016,82 @@
      "time": "24/12 15:25"
     }
    ]
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "11 bài trong khung giờ, từ 6 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
+   "articles": [
+    {
+     "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
+     "time": "25/12 08:49"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 25/12: Xăng E5RON92 lên sát 18.000 đồng/lít",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-25-12-xang-e5ron92-len-sat-18-000-dong-lit-2588413.html",
+     "time": "25/12 08:24"
+    },
+    {
+     "title": "Dầu khí Nam Sông Hậu bị tòa buộc nộp gần 1.619 tỷ đồng tiền nợ thuế",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dau-khi-nam-song-hau-bi-toa-buoc-nop-gan-1619-ty-dong-tien-no-thue-188261224192042581.chn",
+     "time": "24/12 20:19"
+    },
+    {
+     "title": "Dầu khí Nam Sông Hậu bị tòa buộc nộp gần 1.619 tỷ đồng tiền nợ thuế",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/dau-khi-nam-song-hau-bi-toa-buoc-nop-gan-1-619-ty-tien-no-thue-2587776.html",
+     "time": "24/12 19:11"
+    },
+    {
+     "title": "Mỹ chính thức cho bán xăng E15 quanh năm",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/my-chinh-thuc-cho-ban-xang-e15-quanh-nam-nguoi-dan-tiet-kiem-18-chi-phi-doxang-2588249.html",
+     "time": "24/12 18:12"
+    },
+    {
+     "title": "Ông Trump ký luật cho bán xăng sinh học E15 quanh năm",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/ong-trump-ky-luat-cho-ban-xang-sinh-hoc-e15-quanh-nam-5159830.html",
+     "time": "24/12 16:46"
+    },
+    {
+     "title": "Giá xăng dầu mới nhất, áp dụng từ 15 giờ hôm nay 24.12",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-tu-15-gio-hom-nay-2412-185261224150807776.htm",
+     "time": "24/12 15:15"
+    },
+    {
+     "title": "Giá xăng dầu đồng loạt tăng, có loại tăng gần 600 đồng/lít",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-dong-loat-tang-co-loai-tang-gan-600-donglit-20261224142527242.htm",
+     "time": "24/12 14:39"
+    },
+    {
+     "title": "Giá xăng, dầu cùng tăng",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
+     "time": "24/12 14:38"
+    },
+    {
+     "title": "Giá xăng dầu đồng loạt tăng, xăng E10 đắt thêm gần 600 đồng/lít",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-dong-loat-tang-xang-e10-dat-them-gan-600-dong-lit-2588180.html",
+     "time": "24/12 14:37"
+    },
+    {
+     "title": "Các ngân hàng Phố Wall dự báo giá dầu giảm trong năm 2027",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm",
+     "time": "24/12 13:43"
+    }
+   ]
   }
  ],
  "rss": {
@@ -1166,12 +1100,12 @@
    "2026-12-25T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 81,
-   "Tuổi Trẻ": 25,
+   "CafeF": 75,
    "Thanh Niên": 22,
    "Dân trí": 17,
    "VnEconomy": 17,
    "VnExpress": 17,
+   "Tuổi Trẻ": 16,
    "VietnamNet": 14,
    "Vietstock": 7
   },
