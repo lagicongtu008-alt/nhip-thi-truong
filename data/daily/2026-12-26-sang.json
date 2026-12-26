@@ -3,10 +3,10 @@
  "label": "Sáng 26/12/2026 (thứ Bảy)",
  "date": "2026-12-26",
  "session": "sang",
- "updatedAt": "2026-12-26T10:22:18+07:00",
+ "updatedAt": "2026-12-26T14:16:04+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 25 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 25/12 – 10:22 26/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 25 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 25/12 – 12:00 26/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -194,7 +194,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 30 bài về chứng khoán từ 7 nguồn (12:00 25/12 – 10:22 26/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 37 bài về chứng khoán từ 7 nguồn (12:00 25/12 – 12:00 26/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -202,6 +202,12 @@
     "impact": "trung-tinh",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2512-khoi-ngoai-ban-rong-tu-doanh-xa-manh-hcm-830-1527790.htm"
+   },
+   {
+    "title": "Kỳ vọng gì từ cuộc chuyển sàn gần 300 cổ phiếu HNX sang HOSE?",
+    "impact": "trung-tinh",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/ky-vong-gi-tu-cuoc-chuyen-san-gan-300-co-phieu-hnx-sang-hose-830-1527936.htm"
    },
    {
     "title": "Một cổ phiếu VN30 bất ngờ bị khối ngoại bán ròng gần 500 tỷ đồng phiên cuối tuần",
@@ -220,15 +226,51 @@
     "impact": "trung-tinh",
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/khoi-ngoai-ban-rong-464-ty-dong-co-phieu-doanh-nghiep-cua-ty-phu-20261225154056606.htm"
-   },
-   {
-    "title": "Cổ đông SHB đón \"song hỷ\": Cổ phiếu mua thêm được giao dịch từ 30/12, cổ tức bằng tiền mặt về ngay sau đó 1 tuần",
-    "impact": "trung-tinh",
-    "source": "CafeF",
-    "url": "https://cafef.vn/co-dong-shb-don-song-hy-co-phieu-mua-them-duoc-giao-dich-tu-30-12-co-tuc-bang-tien-mat-ve-ngay-sau-do-1-tuan-188261225125242886.chn"
    }
   ],
   "articles": [
+   {
+    "title": "Bán nhà, ly hôn vì sàn chứng khoán trái phép: Cần kiểm chứng gì trước khi góp vốn qua mạng?",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/ban-nha-ly-hon-vi-san-chung-khoan-trai-phep-can-kiem-chung-gi-truoc-khi-gop-von-qua-mang-20261226110326017.htm",
+    "time": "26/12 11:53"
+   },
+   {
+    "title": "HOSE chính thức công bố danh sách 153 cổ phiếu vào Prime Board từ ngày 28/12",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hose-chinh-thuc-cong-bo-danh-sach-153-co-phieu-vao-prime-board-tu-ngay-28-12-188261226112255345.chn",
+    "time": "26/12 11:24"
+   },
+   {
+    "title": "Loạt công ty quản lý quỹ, chứng khoán bị 'tuýt còi', PVI AM cùng Chứng khoán Dầu khí có tên",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/loat-cong-ty-quan-ly-quy-chung-khoan-bi-tuyt-coi-pvi-am-cung-chung-khoan-dau-khi-co-ten-100261226103430032.htm",
+    "time": "26/12 11:24"
+   },
+   {
+    "title": "Kỳ vọng gì từ cuộc chuyển sàn gần 300 cổ phiếu HNX sang HOSE?",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/ky-vong-gi-tu-cuoc-chuyen-san-gan-300-co-phieu-hnx-sang-hose-830-1527936.htm",
+    "time": "26/12 11:09"
+   },
+   {
+    "title": "DNSE góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/dnse-gop-mat-trong-nhom-hon-20-co-phieu-thuoc-bang-prime-cua-hose-830-1527930.htm",
+    "time": "26/12 10:41"
+   },
+   {
+    "title": "HOSE công bố 153 mã chính thức vào Prime Board",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2026/12/hose-cong-bo-153-ma-chinh-thuc-vao-prime-board-830-1527927.htm",
+    "time": "26/12 10:30"
+   },
+   {
+    "title": "Hơn 12.000 tỷ đồng nợ trái phiếu đến hạn trong 47 ngày, trước đó hơn 2 năm không có lô nào đáo hạn: Chuyện 'lạ' ở Thaco của tỷ phú Trần Bá Dương",
+    "source": "CafeF",
+    "url": "https://cafef.vn/hon-12000-ty-dong-no-trai-phieu-den-han-trong-47-ngay-truoc-do-hon-2-nam-khong-co-lo-nao-dao-han-chuyen-la-o-thaco-cua-ty-phu-tran-ba-duong-188261226102348109.chn",
+    "time": "26/12 10:23"
+   },
    {
     "title": "Tiết kiệm, vàng hay chứng khoán, kênh nào sinh lời hơn?",
     "source": "VietnamNet",
@@ -418,9 +460,21 @@
    "status": "soi-noi",
    "heat": 5,
    "reason": "20 bài trong khung giờ, từ 3 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/pho-bi-thu-thuong-truc-thanh-uy-ha-noi-kiem-tra-tien-do-du-an-cao-toc-dai-lo-thang-long-va-nang-cap-quoc-lo-6-188261226073553595.chn",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm",
    "articles": [
+    {
+     "title": "Vingroup, Sun Group và Vietjet nêu loạt đề xuất lớn với Bộ Xây dựng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/vingroup-sun-group-va-vietjet-neu-loat-de-xuat-lon-voi-bo-xay-dung-185261226102916899.htm",
+     "time": "26/12 11:46"
+    },
+    {
+     "title": "Ngày 28/12: Thông xe 17km Vành đai 3 TPHCM, kết nối cầu Nhơn Trạch với Mỹ Phước - Tân Vạn",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ngay-28-12-thong-xe-17km-vanh-dai-3-tphcm-ket-noi-cau-nhon-trach-voi-my-phuoc-tan-van-188261226102002446.chn",
+     "time": "26/12 11:30"
+    },
     {
      "title": "Phó Bí thư Thường trực Thành ủy Hà Nội kiểm tra tiến độ dự án cao tốc Đại lộ Thăng Long và nâng cấp Quốc lộ 6",
      "source": "CafeF",
@@ -528,18 +582,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/khach-di-tau-co-the-dat-xe-dien-green-sm-ngay-tren-app-ha-noi-metro-188261225155028634.chn",
      "time": "25/12 15:50"
-    },
-    {
-     "title": "MBS: Đầu tư hạ tầng là động lực tăng trưởng chính của ngành xây dựng",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mbs-dau-tu-ha-tang-la-dong-luc-tang-truong-chinh-cua-nganh-xay-dung-188261225154409509.chn",
-     "time": "25/12 15:44"
-    },
-    {
-     "title": "Siêu dự án đường sắt tốc độ cao 350km/h đi qua 15 tỉnh thành, vốn đầu tư 67 tỷ USD nhận chỉ đạo mới",
-     "source": "CafeF",
-     "url": "https://cafef.vn/sieu-du-an-duong-sat-toc-do-cao-350km-h-di-qua-15-tinh-thanh-von-dau-tu-67-ty-usd-nhan-chi-dao-moi-18826122515345404.chn",
-     "time": "25/12 15:42"
     }
    ]
   },
@@ -547,10 +589,22 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "13 bài trong khung giờ, từ 4 nguồn.",
+   "reason": "14 bài trong khung giờ, từ 4 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/thue-ha-noi-luu-y-han-chot-nop-ho-so-de-nghi-tinh-lai-tien-su-dung-dat-18826122608372549.chn",
+   "url": "https://cafef.vn/han-cuoi-de-nop-ho-so-tinh-lai-tien-su-dung-dat-o-ha-noi-188261226113451991.chn",
    "articles": [
+    {
+     "title": "Hạn cuối để nộp hồ sơ tính lại tiền sử dụng đất ở Hà Nội",
+     "source": "CafeF",
+     "url": "https://cafef.vn/han-cuoi-de-nop-ho-so-tinh-lai-tien-su-dung-dat-o-ha-noi-188261226113451991.chn",
+     "time": "26/12 11:34"
+    },
+    {
+     "title": "TP HCM sẽ phát triển chung cư gắn với metro, TOD, khu công nghiệp",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/tp-hcm-se-phat-trien-chung-cu-gan-voi-metro-tod-khu-cong-nghiep-5160420.html",
+     "time": "26/12 11:10"
+    },
     {
      "title": "Thuế Hà Nội lưu ý hạn chót nộp hồ sơ đề nghị tính lại tiền sử dụng đất",
      "source": "CafeF",
@@ -622,12 +676,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/giam-doc-cong-ty-bi-dieu-tra-vi-rao-ban-suat-ngoai-giao-nha-o-xa-hoi-188261225135617318.chn",
      "time": "25/12 14:10"
-    },
-    {
-     "title": "Chưa từng có trong lịch sử: Vinhomes của tỷ phú Phạm Nhật Vượng sẽ xây số lượng “khổng lồ” chung cư tại khu đô thị 111.100 tỷ đồng ở thành phố giàu nhất miền Bắc",
-     "source": "CafeF",
-     "url": "https://cafef.vn/chua-tung-co-trong-lich-su-vinhomes-cua-ty-phu-pham-nhat-vuong-se-xay-86-toa-chung-cu-tai-khu-do-thi-111100-ty-dong-o-thanh-pho-giau-nhat-mien-bac-188261225135611875.chn",
-     "time": "25/12 13:56"
     }
    ]
   },
@@ -684,6 +732,58 @@
    ]
   },
   {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "7 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/loat-cong-ty-quan-ly-quy-chung-khoan-bi-tuyt-coi-pvi-am-cung-chung-khoan-dau-khi-co-ten-100261226103430032.htm",
+   "articles": [
+    {
+     "title": "Loạt công ty quản lý quỹ, chứng khoán bị 'tuýt còi', PVI AM cùng Chứng khoán Dầu khí có tên",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/loat-cong-ty-quan-ly-quy-chung-khoan-bi-tuyt-coi-pvi-am-cung-chung-khoan-dau-khi-co-ten-100261226103430032.htm",
+     "time": "26/12 11:24"
+    },
+    {
+     "title": "Giá xăng dầu hôm nay 26/12: Thế giới đứng yên, dầu diesel vượt 22.000 đồng/lít",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-26-12-dau-diesel-vuot-22-000-dong-lit-2588650.html",
+     "time": "26/12 08:52"
+    },
+    {
+     "title": "Tính toán kỹ trước khi khôi phục thuế xăng dầu",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/tinh-toan-ky-truoc-khi-khoi-phuc-thue-xang-dau-185261225213749638.htm",
+     "time": "26/12 06:00"
+    },
+    {
+     "title": "Đề xuất áp thuế tiêu thụ đặc biệt đồng mức với xăng khoáng, E5 và E10",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/de-xuat-ap-thue-tieu-thu-dac-biet-dong-muc-voi-xang-khoang-e5-va-e10-20261225181146981.htm",
+     "time": "25/12 19:19"
+    },
+    {
+     "title": "Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm",
+     "time": "25/12 15:47"
+    },
+    {
+     "title": "Giá dầu diesel Mỹ giảm về dưới 5 USD/gallon sau nhiều tháng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-dau-diesel-my-giam-ve-duoi-5-usdgallon-sau-nhieu-thang-20261225123606604.htm",
+     "time": "25/12 13:27"
+    },
+    {
+     "title": "Nguyên nhân giá xăng dầu đồng loạt tăng, xăng E10 lên hơn 18.600 đồng/lít",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-xang-dau-dong-loat-tang-xang-e10-len-hon-18600-donglit-20261225115804953.htm",
+     "time": "25/12 12:14"
+    }
+   ]
+  },
+  {
    "name": "Tiêu dùng – bán lẻ",
    "status": "soi-noi",
    "heat": 3,
@@ -734,68 +834,22 @@
      "time": "25/12 14:05"
     }
    ]
-  },
-  {
-   "name": "Dầu khí – xăng dầu",
-   "status": "soi-noi",
-   "heat": 3,
-   "reason": "6 bài trong khung giờ, từ 4 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-26-12-dau-diesel-vuot-22-000-dong-lit-2588650.html",
-   "articles": [
-    {
-     "title": "Giá xăng dầu hôm nay 26/12: Thế giới đứng yên, dầu diesel vượt 22.000 đồng/lít",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-26-12-dau-diesel-vuot-22-000-dong-lit-2588650.html",
-     "time": "26/12 08:52"
-    },
-    {
-     "title": "Tính toán kỹ trước khi khôi phục thuế xăng dầu",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/tinh-toan-ky-truoc-khi-khoi-phuc-thue-xang-dau-185261225213749638.htm",
-     "time": "26/12 06:00"
-    },
-    {
-     "title": "Đề xuất áp thuế tiêu thụ đặc biệt đồng mức với xăng khoáng, E5 và E10",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/de-xuat-ap-thue-tieu-thu-dac-biet-dong-muc-voi-xang-khoang-e5-va-e10-20261225181146981.htm",
-     "time": "25/12 19:19"
-    },
-    {
-     "title": "Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm",
-     "time": "25/12 15:47"
-    },
-    {
-     "title": "Giá dầu diesel Mỹ giảm về dưới 5 USD/gallon sau nhiều tháng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-dau-diesel-my-giam-ve-duoi-5-usdgallon-sau-nhieu-thang-20261225123606604.htm",
-     "time": "25/12 13:27"
-    },
-    {
-     "title": "Nguyên nhân giá xăng dầu đồng loạt tăng, xăng E10 lên hơn 18.600 đồng/lít",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-xang-dau-dong-loat-tang-xang-e10-len-hon-18600-donglit-20261225115804953.htm",
-     "time": "25/12 12:14"
-    }
-   ]
   }
  ],
  "rss": {
   "window": [
    "2026-12-25T12:00:00+07:00",
-   "2026-12-26T10:22:18+07:00"
+   "2026-12-26T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 58,
-   "Tuổi Trẻ": 17,
-   "Dân trí": 12,
-   "Thanh Niên": 12,
-   "VietnamNet": 10,
+   "CafeF": 60,
+   "Tuổi Trẻ": 18,
+   "Dân trí": 14,
+   "Thanh Niên": 13,
+   "VietnamNet": 11,
    "VnEconomy": 9,
-   "VnExpress": 7,
-   "Vietstock": 2
+   "VnExpress": 8,
+   "Vietstock": 5
   },
   "failed": []
  }
