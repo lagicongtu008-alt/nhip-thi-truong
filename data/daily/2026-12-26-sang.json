@@ -3,7 +3,7 @@
  "label": "Sáng 26/12/2026 (thứ Bảy)",
  "date": "2026-12-26",
  "session": "sang",
- "updatedAt": "2026-12-26T14:16:04+07:00",
+ "updatedAt": "2026-12-26T17:21:55+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 25 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 25/12 – 12:00 26/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -680,58 +680,6 @@
    ]
   },
   {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 3,
-   "reason": "7 bài trong khung giờ, từ 5 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/gia-vang-hom-nay-26-12-neo-cao-nguoi-mua-van-chiu-chenh-lech-lon-2588615.html",
-   "articles": [
-    {
-     "title": "Giá vàng hôm nay 26/12: Neo cao, người mua vẫn chịu chênh lệch lớn",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/gia-vang-hom-nay-26-12-neo-cao-nguoi-mua-van-chiu-chenh-lech-lon-2588615.html",
-     "time": "26/12 10:09"
-    },
-    {
-     "title": "Giá vàng SJC đứng yên, vẫn cao hơn thế giới khoảng 21 triệu đồng/lượng",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-dung-yen-van-cao-hon-the-gioi-khoang-21-trieu-dongluong-20261226091631513.htm",
-     "time": "26/12 09:45"
-    },
-    {
-     "title": "Giá vàng hôm nay 26.12.2026: Trong nước đứng yên vẫn đắt hơn thế giới 21 triệu đồng",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/gia-vang-hom-nay-26122026-trong-nuoc-dung-yen-van-dat-hon-the-gioi-21-trieu-dong-185261226073750443.htm",
-     "time": "26/12 08:56"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn ngày 26/12 tại SJC, DOJI, PNJ, Phú Quý, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-26-12-tai-sjc-doji-pnj-phu-quy-bao-tin-manh-hai-va-bao-tin-minh-chau-188261226002536551.chn",
-     "time": "26/12 01:25"
-    },
-    {
-     "title": "Vàng trong nước đồng loạt đứng giá sau nhịp tăng mạnh",
-     "source": "VnEconomy",
-     "url": "https://vneconomy.vn/vang-trong-nuoc-dong-loat-dung-gia-sau-nhip-tang-manh.htm",
-     "time": "25/12 16:02"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn trơn chiều 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-phu-quy-va-bao-tin-minh-chau-188261225001812576.chn",
-     "time": "25/12 15:19"
-    },
-    {
-     "title": "Sau cú lao dốc, giá vàng đứng trước hai kịch bản trái chiều năm 2027",
-     "source": "VietnamNet",
-     "url": "https://vietnamnet.vn/sau-cu-lao-doc-gia-vang-dung-truoc-hai-kich-ban-trai-chieu-nam-2027-2588464.html",
-     "time": "25/12 12:31"
-    }
-   ]
-  },
-  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
    "heat": 3,
@@ -834,6 +782,52 @@
      "time": "25/12 14:05"
     }
    ]
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 3,
+   "reason": "6 bài trong khung giờ, từ 5 nguồn.",
+   "source": "VietnamNet",
+   "url": "https://vietnamnet.vn/gia-vang-hom-nay-26-12-neo-cao-nguoi-mua-van-chiu-chenh-lech-lon-2588615.html",
+   "articles": [
+    {
+     "title": "Giá vàng hôm nay 26/12: Neo cao, người mua vẫn chịu chênh lệch lớn",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/gia-vang-hom-nay-26-12-neo-cao-nguoi-mua-van-chiu-chenh-lech-lon-2588615.html",
+     "time": "26/12 10:09"
+    },
+    {
+     "title": "Giá vàng SJC đứng yên, vẫn cao hơn thế giới khoảng 21 triệu đồng/lượng",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-dung-yen-van-cao-hon-the-gioi-khoang-21-trieu-dongluong-20261226091631513.htm",
+     "time": "26/12 09:45"
+    },
+    {
+     "title": "Giá vàng hôm nay 26.12.2026: Trong nước đứng yên vẫn đắt hơn thế giới 21 triệu đồng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/gia-vang-hom-nay-26122026-trong-nuoc-dung-yen-van-dat-hon-the-gioi-21-trieu-dong-185261226073750443.htm",
+     "time": "26/12 08:56"
+    },
+    {
+     "title": "Vàng trong nước đồng loạt đứng giá sau nhịp tăng mạnh",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/vang-trong-nuoc-dong-loat-dung-gia-sau-nhip-tang-manh.htm",
+     "time": "25/12 16:02"
+    },
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn chiều 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-phu-quy-va-bao-tin-minh-chau-188261225001812576.chn",
+     "time": "25/12 15:19"
+    },
+    {
+     "title": "Sau cú lao dốc, giá vàng đứng trước hai kịch bản trái chiều năm 2027",
+     "source": "VietnamNet",
+     "url": "https://vietnamnet.vn/sau-cu-lao-doc-gia-vang-dung-truoc-hai-kich-ban-trai-chieu-nam-2027-2588464.html",
+     "time": "25/12 12:31"
+    }
+   ]
   }
  ],
  "rss": {
@@ -842,8 +836,8 @@
    "2026-12-26T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 60,
-   "Tuổi Trẻ": 18,
+   "CafeF": 56,
+   "Tuổi Trẻ": 16,
    "Dân trí": 14,
    "Thanh Niên": 13,
    "VietnamNet": 11,
