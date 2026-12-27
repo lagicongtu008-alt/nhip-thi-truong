@@ -3,7 +3,7 @@
  "label": "Sáng 27/12/2026 (Chủ nhật)",
  "date": "2026-12-27",
  "session": "sang",
- "updatedAt": "2026-12-27T14:14:04+07:00",
+ "updatedAt": "2026-12-27T17:31:58+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 16 bài về ngân hàng – tiền tệ từ 5 nguồn (12:00 26/12 – 12:00 27/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -416,12 +416,6 @@
      "time": "26/12 15:29"
     },
     {
-     "title": "Thủ tướng: Nghiên cứu lại cách triển khai giai đoạn 2 sân bay Long Thành, không nhất thiết ACV làm chủ đầu tư",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thu-tuong-nghien-cuu-lai-cach-trien-khai-giai-doan-2-san-bay-long-thanh-khong-nhat-thiet-acv-lam-chu-dau-tu-188261226140231337.chn",
-     "time": "26/12 15:02"
-    },
-    {
      "title": "Tân Cảng Sài Gòn khởi công Bến số 7 và số 8 Lạch Huyện, mở rộng logistics phía Bắc",
      "source": "CafeF",
      "url": "https://cafef.vn/tan-cang-sai-gon-khoi-cong-ben-so-7-va-so-8-lach-huyen-mo-rong-logistics-phia-bac-188261226143809388.chn",
@@ -432,6 +426,12 @@
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/metro-ha-noi-bat-tay-xe-dien-giai-bai-toan-ket-noi-185261226140539837.htm",
      "time": "26/12 14:42"
+    },
+    {
+     "title": "Thông tin mới nhất về siêu dự án sản xuất ray đường sắt và thép đặc biệt 30.000 tỷ đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/thong-tin-moi-nhat-ve-sieu-du-an-san-xuat-ray-duong-sat-va-thep-dac-biet-30000-ty-dong-188261226142640039.chn",
+     "time": "26/12 14:26"
     }
    ]
   },
@@ -439,7 +439,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 3 nguồn.",
+   "reason": "16 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/hue-yeu-cau-thay-doi-tu-duy-dau-gia-dat-chi-de-thu-ngan-sach-188261227115408526.chn",
    "articles": [
@@ -450,7 +450,7 @@
      "time": "27/12 11:53"
     },
     {
-     "title": "Bắc Ninh đón dự án nhà ở xã hội chất lương cao với 19 tiện ích, bể bơi, 4 sân pickleball...giá từ 678 triệu đồng/căn",
+     "title": "Bắc Ninh đón dự án nhà ở xã hội chất lượng cao với 19 tiện ích, bể bơi, 4 sân pickleball...giá từ 678 triệu đồng/căn",
      "source": "CafeF",
      "url": "https://cafef.vn/bac-ninh-don-du-an-nha-o-xa-hoi-chat-luong-cao-voi-19-tien-ich-be-boi-4-san-pickleballgia-tu-678-trieu-dong-can-188261227100237444.chn",
      "time": "27/12 10:02"
@@ -526,12 +526,6 @@
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/tphcm-de-xuat-nang-loi-nhuan-dau-tu-nha-o-xa-hoi-len-15-100261226144328528.htm",
      "time": "26/12 15:11"
-    },
-    {
-     "title": "Dòng vốn 16,65 tỷ USD kỷ lục đầu tư, khu công nghiệp ở TP. Hồ Chí Minh bứt tốc về chất",
-     "source": "CafeF",
-     "url": "https://cafef.vn/dong-von-1665-ty-usd-ky-luc-dau-tu-khu-cong-nghiep-o-tp-ho-chi-minh-but-toc-ve-chat-188261226130221955.chn",
-     "time": "26/12 14:02"
     },
     {
      "title": "An Giang có thêm hơn 1.000 căn nhà ở xã hội",
@@ -668,7 +662,7 @@
    "2026-12-27T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 54,
+   "CafeF": 50,
    "Dân trí": 8,
    "VnEconomy": 8,
    "Tuổi Trẻ": 7,
