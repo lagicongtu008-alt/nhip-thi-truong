@@ -3,10 +3,10 @@
  "label": "Chiều 28/12/2026 (thứ Hai)",
  "date": "2026-12-28",
  "session": "chieu",
- "updatedAt": "2026-12-28T00:23:02+07:00",
+ "updatedAt": "2026-12-28T01:34:32+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 28/12 – 00:23 28/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 28/12 – 01:34 28/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -26,7 +26,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 28/12 – 00:23 28/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 28/12 – 01:34 28/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -140,14 +140,23 @@
    ]
   },
   {
-   "name": "Công nghệ – viễn thông",
+   "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-dau-gio-sang-28-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261228010315307.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn đầu giờ sáng 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-dau-gio-sang-28-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261228010315307.chn",
+     "time": "28/12 01:03"
+    }
+   ]
   },
   {
-   "name": "Vàng – trang sức",
+   "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 1,
    "reason": "Chưa có bài trong khung giờ này.",
@@ -164,10 +173,10 @@
  "rss": {
   "window": [
    "2026-12-28T00:00:00+07:00",
-   "2026-12-28T00:23:02+07:00"
+   "2026-12-28T01:34:32+07:00"
   ],
   "sources": {
-   "CafeF": 9
+   "CafeF": 10
   },
   "failed": []
  }
