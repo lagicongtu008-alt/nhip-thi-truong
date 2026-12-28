@@ -3,10 +3,10 @@
  "label": "Chiều 29/12/2026 (thứ Ba)",
  "date": "2026-12-29",
  "session": "chieu",
- "updatedAt": "2026-12-29T03:17:41+07:00",
+ "updatedAt": "2026-12-29T04:29:12+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 29/12 – 03:17 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 29/12 – 04:29 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -50,7 +50,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 29/12 – 03:17 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 29/12 – 04:29 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -185,7 +185,7 @@
  "rss": {
   "window": [
    "2026-12-29T00:00:00+07:00",
-   "2026-12-29T03:17:41+07:00"
+   "2026-12-29T04:29:12+07:00"
   ],
   "sources": {
    "CafeF": 8,
