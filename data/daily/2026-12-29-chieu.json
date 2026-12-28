@@ -3,10 +3,10 @@
  "label": "Chiều 29/12/2026 (thứ Ba)",
  "date": "2026-12-29",
  "session": "chieu",
- "updatedAt": "2026-12-29T04:29:12+07:00",
+ "updatedAt": "2026-12-29T06:30:05+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 29/12 – 04:29 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 29/12 – 06:30 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -50,7 +50,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 29/12 – 04:29 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 29/12 – 06:30 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -120,6 +120,22 @@
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/lo-gia-thue-nha-o-xa-hoi-tang-18526122821094548.htm",
+   "articles": [
+    {
+     "title": "Lo giá thuê nhà ở xã hội tăng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/lo-gia-thue-nha-o-xa-hoi-tang-18526122821094548.htm",
+     "time": "29/12 06:00"
+    }
+   ]
+  },
+  {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 1,
@@ -152,6 +168,22 @@
    ]
   },
   {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/viet-nam-sap-co-san-bay-quoc-te-tai-tinh-giap-ha-noi-noi-duy-nhat-so-huu-di-san-kep-duoc-duoc-unesco-ghi-danh-huong-toi-2-trieu-khach-nam-vao-2030-188261229054540859.chn",
+   "articles": [
+    {
+     "title": "Việt Nam sắp có sân bay quốc tế tại tỉnh giáp Hà Nội, nơi duy nhất sở hữu di sản kép được được UNESCO ghi danh, hướng tới 2 triệu khách/năm vào 2030",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-sap-co-san-bay-quoc-te-tai-tinh-giap-ha-noi-noi-duy-nhat-so-huu-di-san-kep-duoc-duoc-unesco-ghi-danh-huong-toi-2-trieu-khach-nam-vao-2030-188261229054540859.chn",
+     "time": "29/12 05:45"
+    }
+   ]
+  },
+  {
    "name": "Hàng không – logistics",
    "status": "soi-noi",
    "heat": 1,
@@ -166,29 +198,16 @@
      "time": "29/12 00:14"
     }
    ]
-  },
-  {
-   "name": "Bất động sản",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
-  },
-  {
-   "name": "Dầu khí – xăng dầu",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
   }
  ],
  "rss": {
   "window": [
    "2026-12-29T00:00:00+07:00",
-   "2026-12-29T04:29:12+07:00"
+   "2026-12-29T06:30:05+07:00"
   ],
   "sources": {
-   "CafeF": 8,
+   "CafeF": 9,
+   "Thanh Niên": 1,
    "VnExpress": 1
   },
   "failed": []
