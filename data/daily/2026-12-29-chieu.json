@@ -1,0 +1,196 @@
+{
+ "key": "2026-12-29-chieu",
+ "label": "Chiều 29/12/2026 (thứ Ba)",
+ "date": "2026-12-29",
+ "session": "chieu",
+ "updatedAt": "2026-12-29T03:17:41+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 3 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 29/12 – 03:17 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vi-sao-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-nhung-ngay-cang-rut-ngan-ky-han-188261228093024213.chn"
+   },
+   {
+    "title": "\"Diễn biến lạ\" ở cổ phiếu ngân hàng tăng dựng đứng 170% trong 1 tháng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dien-bien-la-o-co-phieu-ngan-hang-tang-dung-dung-170-trong-1-thang-188261228220411341.chn"
+   },
+   {
+    "title": "Cổ phiếu ngân hàng vừa tăng trần 5 phiên bất ngờ \"lau sàn\" sau động thái mới",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-ngan-hang-vua-tang-tran-5-phien-bat-ngo-lau-san-sau-dong-thai-moi-188261228222413559.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Vì sao Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ nhưng ngày càng rút ngắn kỳ hạn?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vi-sao-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-nhung-ngay-cang-rut-ngan-ky-han-188261228093024213.chn",
+    "time": "29/12 00:28"
+   },
+   {
+    "title": "\"Diễn biến lạ\" ở cổ phiếu ngân hàng tăng dựng đứng 170% trong 1 tháng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dien-bien-la-o-co-phieu-ngan-hang-tang-dung-dung-170-trong-1-thang-188261228220411341.chn",
+    "time": "29/12 00:03"
+   },
+   {
+    "title": "Cổ phiếu ngân hàng vừa tăng trần 5 phiên bất ngờ \"lau sàn\" sau động thái mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-ngan-hang-vua-tang-tran-5-phien-bat-ngo-lau-san-sau-dong-thai-moi-188261228222413559.chn",
+    "time": "29/12 00:02"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 5 bài về chứng khoán từ 1 nguồn (00:00 29/12 – 03:17 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "\"Diễn biến lạ\" ở cổ phiếu ngân hàng tăng dựng đứng 170% trong 1 tháng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dien-bien-la-o-co-phieu-ngan-hang-tang-dung-dung-170-trong-1-thang-188261228220411341.chn"
+   },
+   {
+    "title": "Cổ phiếu ngân hàng vừa tăng trần 5 phiên bất ngờ \"lau sàn\" sau động thái mới",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-ngan-hang-vua-tang-tran-5-phien-bat-ngo-lau-san-sau-dong-thai-moi-188261228222413559.chn"
+   },
+   {
+    "title": "Chứng khoán Châu Á 2026: Nơi thăng hoa, nơi chìm sâu, Việt Nam ở đâu?",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chung-khoan-chau-a-2026-noi-thang-hoa-noi-chim-sau-viet-nam-o-dau-188261228223412622.chn"
+   },
+   {
+    "title": "CTCK chỉ tên 3 nhóm cổ phiếu đang được \"ưu ái\"",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-chi-ten-3-nhom-co-phieu-dang-duoc-uu-ai-188261228222320837.chn"
+   },
+   {
+    "title": "Gần 10 năm mới có một doanh nghiệp FDI lên sàn chứng khoán Việt Nam: Làm gần 4 tỷ chiếc đinh, ốc vít, bán cho cả Samsung, VinFast, thu hơn 550 tỷ đồng/năm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-10-nam-moi-co-mot-doanh-nghiep-fdi-len-san-chung-khoan-viet-nam-lam-gan-4-ty-chiec-dinh-oc-vit-ban-cho-ca-samsung-vinfast-thu-hon-550-ty-dong-nam-188261229001524467.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Gần 10 năm mới có một doanh nghiệp FDI lên sàn chứng khoán Việt Nam: Làm gần 4 tỷ chiếc đinh, ốc vít, bán cho cả Samsung, VinFast, thu hơn 550 tỷ đồng/năm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-10-nam-moi-co-mot-doanh-nghiep-fdi-len-san-chung-khoan-viet-nam-lam-gan-4-ty-chiec-dinh-oc-vit-ban-cho-ca-samsung-vinfast-thu-hon-550-ty-dong-nam-188261229001524467.chn",
+    "time": "29/12 00:15"
+   },
+   {
+    "title": "CTCK chỉ tên 3 nhóm cổ phiếu đang được \"ưu ái\"",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-chi-ten-3-nhom-co-phieu-dang-duoc-uu-ai-188261228222320837.chn",
+    "time": "29/12 00:04"
+   },
+   {
+    "title": "\"Diễn biến lạ\" ở cổ phiếu ngân hàng tăng dựng đứng 170% trong 1 tháng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dien-bien-la-o-co-phieu-ngan-hang-tang-dung-dung-170-trong-1-thang-188261228220411341.chn",
+    "time": "29/12 00:03"
+   },
+   {
+    "title": "Cổ phiếu ngân hàng vừa tăng trần 5 phiên bất ngờ \"lau sàn\" sau động thái mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/co-phieu-ngan-hang-vua-tang-tran-5-phien-bat-ngo-lau-san-sau-dong-thai-moi-188261228222413559.chn",
+    "time": "29/12 00:02"
+   },
+   {
+    "title": "Chứng khoán Châu Á 2026: Nơi thăng hoa, nơi chìm sâu, Việt Nam ở đâu?",
+    "source": "CafeF",
+    "url": "https://cafef.vn/chung-khoan-chau-a-2026-noi-thang-hoa-noi-chim-sau-viet-nam-o-dau-188261228223412622.chn",
+    "time": "29/12 00:01"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+   "articles": [
+    {
+     "title": "Phó thủ tướng yêu cầu Vinachem phát triển hóa chất phục vụ bán dẫn, xe điện",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+     "time": "29/12 00:00"
+    }
+   ]
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-29-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261229014052565.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-29-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261229014052565.chn",
+     "time": "29/12 01:40"
+    }
+   ]
+  },
+  {
+   "name": "Hàng không – logistics",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/vo-cac-doanh-nhan-giau-co-bac-nhat-viet-nam-dang-kinh-doanh-gi-nguoi-dau-tu-hang-khong-nguoi-so-huu-co-ngoi-du-lich-phuc-vu-gioi-hoang-gia-188261229001429231.chn",
+   "articles": [
+    {
+     "title": "Vợ các doanh nhân giàu có bậc nhất Việt Nam đang kinh doanh gì: Người đầu tư hàng không, người sở hữu cơ ngơi du lịch phục vụ giới hoàng gia",
+     "source": "CafeF",
+     "url": "https://cafef.vn/vo-cac-doanh-nhan-giau-co-bac-nhat-viet-nam-dang-kinh-doanh-gi-nguoi-dau-tu-hang-khong-nguoi-so-huu-co-ngoi-du-lich-phuc-vu-gioi-hoang-gia-188261229001429231.chn",
+     "time": "29/12 00:14"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-29T00:00:00+07:00",
+   "2026-12-29T03:17:41+07:00"
+  ],
+  "sources": {
+   "CafeF": 8,
+   "VnExpress": 1
+  },
+  "failed": []
+ }
+}
