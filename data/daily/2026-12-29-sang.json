@@ -3,10 +3,10 @@
  "label": "Sáng 29/12/2026 (thứ Ba)",
  "date": "2026-12-29",
  "session": "sang",
- "updatedAt": "2026-12-29T15:19:53+07:00",
+ "updatedAt": "2026-12-29T18:21:59+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 39 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 28/12 – 12:00 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 37 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 28/12 – 12:00 29/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -228,22 +228,10 @@
     "time": "28/12 16:10"
    },
    {
-    "title": "10 ngày nữa thảm nhựa quốc lộ 1 trước Đại học Bách khoa Hà Nội, đủ mặt bằng sẽ huy động 6.000 công nhân",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/10-ngay-nua-tham-nhua-quoc-lo-1-truoc-dai-hoc-bach-khoa-ha-noi-du-mat-bang-se-huy-dong-6000-cong-nhan-100261228140050208.htm",
-    "time": "28/12 14:46"
-   },
-   {
     "title": "Các ngân hàng tìm cách thu hồi khoản nợ 1.000 tỷ của trứng gà Ba Huân",
     "source": "VnExpress",
     "url": "https://vnexpress.net/cac-ngan-hang-tim-cach-thu-hoi-khoan-no-1-000-ty-cua-trung-ga-ba-huan-5160949.html",
     "time": "28/12 14:43"
-   },
-   {
-    "title": "Săn sale cuối năm, tiết kiệm hay tiêu nhiều hơn?",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/san-sale-cuoi-nam-tiet-kiem-hay-tieu-nhieu-hon-100261228121636647.htm",
-    "time": "28/12 14:38"
    },
    {
     "title": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?",
@@ -300,16 +288,16 @@
     "url": "https://cafef.vn/khoi-ngoai-bat-ngo-mua-rong-phien-vn-index-giam-16-diem-gom-manh-mot-co-phieu-bluechip-188261228152852265.chn"
    },
    {
+    "title": "HoSE trở thành sàn giao dịch cổ phiếu niêm yết duy nhất tại Việt Nam",
+    "impact": "trung-tinh",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/hose-tro-thanh-san-giao-dich-co-phieu-niem-yet-duy-nhat-tai-viet-nam-20261228123758395.htm"
+   },
+   {
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "impact": "tieu-cuc",
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
-   },
-   {
-    "title": "70 cổ phiếu giảm sàn trong ngày đầu HoSE phân bảng, VN-Index giảm hơn 16 điểm",
-    "impact": "trung-tinh",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/70-co-phieu-giam-san-trong-ngay-dau-hose-phan-bang-vn-index-giam-hon-16-diem-100261228153326291.htm"
    }
   ],
   "articles": [
@@ -560,12 +548,6 @@
     "time": "28/12 17:19"
    },
    {
-    "title": "HoSE thêm 299 cổ phiếu, mở rộng 'rổ' lựa chọn cho các nhà đầu tư tổ chức",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/hose-them-299-co-phieu-mo-rong-ro-lua-chon-cho-cac-nha-dau-tu-to-chuc-100261228164632147.htm",
-    "time": "28/12 17:10"
-   },
-   {
     "title": "Bầu Đức muốn mua thêm 50 triệu cổ phiếu HAG",
     "source": "Dân trí",
     "url": "https://dantri.com.vn/kinh-doanh/bau-duc-muon-mua-them-50-trieu-co-phieu-hag-20261228165149122.htm",
@@ -588,18 +570,6 @@
     "source": "VnEconomy",
     "url": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
     "time": "28/12 16:35"
-   },
-   {
-    "title": "70 cổ phiếu giảm sàn trong ngày đầu HoSE phân bảng, VN-Index giảm hơn 16 điểm",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/70-co-phieu-giam-san-trong-ngay-dau-hose-phan-bang-vn-index-giam-hon-16-diem-100261228153326291.htm",
-    "time": "28/12 16:32"
-   },
-   {
-    "title": "Bầu Đức sắp chi gần 700 tỉ đồng mua thêm cổ phiếu Hoàng Anh Gia Lai",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/bau-duc-sap-chi-gan-700-ti-dong-mua-them-co-phieu-hoang-anh-gia-lai-100261228161400141.htm",
-    "time": "28/12 16:29"
    },
    {
     "title": "84 cổ phiếu giảm sàn, chỉ số VN-Index giảm hơn 16 điểm",
@@ -672,6 +642,24 @@
     "source": "CafeF",
     "url": "https://cafef.vn/sau-ong-nguyen-dang-quang-them-mot-doanh-nhan-viet-vua-rot-khoi-danh-sach-ty-phu-usd-188261228142619006.chn",
     "time": "28/12 14:27"
+   },
+   {
+    "title": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
+    "time": "28/12 13:56"
+   },
+   {
+    "title": "Hơn một phần tư cổ phiếu Bảng chính HoSE dưới mệnh giá",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
+    "time": "28/12 13:38"
+   },
+   {
+    "title": "HoSE trở thành sàn giao dịch cổ phiếu niêm yết duy nhất tại Việt Nam",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/hose-tro-thanh-san-giao-dich-co-phieu-niem-yet-duy-nhat-tai-viet-nam-20261228123758395.htm",
+    "time": "28/12 12:59"
    }
   ]
  },
@@ -681,7 +669,7 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 5 nguồn.",
+   "reason": "18 bài trong khung giờ, từ 4 nguồn.",
    "source": "Dân trí",
    "url": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-giai-doan-2-can-tam-nhin-quy-hoach-va-van-hanh-20261229110835577.htm",
    "articles": [
@@ -746,7 +734,7 @@
      "time": "29/12 06:45"
     },
     {
-     "title": "Việt Nam sắp có sân bay quốc tế tại tỉnh giáp Hà Nội, nơi duy nhất sở hữu di sản kép được được UNESCO ghi danh, hướng tới 2 triệu khách/năm vào 2030",
+     "title": "Việt Nam sắp có sân bay quốc tế tại tỉnh giáp Hà Nội, nơi duy nhất sở hữu di sản kép được UNESCO ghi danh, hướng tới 2 triệu khách/năm vào 2030",
      "source": "CafeF",
      "url": "https://cafef.vn/viet-nam-sap-co-san-bay-quoc-te-tai-tinh-giap-ha-noi-noi-duy-nhat-so-huu-di-san-kep-duoc-duoc-unesco-ghi-danh-huong-toi-2-trieu-khach-nam-vao-2030-188261229054540859.chn",
      "time": "29/12 05:45"
@@ -770,22 +758,10 @@
      "time": "28/12 17:53"
     },
     {
-     "title": "Bộ Xây dựng chốt hạn mới cho dự án mở rộng cao tốc Cam Lộ - La Sơn",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/bo-xay-dung-chot-han-moi-cho-du-an-mo-rong-cao-toc-cam-lo-la-son-100261228162542305.htm",
-     "time": "28/12 17:15"
-    },
-    {
      "title": "Tin chọn nhà thầu Trung Quốc, đường sắt 20.000 tỷ đồng của Việt Nam sở hữu công nghệ hiện đại, nay tiếp tục được chọn cho dự án mới",
      "source": "CafeF",
      "url": "https://cafef.vn/tin-chon-nha-thau-trung-quoc-duong-sat-20000-ty-dong-cua-viet-nam-mat-10-nam-de-hoan-thanh-so-huu-cong-nghe-hien-dai-nay-tiep-tuc-duoc-chon-cho-du-an-moi-188261228145415334.chn",
      "time": "28/12 15:41"
-    },
-    {
-     "title": "Sau gần 2 năm thi công, cây cầu vượt sông Hồng 1.500 tỷ đồng nối thẳng Việt Nam – Trung Quốc chính thức hợp long",
-     "source": "CafeF",
-     "url": "https://cafef.vn/sau-gan-2-nam-thi-cong-cay-cau-vuot-song-hong-1500-ty-dong-noi-thang-viet-nam-trung-quoc-chinh-thuc-hop-long-188261228145003511.chn",
-     "time": "28/12 14:57"
     },
     {
      "title": "SACOMBANK kiến tạo hạ tầng thanh toán, đồng hành phát triển giao thông xanh cùng TP.HCM",
@@ -794,16 +770,16 @@
      "time": "28/12 14:28"
     },
     {
-     "title": "Chi 1.427 tỉ đồng cải tạo đường băng sân bay Đà Nẵng, dự kiến hoàn tất giữa năm 2027",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/chi-1427-ti-dong-cai-tao-duong-bang-san-bay-da-nang-du-kien-hoan-tat-giua-nam-2027-100261228125522434.htm",
-     "time": "28/12 14:11"
-    },
-    {
      "title": "Thông xe 17km đường Vành đai 3 TP.HCM, xe nào được phép lưu thông?",
      "source": "CafeF",
      "url": "https://cafef.vn/thong-xe-17km-duong-vanh-dai-3-tphcm-xe-nao-duoc-phep-luu-thong-188261228132937972.chn",
      "time": "28/12 13:34"
+    },
+    {
+     "title": "Đúng 10 giờ 20 phút ngày 1/1/2027, sân bay Điện Biên sẽ ghi nhận một máy bay đặc biệt hạ cánh",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dung-10-gio-20-phut-ngay-1-1-2027-san-bay-dien-bien-se-ghi-nhan-mot-may-bay-dac-biet-ha-canh-188261228113805015.chn",
+     "time": "28/12 12:55"
     }
    ]
   },
@@ -811,7 +787,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "18 bài trong khung giờ, từ 7 nguồn.",
+   "reason": "17 bài trong khung giờ, từ 7 nguồn.",
    "source": "VnExpress",
    "url": "https://vnexpress.net/de-xuat-chuyen-khoang-40-ha-rung-o-mang-den-lam-khu-do-thi-hon-10-000-ty-dong-5161322.html",
    "articles": [
@@ -916,12 +892,6 @@
      "source": "VnExpress",
      "url": "https://vnexpress.net/tp-hcm-giao-gan-1-7-ha-dat-lam-hai-du-an-nha-o-cho-cong-an-5161034.html",
      "time": "28/12 16:02"
-    },
-    {
-     "title": "Hải Phòng giảm giá đất từ 10 - 40%",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hai-phong-giam-gia-dat-tu-10-40-188261228141848142.chn",
-     "time": "28/12 15:18"
     }
    ]
   },
@@ -929,7 +899,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "16 bài trong khung giờ, từ 7 nguồn.",
+   "reason": "15 bài trong khung giờ, từ 7 nguồn.",
    "source": "VietnamNet",
    "url": "https://vietnamnet.vn/my-khong-kich-cuba-gia-vang-lao-doc-thi-truong-nuoc-nay-ganh-nhieu-ap-luc-2589449.html",
    "articles": [
@@ -1012,12 +982,6 @@
      "time": "28/12 17:21"
     },
     {
-     "title": "Giá vàng giảm mạnh sau tin Mỹ tấn công Cuba",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-giam-manh-sau-tin-my-tan-cong-cuba-100261228153624707.htm",
-     "time": "28/12 16:16"
-    },
-    {
      "title": "Giá vàng miếng, vàng nhẫn trơn chiều 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
      "source": "CafeF",
      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-dau-gio-sang-28-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261228010315307.chn",
@@ -1084,42 +1048,36 @@
    ]
   },
   {
-   "name": "Nông sản – thực phẩm",
+   "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
    "heat": 2,
-   "reason": "5 bài trong khung giờ, từ 3 nguồn.",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/nang-gia-tri-robusta-viet-tang-loi-ich-cho-nguoi-trong-ca-phe-100261229103640223.htm",
+   "reason": "4 bài trong khung giờ, từ 3 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm",
    "articles": [
     {
-     "title": "Nâng giá trị Robusta Việt, tăng lợi ích cho người trồng cà phê",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nang-gia-tri-robusta-viet-tang-loi-ich-cho-nguoi-trong-ca-phe-100261229103640223.htm",
-     "time": "29/12 11:47"
+     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm",
+     "time": "29/12 08:47"
     },
     {
-     "title": "Một tách cà phê sai thời điểm có thể ảnh hưởng thế nào đến nhịp sinh học?",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/mot-tach-ca-phe-sai-thoi-diem-co-the-anh-huong-the-nao-den-nhip-sinh-hoc-185261229095122822.htm",
-     "time": "29/12 11:00"
-    },
-    {
-     "title": "AgriS nâng sở hữu tại Betrimex lên 60%, tăng tốc phát triển hệ sinh thái nông nghiệp – thực phẩm",
+     "title": "Nghiên cứu thành lập trung tâm trí tuệ nhân tạo của Quốc hội theo mô hình kiềng 3 chân",
      "source": "CafeF",
-     "url": "https://cafef.vn/agris-nang-so-huu-tai-betrimex-len-60-tang-toc-phat-trien-he-sinh-thai-nong-nghiep-thuc-pham-18826122905061138.chn",
-     "time": "29/12 08:00"
+     "url": "https://cafef.vn/nghien-cuu-thanh-lap-trung-tam-tri-tue-nhan-tao-cua-quoc-hoi-theo-mo-hinh-kieng-3-chan-1882612290559176.chn",
+     "time": "29/12 08:30"
     },
     {
-     "title": "Robusta Việt có thể chinh phục người uống cà phê Arabica, tại sao không?",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/robusta-viet-co-the-chinh-phuc-nguoi-uong-ca-phe-arabica-tai-sao-khong-100261228183009217.htm",
-     "time": "28/12 21:58"
+     "title": "Việt Nam chuẩn bị xây hầm vượt biển gần 4km đầu tiên: Những đốt hầm bê tông sẽ được kéo ra biển rồi đánh chìm, công nghệ từng tạo kỳ tích tại hầm vượt sông lớn nhất ASEAN được áp dụng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/viet-nam-chuan-bi-xay-ham-vuot-bien-gan-4km-dau-tien-nhung-dot-ham-be-tong-se-duoc-keo-ra-bien-roi-danh-chim-cong-nghe-tung-tao-ky-tich-tai-ham-vuot-song-lon-nhat-asean-duoc-ap-dung-188261229075448467.chn",
+     "time": "29/12 07:50"
     },
     {
-     "title": "'Thủ phủ trái cây' Lục Ngạn vượt rét, gom cam, quýt sim chuyển đi cả nước trước Tết",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/thu-phu-trai-cay-luc-ngan-vuot-ret-gom-cam-quyt-sim-chuyen-di-ca-nuoc-truoc-tet-100261228075129701.htm",
-     "time": "28/12 13:17"
+     "title": "Phó thủ tướng yêu cầu Vinachem phát triển hóa chất phục vụ bán dẫn, xe điện",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+     "time": "29/12 00:00"
     }
    ]
   }
@@ -1130,12 +1088,12 @@
    "2026-12-29T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 72,
+   "CafeF": 70,
    "VnEconomy": 26,
-   "Tuổi Trẻ": 20,
    "VnExpress": 16,
    "Dân trí": 12,
    "Thanh Niên": 11,
+   "Tuổi Trẻ": 11,
    "Vietstock": 7,
    "VietnamNet": 6
   },
