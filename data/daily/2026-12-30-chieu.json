@@ -1,0 +1,172 @@
+{
+ "key": "2026-12-30-chieu",
+ "label": "Chiều 30/12/2026 (thứ Tư)",
+ "date": "2026-12-30",
+ "session": "chieu",
+ "updatedAt": "2026-12-30T00:31:01+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 30/12 – 00:31 30/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Ngân hàng toàn cầu 'mở hầu bao' để ngăn tấn công mạng",
+    "impact": "trung-tinh",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Ngân hàng toàn cầu 'mở hầu bao' để ngăn tấn công mạng",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html",
+    "time": "30/12 00:01"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 30/12 – 00:31 30/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn"
+   },
+   {
+    "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn"
+   },
+   {
+    "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn"
+   },
+   {
+    "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+    "time": "30/12 00:08"
+   },
+   {
+    "title": "“Nấc cụt”, “ổ gà, ổ trâu”, “10 tỷ USD” và những phát ngôn ấn tượng về chứng khoán Việt Nam năm 2026",
+    "source": "CafeF",
+    "url": "https://cafef.vn/nac-cut-o-ga-o-trau-10-ty-usd-va-nhung-phat-ngon-an-tuong-ve-chung-khoan-viet-nam-nam-2026-188261229223317044.chn",
+    "time": "30/12 00:07"
+   },
+   {
+    "title": "Không phím hàng, không dự báo VN-Index, Chủ tịch VNDIRECT nói về 3 điều quan trọng hơn",
+    "source": "CafeF",
+    "url": "https://cafef.vn/khong-phim-hang-khong-du-bao-vn-index-chu-tich-vndirect-noi-ve-3-dieu-quan-trong-hon-18826122922552037.chn",
+    "time": "30/12 00:02"
+   },
+   {
+    "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+    "source": "CafeF",
+    "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+    "time": "30/12 00:01"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/doanh-nghiep-cua-ong-pham-nhat-vuong-sap-tung-ra-hang-nghin-can-ho-gia-sieu-re-co-can-chua-den-600-trieu-dong-188261229224928762.chn",
+   "articles": [
+    {
+     "title": "Doanh nghiệp của ông Phạm Nhật Vượng sắp tung ra hàng nghìn căn hộ giá siêu rẻ, có căn chưa đến 600 triệu đồng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/doanh-nghiep-cua-ong-pham-nhat-vuong-sap-tung-ra-hang-nghin-can-ho-gia-sieu-re-co-can-chua-den-600-trieu-dong-188261229224928762.chn",
+     "time": "30/12 00:03"
+    },
+    {
+     "title": "“Bức tường xanh” chắn gió bão, tháp quan trắc khí hậu giữa rừng ngập mặn và chung cư 30 tầng: Bên trong phân khu 850 ha của liên danh thành viên Vingroup cạnh cảng Cái Mép",
+     "source": "CafeF",
+     "url": "https://cafef.vn/buc-tuong-xanh-chan-gio-bao-thap-quan-trac-khi-hau-giua-rung-ngap-man-va-chung-cu-30-tang-ben-trong-phan-khu-850-ha-cua-lien-danh-thanh-vien-vingroup-canh-cang-cai-mep-188261229232343672.chn",
+     "time": "30/12 00:01"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/qua-nhanh-hang-muc-dac-biet-tai-sieu-san-bay-gan-22000-ty-dong-do-sun-group-xay-dung-o-hon-dao-duoc-menh-danh-dep-nhat-chau-a-da-dat-gan-90-tien-do-du-kien-hoan-thanh-trong-3-thang-nua-188261229225350826.chn",
+   "articles": [
+    {
+     "title": "Quá nhanh: Hạng mục đặc biệt tại siêu sân bay gần 22.000 tỷ đồng do Sun Group xây dựng ở hòn đảo được mệnh danh đẹp nhất châu Á đã đạt gần 90% tiến độ, dự kiến hoàn thành trong 3 tháng nữa",
+     "source": "CafeF",
+     "url": "https://cafef.vn/qua-nhanh-hang-muc-dac-biet-tai-sieu-san-bay-gan-22000-ty-dong-do-sun-group-xay-dung-o-hon-dao-duoc-menh-danh-dep-nhat-chau-a-da-dat-gan-90-tien-do-du-kien-hoan-thanh-trong-3-thang-nua-188261229225350826.chn",
+     "time": "30/12 00:03"
+    },
+    {
+     "title": "Từ 50 bộ tài liệu ở sân bay Mỹ đến 4,5 tỷ USD tài sản quản lý: Ba thập kỷ ông Dominic Scriven gọi vốn cho Việt Nam từ con số 0",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
+     "time": "30/12 00:01"
+    }
+   ]
+  },
+  {
+   "name": "Hàng không – logistics",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/may-bay-boeing-dau-tien-cua-vietjet-australia-den-melbourne-chuan-bi-canh-tranh-voi-hai-ong-lon-hang-khong-noi-dia-188261229232135437.chn",
+   "articles": [
+    {
+     "title": "Máy bay Boeing đầu tiên của Vietjet Australia đến Melbourne, chuẩn bị cạnh tranh với hai 'ông lớn' hàng không nội địa",
+     "source": "CafeF",
+     "url": "https://cafef.vn/may-bay-boeing-dau-tien-cua-vietjet-australia-den-melbourne-chuan-bi-canh-tranh-voi-hai-ong-lon-hang-khong-noi-dia-188261229232135437.chn",
+     "time": "30/12 00:03"
+    }
+   ]
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-30T00:00:00+07:00",
+   "2026-12-30T00:31:01+07:00"
+  ],
+  "sources": {
+   "CafeF": 8,
+   "VnExpress": 1
+  },
+  "failed": []
+ }
+}
