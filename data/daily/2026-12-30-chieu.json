@@ -3,10 +3,10 @@
  "label": "Chiều 30/12/2026 (thứ Tư)",
  "date": "2026-12-30",
  "session": "chieu",
- "updatedAt": "2026-12-30T01:49:22+07:00",
+ "updatedAt": "2026-12-30T03:56:34+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 30/12 – 01:49 30/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 2 bài về ngân hàng – tiền tệ từ 2 nguồn (00:00 30/12 – 03:56 30/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -38,7 +38,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 30/12 – 01:49 30/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 30/12 – 03:56 30/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -118,6 +118,28 @@
    ]
   },
   {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261230021652764.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn sáng 30/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,...",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261230021652764.chn",
+     "time": "30/12 02:16"
+    },
+    {
+     "title": "Giá vàng thế giới quay đầu giảm do tình hình Mỹ - Iran nóng lên, giá trong nước đứng im",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-quay-dau-giam-do-tinh-hinh-my-iran-nong-len-gia-trong-nuoc-dung-im-100261230000144232.htm",
+     "time": "30/12 00:14"
+    }
+   ]
+  },
+  {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 1,
@@ -136,22 +158,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/tu-50-bo-tai-lieu-o-san-bay-my-den-45-ty-usd-tai-san-quan-ly-ba-thap-ky-ong-dominic-scriven-goi-von-cho-viet-nam-tu-con-so-0-188261229112335143.chn",
      "time": "30/12 00:01"
-    }
-   ]
-  },
-  {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
-   "source": "Tuổi Trẻ",
-   "url": "https://tuoitre.vn/gia-vang-the-gioi-quay-dau-giam-do-tinh-hinh-my-iran-nong-len-gia-trong-nuoc-dung-im-100261230000144232.htm",
-   "articles": [
-    {
-     "title": "Giá vàng thế giới quay đầu giảm do tình hình Mỹ - Iran nóng lên, giá trong nước đứng im",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/gia-vang-the-gioi-quay-dau-giam-do-tinh-hinh-my-iran-nong-len-gia-trong-nuoc-dung-im-100261230000144232.htm",
-     "time": "30/12 00:14"
     }
    ]
   },
@@ -182,10 +188,10 @@
  "rss": {
   "window": [
    "2026-12-30T00:00:00+07:00",
-   "2026-12-30T01:49:22+07:00"
+   "2026-12-30T03:56:34+07:00"
   ],
   "sources": {
-   "CafeF": 9,
+   "CafeF": 10,
    "Tuổi Trẻ": 1,
    "VnExpress": 1
   },
