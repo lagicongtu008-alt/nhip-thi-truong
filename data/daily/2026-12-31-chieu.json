@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-31-chieu",
+ "label": "Chiều 31/12/2026 (thứ Năm)",
+ "date": "2026-12-31",
+ "session": "chieu",
+ "updatedAt": "2026-12-31T03:20:21+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 31/12 – 03:20 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Điều ít biết về tài chính Vinamilk dưới thời bà Mai Kiều Liên: Sở hữu lượng tiền gửi khổng lồ, vay hàng nghìn tỷ từ Vietcombank, Agribank, VietinBank không cần tài sản bảo đảm",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dieu-it-biet-ve-tai-chinh-vinamilk-duoi-thoi-ba-mai-kieu-lien-so-huu-luong-tien-gui-khong-lo-vay-hang-nghin-ty-tu-vietcombank-agribank-vietinbank-khong-can-tai-san-bao-dam-188261230223656313.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Điều ít biết về tài chính Vinamilk dưới thời bà Mai Kiều Liên: Sở hữu lượng tiền gửi khổng lồ, vay hàng nghìn tỷ từ Vietcombank, Agribank, VietinBank không cần tài sản bảo đảm",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dieu-it-biet-ve-tai-chinh-vinamilk-duoi-thoi-ba-mai-kieu-lien-so-huu-luong-tien-gui-khong-lo-vay-hang-nghin-ty-tu-vietcombank-agribank-vietinbank-khong-can-tai-san-bao-dam-188261230223656313.chn",
+    "time": "31/12 00:36"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 31/12 – 03:20 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Bỏ 100 triệu đồng vào loạt cổ phiếu tên tuổi từ cuối năm 2025: Có mã nay còn 53 triệu, có mã còn 42 triệu, có mã chỉ hơn 20 triệu đồng",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/bo-100-trieu-dong-vao-loat-co-phieu-ten-tuoi-tu-cuoi-nam-2025-co-ma-nay-con-53-trieu-co-ma-con-42-trieu-co-ma-chi-hon-20-trieu-dong-188261231010021745.chn"
+   },
+   {
+    "title": "Kỷ lục buồn lần đầu xuất hiện trên thị trường chứng khoán Việt Nam",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ky-luc-buon-lan-dau-xuat-hien-tren-thi-truong-chung-khoan-viet-nam-188261230221256965.chn"
+   },
+   {
+    "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+    "impact": "tich-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn"
+   },
+   {
+    "title": "Loạt \"cá mập\" nắm giữ hơn 20.000 tỷ đồng tài sản có động thái mới",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/loat-ca-map-nam-giu-hon-20000-ty-dong-tai-san-co-dong-thai-moi-18826123022124333.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Bỏ 100 triệu đồng vào loạt cổ phiếu tên tuổi từ cuối năm 2025: Có mã nay còn 53 triệu, có mã còn 42 triệu, có mã chỉ hơn 20 triệu đồng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/bo-100-trieu-dong-vao-loat-co-phieu-ten-tuoi-tu-cuoi-nam-2025-co-ma-nay-con-53-trieu-co-ma-con-42-trieu-co-ma-chi-hon-20-trieu-dong-188261231010021745.chn",
+    "time": "31/12 01:00"
+   },
+   {
+    "title": "Kỷ lục buồn lần đầu xuất hiện trên thị trường chứng khoán Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/ky-luc-buon-lan-dau-xuat-hien-tren-thi-truong-chung-khoan-viet-nam-188261230221256965.chn",
+    "time": "31/12 00:05"
+   },
+   {
+    "title": "Loạt \"cá mập\" nắm giữ hơn 20.000 tỷ đồng tài sản có động thái mới",
+    "source": "CafeF",
+    "url": "https://cafef.vn/loat-ca-map-nam-giu-hon-20000-ty-dong-tai-san-co-dong-thai-moi-18826123022124333.chn",
+    "time": "31/12 00:03"
+   },
+   {
+    "title": "VNDIRECT dự báo thời điểm VN-Index tạo đáy",
+    "source": "CafeF",
+    "url": "https://cafef.vn/vndirect-du-bao-thoi-diem-vn-index-tao-day-188261230220528757.chn",
+    "time": "31/12 00:01"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-ngay-31-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261231013733213.chn",
+   "articles": [
+    {
+     "title": "Giá vàng miếng, vàng nhẫn trơn sáng ngày 31/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,...",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-ngay-31-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261231013733213.chn",
+     "time": "31/12 01:37"
+    },
+    {
+     "title": "Giá vàng thế giới về sát 3.500 USD/ounce trước thời điểm kết thúc năm 2026",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-ve-sat-3500-usd-ounce-truoc-thoi-diem-ket-thuc-nam-2026-10026123100484284.htm",
+     "time": "31/12 01:00"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/ton-kho-bat-dong-san-gan-26-ty-usd-rieng-chung-cu-tang-hon-300-188261231000207394.chn",
+   "articles": [
+    {
+     "title": "Tồn kho bất động sản gần 26 tỷ USD, riêng chung cư tăng hơn 300%",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ton-kho-bat-dong-san-gan-26-ty-usd-rieng-chung-cu-tang-hon-300-188261231000207394.chn",
+     "time": "31/12 00:01"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/sieu-to-hop-61000-ty-dong-tai-thu-phu-du-lich-co-duong-bo-bien-dai-nhat-viet-nam-se-khoi-cong-ngay-tuan-sau-188261231001908007.chn",
+   "articles": [
+    {
+     "title": "Siêu tổ hợp 61.000 tỷ đồng tại thủ phủ du lịch có đường bờ biển dài nhất Việt Nam sẽ khởi công ngay tuần sau",
+     "source": "CafeF",
+     "url": "https://cafef.vn/sieu-to-hop-61000-ty-dong-tai-thu-phu-du-lich-co-duong-bo-bien-dai-nhat-viet-nam-se-khoi-cong-ngay-tuan-sau-188261231001908007.chn",
+     "time": "31/12 00:18"
+    }
+   ]
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2026-12-31T00:00:00+07:00",
+   "2026-12-31T03:20:21+07:00"
+  ],
+  "sources": {
+   "CafeF": 8,
+   "Tuổi Trẻ": 1
+  },
+  "failed": []
+ }
+}
