@@ -3,10 +3,10 @@
  "label": "Chiều 31/12/2026 (thứ Năm)",
  "date": "2026-12-31",
  "session": "chieu",
- "updatedAt": "2026-12-31T03:20:21+07:00",
+ "updatedAt": "2026-12-31T03:25:14+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 31/12 – 03:20 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 31/12 – 03:25 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -26,7 +26,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 31/12 – 03:20 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 4 bài về chứng khoán từ 1 nguồn (00:00 31/12 – 03:25 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -155,12 +155,15 @@
  "rss": {
   "window": [
    "2026-12-31T00:00:00+07:00",
-   "2026-12-31T03:20:21+07:00"
+   "2026-12-31T03:25:14+07:00"
   ],
   "sources": {
    "CafeF": 8,
    "Tuổi Trẻ": 1
   },
-  "failed": []
+  "failed": [
+   "VnEconomy https://vneconomy.vn/chung-khoan.rss",
+   "VnEconomy https://vneconomy.vn/tai-chinh.rss"
+  ]
  }
 }
