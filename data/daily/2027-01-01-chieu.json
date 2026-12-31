@@ -3,10 +3,10 @@
  "label": "Chiều 1/1/2027 (thứ Sáu)",
  "date": "2027-01-01",
  "session": "chieu",
- "updatedAt": "2027-01-01T01:43:38+07:00",
+ "updatedAt": "2027-01-01T03:40:31+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/01 – 01:43 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/01 – 03:40 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -26,9 +26,15 @@
   ]
  },
  "securities": {
-  "summary": "Có 3 bài về chứng khoán từ 1 nguồn (00:00 01/01 – 01:43 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 4 bài về chứng khoán từ 2 nguồn (00:00 01/01 – 03:40 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
+   {
+    "title": "HOSE ban hành chỉ số cho Bảng Prime và Standard",
+    "impact": "trung-tinh",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2027/01/hose-ban-hanh-chi-so-cho-bang-prime-va-standard-830-1530305.htm"
+   },
    {
     "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
     "impact": "trung-tinh",
@@ -49,6 +55,12 @@
    }
   ],
   "articles": [
+   {
+    "title": "HOSE ban hành chỉ số cho Bảng Prime và Standard",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2027/01/hose-ban-hanh-chi-so-cho-bang-prime-va-standard-830-1530305.htm",
+    "time": "01/01 01:37"
+   },
    {
     "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
     "source": "CafeF",
@@ -116,6 +128,22 @@
    ]
   },
   {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-50-usd-ounce-truoc-khi-ket-thuc-nam-2026-100270101010043988.htm",
+   "articles": [
+    {
+     "title": "Giá vàng thế giới tăng 50 USD/ounce trước khi kết thúc năm 2026",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-50-usd-ounce-truoc-khi-ket-thuc-nam-2026-100270101010043988.htm",
+     "time": "01/01 01:29"
+    }
+   ]
+  },
+  {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 1,
@@ -137,26 +165,21 @@
    "heat": 1,
    "reason": "Chưa có bài trong khung giờ này.",
    "articles": []
-  },
-  {
-   "name": "Công nghệ – viễn thông",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
   }
  ],
  "rss": {
   "window": [
    "2027-01-01T00:00:00+07:00",
-   "2027-01-01T01:43:38+07:00"
+   "2027-01-01T03:40:31+07:00"
   ],
   "sources": {
    "CafeF": 5,
    "Dân trí": 2,
-   "Tuổi Trẻ": 1
+   "Tuổi Trẻ": 2,
+   "Vietstock": 1
   },
   "failed": [
+   "VnEconomy https://vneconomy.vn/chung-khoan.rss",
    "VnEconomy https://vneconomy.vn/tai-chinh.rss"
   ]
  }
