@@ -3,7 +3,7 @@
  "label": "Sáng 31/12/2026 (thứ Năm)",
  "date": "2026-12-31",
  "session": "sang",
- "updatedAt": "2026-12-31T14:57:02+07:00",
+ "updatedAt": "2026-12-31T18:18:20+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 40 bài về ngân hàng – tiền tệ từ 6 nguồn (12:00 30/12 – 12:00 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -284,7 +284,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 50 bài về chứng khoán từ 6 nguồn (12:00 30/12 – 12:00 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 47 bài về chứng khoán từ 6 nguồn (12:00 30/12 – 12:00 31/12). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -536,12 +536,6 @@
     "time": "30/12 19:07"
    },
    {
-    "title": "Vinhomes lên kế hoạch phát hành gần 5.600 tỷ đồng trái phiếu",
-    "source": "CafeF",
-    "url": "https://cafef.vn/vinhomes-len-ke-hoach-phat-hanh-gan-5600-ty-dong-trai-phieu-188261230155839083.chn",
-    "time": "30/12 19:03"
-   },
-   {
     "title": "Vietstock Daily 31/12/2026: Giằng co trong thận trọng",
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/vietstock-daily-31122026-giang-co-trong-than-trong-1636-1529537.htm",
@@ -564,18 +558,6 @@
     "source": "Vietstock",
     "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-vn-index-giang-co-trong-boi-canh-thanh-khoan-sut-giam-1636-1529266.htm",
     "time": "30/12 16:32"
-   },
-   {
-    "title": "Chứng khoán 2027: Vì sao nhiều chuyên gia đặt kỳ vọng vào nửa cuối năm?",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/chung-khoan-2027-vi-sao-nhieu-chuyen-gia-dat-ky-vong-vao-nua-cuoi-nam-100261230142733661.htm",
-    "time": "30/12 15:59"
-   },
-   {
-    "title": "Thanh khoản cổ phiếu Vinamilk cao nhất hơn 3 tháng, VN-Index tiếp tục tăng",
-    "source": "Tuổi Trẻ",
-    "url": "https://tuoitre.vn/thanh-khoan-co-phieu-vinamilk-cao-nhat-hon-3-thang-vn-index-tiep-tuc-tang-100261230154040018.htm",
-    "time": "30/12 15:50"
    },
    {
     "title": "PNJ “đắt hàng”",
@@ -627,7 +609,7 @@
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "17 bài trong khung giờ, từ 3 nguồn.",
+   "reason": "15 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/tphcm-siet-quy-dinh-phong-chay-voi-nha-o-nhieu-tang-can-ho-cho-thue-188261231101148642.chn",
    "articles": [
@@ -704,18 +686,6 @@
      "time": "30/12 23:30"
     },
     {
-     "title": "Xã Phúc Thịnh sẽ cung cấp gần 20 nghìn căn nhà ở xã hội",
-     "source": "CafeF",
-     "url": "https://cafef.vn/xa-phuc-thinh-se-cung-cap-gan-20-nghin-can-nha-o-xa-hoi-188261230203258507.chn",
-     "time": "30/12 21:29"
-    },
-    {
-     "title": "Giá nhà ở xã hội tại Nha Trang dao động 22,5-26 triệu đồng/m2",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-nha-o-xa-hoi-tai-nha-trang-dao-dong-225-26-trieu-dong-m2-188261230202909562.chn",
-     "time": "30/12 20:28"
-    },
-    {
      "title": "Kiến nghị kích cầu tiêu dùng bất động sản",
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/kien-nghi-kich-cau-tieu-dung-bat-dong-san-185261230162534497.htm",
@@ -738,8 +708,8 @@
   {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
-   "heat": 5,
-   "reason": "15 bài trong khung giờ, từ 5 nguồn.",
+   "heat": 4,
+   "reason": "14 bài trong khung giờ, từ 5 nguồn.",
    "source": "Tuổi Trẻ",
    "url": "https://tuoitre.vn/du-an-duong-noi-cau-vuot-song-huong-cham-dut-hop-dong-voi-nha-thau-cham-tien-do-100261231085733184.htm",
    "articles": [
@@ -798,12 +768,6 @@
      "time": "31/12 00:18"
     },
     {
-     "title": "Hà Nội điều chỉnh tổ chức giao thông nút giao Voi Phục - Vành đai 1",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-nut-giao-voi-phuc-vanh-dai-1-188261230202723338.chn",
-     "time": "30/12 20:34"
-    },
-    {
      "title": "Lắp đặt 200.000 đèn LED bên trong nhà ga T2 sân bay Phú Quốc",
      "source": "Tuổi Trẻ",
      "url": "https://tuoitre.vn/lap-dat-200000-den-led-ben-trong-nha-ga-t2-san-bay-phu-quoc-100261230160211633.htm",
@@ -839,7 +803,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "14 bài trong khung giờ, từ 7 nguồn.",
+   "reason": "13 bài trong khung giờ, từ 7 nguồn.",
    "source": "VietnamNet",
    "url": "https://vietnamnet.vn/gia-vang-hom-nay-31-12-vang-lao-doc-cuoi-nam-2590122.html",
    "articles": [
@@ -920,20 +884,14 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-thap-nhat-tu-dau-nam-nguoi-mua-dinh-tam-lo-gan-64-trieu-dongluong-20261230131202282.htm",
      "time": "30/12 13:24"
-    },
-    {
-     "title": "Hai lần hạ dự báo giá vàng, Goldman Sachs nói gì về kịch bản 2027?",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/hai-lan-ha-du-bao-gia-vang-goldman-sachs-noi-gi-ve-kich-ban-2027-20261230093529838.htm",
-     "time": "30/12 12:44"
     }
    ]
   },
   {
    "name": "Công nghệ – viễn thông",
    "status": "soi-noi",
-   "heat": 4,
-   "reason": "10 bài trong khung giờ, từ 5 nguồn.",
+   "heat": 3,
+   "reason": "9 bài trong khung giờ, từ 5 nguồn.",
    "source": "CafeF",
    "url": "https://cafef.vn/phat-hien-viet-nam-co-ham-dac-biet-dai-hon-1000m-nam-sung-sung-tren-mat-nuoc-so-huu-nhieu-cong-nghe-hien-dai-188261231100411005.chn",
    "articles": [
@@ -980,12 +938,6 @@
      "time": "30/12 17:25"
     },
     {
-     "title": "Khởi công Tổ hợp công nghiệp công nghệ số hơn 2.000 tỉ tại Cần Thơ",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/khoi-cong-to-hop-cong-nghiep-cong-nghe-so-hon-2000-ti-tai-can-tho-100261230133533913.htm",
-     "time": "30/12 14:23"
-    },
-    {
      "title": "Ngành đồ uống Việt Nam: Đầu tư công nghệ, nâng chuẩn chất lượng vì người tiêu dùng và phát triển bền vững",
      "source": "CafeF",
      "url": "https://cafef.vn/nganh-do-uong-viet-nam-dau-tu-cong-nghe-nang-chuan-chat-luong-vi-nguoi-tieu-dung-va-phat-trien-ben-vung-188261230140019947.chn",
@@ -1000,60 +952,60 @@
    ]
   },
   {
-   "name": "Tiêu dùng – bán lẻ",
+   "name": "Nông sản – thực phẩm",
    "status": "soi-noi",
    "heat": 3,
    "reason": "8 bài trong khung giờ, từ 4 nguồn.",
-   "source": "Dân trí",
-   "url": "https://dantri.com.vn/kinh-doanh/cuc-thuong-mai-dien-tu-va-grab-viet-nam-phoi-hop-trien-khai-grabacademy-20261231112001448.htm",
+   "source": "CafeF",
+   "url": "https://cafef.vn/nghich-ly-nganh-ca-phe-viet-nam-nguon-cung-lon-nhung-chua-nam-quyen-dinh-gia-188261231101249432.chn",
    "articles": [
     {
-     "title": "Cục Thương mại điện tử và Grab Việt Nam phối hợp triển khai GrabAcademy",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/cuc-thuong-mai-dien-tu-va-grab-viet-nam-phoi-hop-trien-khai-grabacademy-20261231112001448.htm",
-     "time": "31/12 11:45"
-    },
-    {
-     "title": "Thuế VAT trở lại 10% từ 1/1/2027: Đi ăn, mua sắm sẽ tốn tiền hơn?",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/thue-vat-tro-lai-10-tu-112027-di-an-mua-sam-se-ton-tien-hon-20261231100143931.htm",
-     "time": "31/12 10:48"
-    },
-    {
-     "title": "Tiệc giao thừa gần 5 triệu đồng/người kín chỗ, siêu thị giảm giá đến 50%",
-     "source": "Dân trí",
-     "url": "https://dantri.com.vn/kinh-doanh/tiec-giao-thua-gan-5-trieu-dongnguoi-kin-cho-sieu-thi-giam-gia-den-50-20261231095954891.htm",
-     "time": "31/12 10:22"
-    },
-    {
-     "title": "Tết này, người tiêu dùng không lo thiếu trứng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/tet-nay-nguoi-tieu-dung-khong-lo-thieu-trung-100261230185126596.htm",
-     "time": "30/12 19:06"
-    },
-    {
-     "title": "'Hàng Việt phải có giá phù hợp túi tiền người tiêu dùng'",
-     "source": "VnExpress",
-     "url": "https://vnexpress.net/hang-viet-phai-co-gia-phu-hop-tui-tien-nguoi-tieu-dung-5161937.html",
-     "time": "30/12 17:37"
-    },
-    {
-     "title": "Điện máy Xanh hợp tác với 5 hãng laptop, tăng trải nghiệm mua sắm",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/dien-may-xanh-hop-tac-voi-5-hang-laptop-tang-trai-nghiem-mua-sam-100261230161750144.htm",
-     "time": "30/12 16:26"
-    },
-    {
-     "title": "Xe máy điện tăng tốc, cuộc đua tài chính tiêu dùng thêm sôi động",
+     "title": "Nghịch lý ngành cà phê Việt: Nắm nguồn cung lớn nhưng chưa nắm quyền định giá",
      "source": "CafeF",
-     "url": "https://cafef.vn/xe-may-dien-tang-toc-cuoc-dua-tai-chinh-tieu-dung-them-soi-dong-188261230125302008.chn",
-     "time": "30/12 13:30"
+     "url": "https://cafef.vn/nghich-ly-nganh-ca-phe-viet-nam-nguon-cung-lon-nhung-chua-nam-quyen-dinh-gia-188261231101249432.chn",
+     "time": "31/12 10:12"
     },
     {
-     "title": "Thuế VAT sắp quay lại 10%, người tiêu dùng tranh thủ mua hàng giá rẻ",
-     "source": "CafeF",
-     "url": "https://cafef.vn/thue-vat-sap-quay-lai-10-nguoi-tieu-dung-tranh-thu-mua-hang-gia-re-18826123011243198.chn",
-     "time": "30/12 12:36"
+     "title": "Giá cà phê không ai đoán được, Robusta Việt dựa vào đâu để đứng vững?",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/gia-ca-phe-khong-ai-doan-duoc-robusta-viet-dua-vao-dau-de-dung-vung-100261230162719997.htm",
+     "time": "31/12 08:00"
+    },
+    {
+     "title": "Trái cây độc lạ xuân Đinh Mùi có gì mới?",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/trai-cay-doc-la-xuan-dinh-mui-co-gi-moi-185261230194252328.htm",
+     "time": "31/12 06:00"
+    },
+    {
+     "title": "Sẽ tăng cường hậu kiểm thức ăn thủy sản, sản phẩm xử lý môi trường",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/se-tang-cuong-hau-kiem-thuc-an-thuy-san-san-pham-xu-ly-moi-truong-100261230180642808.htm",
+     "time": "30/12 19:58"
+    },
+    {
+     "title": "An Giang hướng đến lấy thủy sản làm động lực phát triển bù đắp cho lúa",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/an-giang-huong-den-lay-thuy-san-lam-dong-luc-phat-trien-bu-dap-cho-lua-100261230175708969.htm",
+     "time": "30/12 18:42"
+    },
+    {
+     "title": "Xuất khẩu cà phê Gia Lai đạt gần 1,5 tỉ USD, dù giá giảm",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/xuat-khau-ca-phe-gia-lai-dat-gan-15-ti-usd-du-gia-giam-100261230172628206.htm",
+     "time": "30/12 17:53"
+    },
+    {
+     "title": "Vinamilk tính sản xuất cà phê trước thềm chuyển giao lãnh đạo",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/vinamilk-tinh-san-xuat-ca-phe-truoc-them-chuyen-giao-lanh-dao-20261230150613467.htm",
+     "time": "30/12 17:18"
+    },
+    {
+     "title": "Phải ghi nhật ký sản xuất thế nào để truy xuất nguồn gốc nông sản?",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/phai-ghi-nhat-ky-san-xuat-the-nao-de-truy-xuat-nguon-goc-nong-san-20261230140507655.htm",
+     "time": "30/12 14:32"
     }
    ]
   }
@@ -1064,13 +1016,13 @@
    "2026-12-31T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 73,
-   "Dân trí": 26,
-   "Tuổi Trẻ": 21,
+   "CafeF": 69,
+   "Dân trí": 24,
    "VnEconomy": 20,
+   "Tuổi Trẻ": 17,
    "VnExpress": 12,
    "Thanh Niên": 9,
-   "VietnamNet": 8,
+   "VietnamNet": 7,
    "Vietstock": 6
   },
   "failed": []
