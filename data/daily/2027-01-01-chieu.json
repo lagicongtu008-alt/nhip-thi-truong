@@ -1,0 +1,141 @@
+{
+ "key": "2027-01-01-chieu",
+ "label": "Chiều 1/1/2027 (thứ Sáu)",
+ "date": "2027-01-01",
+ "session": "chieu",
+ "updatedAt": "2027-01-01T00:29:17+07:00",
+ "mode": "rss",
+ "banking": {
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/01 – 00:29 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn",
+    "time": "01/01 00:01"
+   }
+  ]
+ },
+ "securities": {
+  "summary": "Có 3 bài về chứng khoán từ 1 nguồn (00:00 01/01 – 00:29 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "metrics": [],
+  "news": [
+   {
+    "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn"
+   },
+   {
+    "title": "\"Đại gia\" phố núi bị phạt tiền",
+    "impact": "tieu-cuc",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dai-gia-pho-nui-bi-phat-tien-188261231225745322.chn"
+   },
+   {
+    "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn",
+    "time": "01/01 00:06"
+   },
+   {
+    "title": "\"Đại gia\" phố núi bị phạt tiền",
+    "source": "CafeF",
+    "url": "https://cafef.vn/dai-gia-pho-nui-bi-phat-tien-188261231225745322.chn",
+    "time": "01/01 00:01"
+   },
+   {
+    "title": "Gần 13.000 tỷ đồng của nhà đầu tư ngoại vừa đổ vào một cổ phiếu ngân hàng Việt Nam",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn",
+    "time": "01/01 00:01"
+   }
+  ]
+ },
+ "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
+ "sectors": [
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/dai-gia-tran-kim-chung-muon-dua-ai-ra-dong-ruong-mien-tay-vua-khoi-cong-to-hop-2109-ty-dong-dat-muc-tieu-quy-tu-5000-ky-su-18826123114581237.chn",
+   "articles": [
+    {
+     "title": "Đại gia Trần Kim Chung muốn đưa AI ra đồng ruộng miền Tây, vừa khởi công tổ hợp 2.109 tỷ đồng, đặt mục tiêu quy tụ 5.000 kỹ sư",
+     "source": "CafeF",
+     "url": "https://cafef.vn/dai-gia-tran-kim-chung-muon-dua-ai-ra-dong-ruong-mien-tay-vua-khoi-cong-to-hop-2109-ty-dong-dat-muc-tieu-quy-tu-5000-ky-su-18826123114581237.chn",
+     "time": "01/01 00:01"
+    }
+   ]
+  },
+  {
+   "name": "Năng lượng – điện",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
+   "source": "CafeF",
+   "url": "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn",
+   "articles": [
+    {
+     "title": "Công ty của tỷ phú Phạm Nhật Vượng trúng 3 dự án điện gió hơn 10.500 tỷ đồng, hé lộ giá điện trúng thầu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn",
+     "time": "01/01 00:02"
+    }
+   ]
+  },
+  {
+   "name": "Bất động sản",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Công nghệ – viễn thông",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  },
+  {
+   "name": "Vàng – trang sức",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "Chưa có bài trong khung giờ này.",
+   "articles": []
+  }
+ ],
+ "rss": {
+  "window": [
+   "2027-01-01T00:00:00+07:00",
+   "2027-01-01T00:29:17+07:00"
+  ],
+  "sources": {
+   "CafeF": 5
+  },
+  "failed": [
+   "VnEconomy https://vneconomy.vn/chung-khoan.rss",
+   "VnEconomy https://vneconomy.vn/tai-chinh.rss"
+  ]
+ }
+}
