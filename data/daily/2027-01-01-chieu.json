@@ -3,10 +3,10 @@
  "label": "Chiều 1/1/2027 (thứ Sáu)",
  "date": "2027-01-01",
  "session": "chieu",
- "updatedAt": "2027-01-01T00:29:17+07:00",
+ "updatedAt": "2027-01-01T01:43:38+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/01 – 00:29 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 1 bài về ngân hàng – tiền tệ từ 1 nguồn (00:00 01/01 – 01:43 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -26,7 +26,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 3 bài về chứng khoán từ 1 nguồn (00:00 01/01 – 00:29 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 3 bài về chứng khoán từ 1 nguồn (00:00 01/01 – 01:43 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -72,6 +72,50 @@
  "sectorsSummary": "Tự động chọn 5 ngành có nhiều bài nhất trong nguồn RSS; chưa đánh giá biến động giá.",
  "sectors": [
   {
+   "name": "Dầu khí – xăng dầu",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/petrolimex-pv-oil-saigonpetro-tang-gan-1900-dong-lit-xang-e10ron95-iii-tu-0h00-ngay-1-1-2027-100261231170255142.htm",
+   "articles": [
+    {
+     "title": "Petrolimex, PV Oil, SaigonPetro tăng gần 1.900 đồng/lít xăng E10RON95-III từ 0h00 ngày 1-1-2027",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/petrolimex-pv-oil-saigonpetro-tang-gan-1900-dong-lit-xang-e10ron95-iii-tu-0h00-ngay-1-1-2027-100261231170255142.htm",
+     "time": "01/01 00:22"
+    },
+    {
+     "title": "Tăng gần 2.000 đồng từ 0h ngày 1/1, giá xăng E10 lên gần 21.000 đồng/lít",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/tang-gan-2000-dong-tu-0h-ngay-11-gia-xang-e10-len-gan-21000-donglit-20261231205553898.htm",
+     "time": "01/01 00:05"
+    }
+   ]
+  },
+  {
+   "name": "Năng lượng – điện",
+   "status": "soi-noi",
+   "heat": 1,
+   "reason": "2 bài trong khung giờ, từ 2 nguồn.",
+   "source": "Dân trí",
+   "url": "https://dantri.com.vn/kinh-doanh/kinh-te-trung-quoc-nam-qua-robot-no-ro-dien-mat-troi-sa-mac-la-diem-nhan-20270101001514657.htm",
+   "articles": [
+    {
+     "title": "Kinh tế Trung Quốc năm qua: Robot nở rộ, điện mặt trời sa mạc là điểm nhấn",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/kinh-te-trung-quoc-nam-qua-robot-no-ro-dien-mat-troi-sa-mac-la-diem-nhan-20270101001514657.htm",
+     "time": "01/01 00:15"
+    },
+    {
+     "title": "Công ty của tỷ phú Phạm Nhật Vượng trúng 3 dự án điện gió hơn 10.500 tỷ đồng, hé lộ giá điện trúng thầu",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn",
+     "time": "01/01 00:02"
+    }
+   ]
+  },
+  {
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 1,
@@ -88,22 +132,6 @@
    ]
   },
   {
-   "name": "Năng lượng – điện",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "1 bài trong khung giờ, từ 1 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn",
-   "articles": [
-    {
-     "title": "Công ty của tỷ phú Phạm Nhật Vượng trúng 3 dự án điện gió hơn 10.500 tỷ đồng, hé lộ giá điện trúng thầu",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn",
-     "time": "01/01 00:02"
-    }
-   ]
-  },
-  {
    "name": "Bất động sản",
    "status": "soi-noi",
    "heat": 1,
@@ -116,25 +144,19 @@
    "heat": 1,
    "reason": "Chưa có bài trong khung giờ này.",
    "articles": []
-  },
-  {
-   "name": "Vàng – trang sức",
-   "status": "soi-noi",
-   "heat": 1,
-   "reason": "Chưa có bài trong khung giờ này.",
-   "articles": []
   }
  ],
  "rss": {
   "window": [
    "2027-01-01T00:00:00+07:00",
-   "2027-01-01T00:29:17+07:00"
+   "2027-01-01T01:43:38+07:00"
   ],
   "sources": {
-   "CafeF": 5
+   "CafeF": 5,
+   "Dân trí": 2,
+   "Tuổi Trẻ": 1
   },
   "failed": [
-   "VnEconomy https://vneconomy.vn/chung-khoan.rss",
    "VnEconomy https://vneconomy.vn/tai-chinh.rss"
   ]
  }
