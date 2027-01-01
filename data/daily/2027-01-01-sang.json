@@ -3,10 +3,10 @@
  "label": "Sáng 1/1/2027 (thứ Sáu)",
  "date": "2027-01-01",
  "session": "sang",
- "updatedAt": "2027-01-01T11:01:28+07:00",
+ "updatedAt": "2027-01-01T15:18:06+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 29 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 31/12 – 11:01 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 31 bài về ngân hàng – tiền tệ từ 7 nguồn (12:00 31/12 – 12:00 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -28,19 +28,31 @@
     "url": "https://cafef.vn/nhung-su-kien-diem-nhan-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn"
    },
    {
+    "title": "Dự báo lợi nhuận năm 2026 của 10 ngân hàng",
+    "impact": "trung-tinh",
+    "source": "CafeF",
+    "url": "https://cafef.vn/du-bao-loi-nhuan-nam-2026-cua-10-ngan-hang-188270101111341433.chn"
+   },
+   {
     "title": "Từ năm 2027, thay đổi tiêu chí xác định ngân hàng quy mô lớn",
     "impact": "trung-tinh",
     "source": "VietnamNet",
     "url": "https://vietnamnet.vn/tu-nam-2027-thay-doi-tieu-chi-xac-dinh-ngan-hang-quy-mo-lon-2590424.html"
-   },
-   {
-    "title": "Tết này, tài khoản ngân hàng nghi vấn lừa đảo sẽ bị ngừng giao dịch online",
-    "impact": "trung-tinh",
-    "source": "Dân trí",
-    "url": "https://dantri.com.vn/kinh-doanh/tet-nay-tai-khoan-ngan-hang-nghi-van-lua-dao-se-bi-ngung-giao-dich-online-20261231163450985.htm"
    }
   ],
   "articles": [
+   {
+    "title": "Dự báo lợi nhuận năm 2026 của 10 ngân hàng",
+    "source": "CafeF",
+    "url": "https://cafef.vn/du-bao-loi-nhuan-nam-2026-cua-10-ngan-hang-188270101111341433.chn",
+    "time": "01/01 11:13"
+   },
+   {
+    "title": "Dẫn vốn cho nền kinh tế: Từ mở rộng sang nâng chất lượng",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2027/01/dan-von-cho-nen-kinh-te-tu-mo-rong-sang-nang-chat-luong-761-1529851.htm",
+    "time": "01/01 11:02"
+   },
    {
     "title": "Một số loại phí ngân hàng thay đổi từ ngày 1.1.2027",
     "source": "Thanh Niên",
@@ -218,7 +230,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 44 bài về chứng khoán từ 8 nguồn (12:00 31/12 – 11:01 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 47 bài về chứng khoán từ 8 nguồn (12:00 31/12 – 12:00 01/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -253,6 +265,24 @@
    }
   ],
   "articles": [
+   {
+    "title": "So găng các kênh đầu tư 2026: Vàng, bạc, chứng khoán cùng giảm, kênh nào 'lên ngôi'?",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/so-gang-cac-kenh-dau-tu-2026-vang-bac-chung-khoan-cung-giam-kenh-nao-len-ngoi-100270101101946229.htm",
+    "time": "01/01 11:30"
+   },
+   {
+    "title": "Dẫn vốn cho nền kinh tế: Từ mở rộng sang nâng chất lượng",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2027/01/dan-von-cho-nen-kinh-te-tu-mo-rong-sang-nang-chat-luong-761-1529851.htm",
+    "time": "01/01 11:02"
+   },
+   {
+    "title": "10 cổ phiếu tăng mạnh nhất năm 2026",
+    "source": "Vietstock",
+    "url": "http://vietstock.vn/2027/01/10-co-phieu-tang-manh-nhat-nam-2026-830-1528127.htm",
+    "time": "01/01 11:02"
+   },
    {
     "title": "Giá vàng và USD đồng loạt tăng mạnh trong phiên cuối năm 2026",
     "source": "VnEconomy",
@@ -525,10 +555,40 @@
    "name": "Xây dựng – hạ tầng",
    "status": "soi-noi",
    "heat": 5,
-   "reason": "20 bài trong khung giờ, từ 3 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/dong-nai-phat-trien-khu-kinh-te-san-bay-long-thanh-la-hat-nhan-188270101072913226.chn",
+   "reason": "20 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/nghe-an-khoi-cong-2-du-an-khu-cong-nghiep-do-thi-hon-8500-ti-dong-100270101112047447.htm",
    "articles": [
+    {
+     "title": "Nghệ An khởi công 2 dự án khu công nghiệp, đô thị hơn 8.500 tỉ đồng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nghe-an-khoi-cong-2-du-an-khu-cong-nghiep-do-thi-hon-8500-ti-dong-100270101112047447.htm",
+     "time": "01/01 12:07"
+    },
+    {
+     "title": "Ít ai biết, đứng sau thi công mái che nặng 40.000 tấn của sân vận động lớn nhất thế giới là doanh nghiệp Việt từng góp mặt ở 2 sân vận động phục vụ World Cup 2022",
+     "source": "CafeF",
+     "url": "https://cafef.vn/it-ai-biet-dung-sau-thi-cong-mai-che-nang-40000-tan-cua-san-van-dong-lon-nhat-the-gioi-la-doanh-nghiep-viet-tung-gop-mat-o-2-san-van-dong-phuc-vu-world-cup-2022-188270101083726726.chn",
+     "time": "01/01 12:02"
+    },
+    {
+     "title": "Kết nối giao thông thúc đẩy tăng trưởng vùng",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ket-noi-giao-thong-thuc-day-tang-truong-vung-188270101081733779.chn",
+     "time": "01/01 11:56"
+    },
+    {
+     "title": "Cao tốc La Sơn - Hòa Liên áp dụng tốc độ tối đa 60km/h, cấm một số loại xe",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/cao-toc-la-son-hoa-lien-ap-dung-toc-do-toi-da-60km-h-cam-mot-so-loai-xe-10027010110593766.htm",
+     "time": "01/01 11:23"
+    },
+    {
+     "title": "Sân bay Phú Quốc đón chuyến bay quốc tế đầu tiên của năm 2027",
+     "source": "VnExpress",
+     "url": "https://vnexpress.net/san-bay-phu-quoc-don-chuyen-bay-quoc-te-dau-tien-cua-nam-2027-5162576.html",
+     "time": "01/01 11:00"
+    },
     {
      "title": "Đồng Nai phát triển khu kinh tế, sân bay Long Thành là hạt nhân",
      "source": "CafeF",
@@ -618,36 +678,6 @@
      "source": "CafeF",
      "url": "https://cafef.vn/thong-tin-moi-ve-cay-cau-day-vang-thay-the-cong-trinh-da-khai-thac-gan-1-the-ky-vua-thong-xe-ky-thuat-vai-ngay-truoc-188261231152942042.chn",
      "time": "31/12 16:26"
-    },
-    {
-     "title": "Cao tốc Đồng Đăng - Trà Lĩnh còn 3 điểm sạt lở, yêu cầu xử lý trước 12/1",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cao-toc-dong-dang-tra-linh-con-3-diem-sat-lo-yeu-cau-xu-ly-truoc-12-1-188261231144919728.chn",
-     "time": "31/12 15:49"
-    },
-    {
-     "title": "Hà Nội: Cho phép ô tô đi vào làn dừng khẩn cấp Vành đai 3 trên cao đến 21h hôm nay",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-cho-phep-o-to-di-vao-lan-dung-khan-cap-vanh-dai-3-tren-cao-den-21h-hom-nay-188261231143402744.chn",
-     "time": "31/12 15:33"
-    },
-    {
-     "title": "Hai sân bay lớn nhất nước tăng tốc chuẩn bị đón cao điểm Tết 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/hai-san-bay-lon-nhat-nuoc-tang-toc-chuan-bi-don-cao-diem-tet-2027-18826123114071339.chn",
-     "time": "31/12 15:00"
-    },
-    {
-     "title": "Một năm Sun Group tiếp quản sân bay Phú Quốc: Vừa lập kỷ lục 8,09 triệu lượt khách, vừa tăng tốc mở rộng hạ tầng đón APEC 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/mot-nam-sun-group-tiep-quan-san-bay-phu-quoc-vua-lap-ky-luc-809-trieu-luot-khach-vua-tang-toc-mo-rong-ha-tang-don-apec-2027-188261231143314625.chn",
-     "time": "31/12 14:33"
-    },
-    {
-     "title": "CSGT Hà Nội phân luồng xe đi vào làn khẩn cấp vành đai 3 trên cao",
-     "source": "CafeF",
-     "url": "https://cafef.vn/csgt-ha-noi-phan-luong-xe-di-vao-lan-khan-cap-vanh-dai-3-tren-cao-188261231135649909.chn",
-     "time": "31/12 14:28"
     }
    ]
   },
@@ -787,8 +817,14 @@
    "heat": 5,
    "reason": "15 bài trong khung giờ, từ 3 nguồn.",
    "source": "CafeF",
-   "url": "https://cafef.vn/tphcm-quy-dinh-moi-ve-gia-han-so-huu-nha-o-cho-nguoi-nuoc-ngoai-188270101092250729.chn",
+   "url": "https://cafef.vn/cong-ty-det-may-69-nam-tuoi-chinh-thuc-doi-ten-thanh-doanh-nghiep-bat-dong-san-von-dieu-le-tang-gap-11-lan-188270101115926914.chn",
    "articles": [
+    {
+     "title": "Công ty dệt may 69 năm tuổi chính thức đổi tên thành doanh nghiệp bất động sản, vốn điều lệ tăng gấp 11 lần",
+     "source": "CafeF",
+     "url": "https://cafef.vn/cong-ty-det-may-69-nam-tuoi-chinh-thuc-doi-ten-thanh-doanh-nghiep-bat-dong-san-von-dieu-le-tang-gap-11-lan-188270101115926914.chn",
+     "time": "01/01 11:59"
+    },
     {
      "title": "TPHCM quy định mới về gia hạn sở hữu nhà ở cho người nước ngoài",
      "source": "CafeF",
@@ -868,12 +904,6 @@
      "time": "31/12 14:39"
     },
     {
-     "title": "Cam Ranh liên tục đón tàu biển quốc tế, bất động sản biển CaraWorld mở rộng dư địa",
-     "source": "CafeF",
-     "url": "https://cafef.vn/cam-ranh-lien-tuc-don-tau-bien-quoc-te-bat-dong-san-bien-caraworld-mo-rong-du-dia-188261231112855207.chn",
-     "time": "31/12 13:30"
-    },
-    {
      "title": "Bổ nhiệm CEO mới tại công ty bất động sản quy mô vốn 44 tỷ đồng",
      "source": "CafeF",
      "url": "https://cafef.vn/con-trai-ca-ty-phu-pham-nhat-vuong-lam-ceo-tai-mot-cong-ty-bat-dong-san-44-ty-dong-188261231122248157.chn",
@@ -885,7 +915,7 @@
    "name": "Vàng – trang sức",
    "status": "soi-noi",
    "heat": 4,
-   "reason": "12 bài trong khung giờ, từ 6 nguồn.",
+   "reason": "11 bài trong khung giờ, từ 6 nguồn.",
    "source": "VnEconomy",
    "url": "https://vneconomy.vn/gia-vang-va-usd-dong-loat-tang-manh-trong-phien-cuoi-nam-2026.htm",
    "articles": [
@@ -900,12 +930,6 @@
      "source": "Thanh Niên",
      "url": "https://thanhnien.vn/gia-vang-hom-nay-112027-dung-yen-trong-ngay-dau-nam-moi-185270101085748147.htm",
      "time": "01/01 09:05"
-    },
-    {
-     "title": "Giá vàng miếng, vàng nhẫn 9999 sáng ngày 1/1 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải",
-     "source": "CafeF",
-     "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-9999-sang-ngay-1-1-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-188270101072702202.chn",
-     "time": "01/01 07:26"
     },
     {
      "title": "Giá vàng hôm nay 1/1: Bật tăng vùn vụt ngày đầu năm mới",
@@ -975,7 +999,7 @@
      "title": "Việt Nam phát hiện hơn 2.600 báu vật trên mảnh ruộng của người dân, chuyên gia cùng công nghệ cao lập tức vào cuộc",
      "source": "CafeF",
      "url": "https://cafef.vn/viet-nam-phat-hien-hon-2600-bau-vat-tren-manh-ruong-cua-nguoi-dan-chuyen-gia-cung-cong-nghe-cao-lap-tuc-vao-cuoc-188270101104941743.chn",
-     "time": "01/01 10:52"
+     "time": "01/01 11:45"
     },
     {
      "title": "5 câu chuyện định hình thị trường thế giới 2026: Chip AI đảo chiều, IPO kỷ lục và bitcoin lao dốc",
@@ -1019,17 +1043,17 @@
  "rss": {
   "window": [
    "2026-12-31T12:00:00+07:00",
-   "2027-01-01T11:01:28+07:00"
+   "2027-01-01T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 70,
+   "CafeF": 72,
+   "Tuổi Trẻ": 18,
    "Dân trí": 16,
    "Thanh Niên": 15,
-   "Tuổi Trẻ": 15,
    "VietnamNet": 13,
+   "Vietstock": 12,
    "VnEconomy": 12,
-   "Vietstock": 10,
-   "VnExpress": 10
+   "VnExpress": 12
   },
   "failed": []
  }
