@@ -3,7 +3,7 @@
  "label": "Sáng 2/1/2027 (thứ Bảy)",
  "date": "2027-01-02",
  "session": "sang",
- "updatedAt": "2027-01-02T14:44:35+07:00",
+ "updatedAt": "2027-01-02T17:38:04+07:00",
  "mode": "rss",
  "banking": {
   "summary": "Có 23 bài về ngân hàng – tiền tệ từ 4 nguồn (12:00 01/01 – 12:00 02/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
@@ -90,9 +90,9 @@
     "time": "02/01 06:52"
    },
    {
-    "title": "Các ngân hàng có hơn 542.000 tỷ lợi nhuận tích lũy: Vietcombank, VietinBank và BIDV chiếm gần một nửa",
+    "title": "Các ngân hàng có 542.000 tỷ lợi nhuận tích lũy: Vietcombank, VietinBank và BIDV chiếm gần một nửa",
     "source": "CafeF",
-    "url": "https://cafef.vn/cac-ngan-hang-co-hon-542000-ty-loi-nhuan-tich-luy-vietcombank-vietinbank-va-bidv-chiem-gan-mot-nua-18827010122522219.chn",
+    "url": "https://cafef.vn/cac-ngan-hang-co-542000-ty-loi-nhuan-tich-luy-vietcombank-vietinbank-va-bidv-chiem-gan-mot-nua-18827010122522219.chn",
     "time": "02/01 06:49"
    },
    {
@@ -629,6 +629,8 @@
    "Vietstock": 2,
    "VnExpress": 1
   },
-  "failed": []
+  "failed": [
+   "VnEconomy https://vneconomy.vn/tai-chinh.rss"
+  ]
  }
 }
