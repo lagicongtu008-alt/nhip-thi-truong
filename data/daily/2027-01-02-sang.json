@@ -3,10 +3,10 @@
  "label": "Sáng 2/1/2027 (thứ Bảy)",
  "date": "2027-01-02",
  "session": "sang",
- "updatedAt": "2027-01-02T10:41:28+07:00",
+ "updatedAt": "2027-01-02T14:44:35+07:00",
  "mode": "rss",
  "banking": {
-  "summary": "Có 20 bài về ngân hàng – tiền tệ từ 4 nguồn (12:00 01/01 – 10:41 02/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 23 bài về ngân hàng – tiền tệ từ 4 nguồn (12:00 01/01 – 12:00 02/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -41,6 +41,24 @@
    }
   ],
   "articles": [
+   {
+    "title": "Kiến nghị mở rộng gói tín dụng 153.000 tỉ đồng kích cầu nhà ở",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/kien-nghi-mo-rong-goi-tin-dung-153000-ti-dong-kich-cau-nha-o-100270102085707878.htm",
+    "time": "02/01 12:03"
+   },
+   {
+    "title": "Kinh tế năm 2027: Gỡ nút thắt mà không làm gãy đà tăng trưởng",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/kinh-te-nam-2027-go-nut-that-ma-khong-lam-gay-da-tang-truong-10027010121270934.htm",
+    "time": "02/01 10:49"
+   },
+   {
+    "title": "VinaCapital: Định giá thị trường đã rẻ, nhưng vẫn chờ lãi suất giảm",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/vinacapital-dinh-gia-thi-truong-da-re-nhung-van-cho-lai-suat-giam.htm",
+    "time": "02/01 10:42"
+   },
    {
     "title": "Đồng USD đạt mức cao mới, khép lại năm tăng giá mạnh nhất hơn 1 thập kỷ",
     "source": "VnEconomy",
@@ -164,7 +182,7 @@
   ]
  },
  "securities": {
-  "summary": "Có 17 bài về chứng khoán từ 5 nguồn (12:00 01/01 – 10:41 02/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
+  "summary": "Có 19 bài về chứng khoán từ 6 nguồn (12:00 01/01 – 12:00 02/01). Bản tự động từ RSS, chưa có số liệu và nhận định.",
   "metrics": [],
   "news": [
    {
@@ -199,6 +217,18 @@
    }
   ],
   "articles": [
+   {
+    "title": "Gần 156.000 tỷ đồng trái phiếu bất động sản đáo hạn năm 2027, doanh nghiệp đứng trước bài toán tái cơ cấu tài sản",
+    "source": "CafeF",
+    "url": "https://cafef.vn/gan-156000-ty-dong-trai-phieu-bat-dong-san-dao-han-nam-2027-doanh-nghiep-dung-truoc-bai-toan-tai-co-cau-tai-san-188270102113942129.chn",
+    "time": "02/01 11:40"
+   },
+   {
+    "title": "Dự báo lợi nhuận năm 2027 bất ngờ giảm tốc: Ba ngành kỳ vọng dẫn sóng",
+    "source": "VnEconomy",
+    "url": "https://vneconomy.vn/du-bao-loi-nhuan-nam-2027-bat-ngo-giam-toc-ba-nganh-ky-vong-dan-song.htm",
+    "time": "02/01 10:31"
+   },
    {
     "title": "Bỏ hơn nửa tỷ mua vàng, cổ phiếu, nhà đầu tư lãi lỗ ra sao sau một năm?",
     "source": "VietnamNet",
@@ -308,11 +338,35 @@
   {
    "name": "Bất động sản",
    "status": "soi-noi",
-   "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 3 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/giao-gan-1ha-dat-phuong-bo-de-cho-nha-minh-dung-de-lam-du-an-nha-o-188270102085416599.chn",
+   "heat": 4,
+   "reason": "12 bài trong khung giờ, từ 3 nguồn.",
+   "source": "Tuổi Trẻ",
+   "url": "https://tuoitre.vn/kien-nghi-mo-rong-goi-tin-dung-153000-ti-dong-kich-cau-nha-o-100270102085707878.htm",
    "articles": [
+    {
+     "title": "Kiến nghị mở rộng gói tín dụng 153.000 tỉ đồng kích cầu nhà ở",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/kien-nghi-mo-rong-goi-tin-dung-153000-ti-dong-kich-cau-nha-o-100270102085707878.htm",
+     "time": "02/01 12:03"
+    },
+    {
+     "title": "Nhà ở xã hội đang tăng nguồn cung",
+     "source": "CafeF",
+     "url": "https://cafef.vn/nha-o-xa-hoi-dang-tang-nguon-cung-188270102113248758.chn",
+     "time": "02/01 11:59"
+    },
+    {
+     "title": "Lý do Thái Nguyên đưa 10 vị trí phát triển nhà ở xã hội ra khỏi kế hoạch",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ly-do-thai-nguyen-dua-10-vi-tri-phat-trien-nha-o-xa-hoi-ra-khoi-ke-hoach-188270102114220099.chn",
+     "time": "02/01 11:42"
+    },
+    {
+     "title": "Gần 156.000 tỷ đồng trái phiếu bất động sản đáo hạn năm 2027, doanh nghiệp đứng trước bài toán tái cơ cấu tài sản",
+     "source": "CafeF",
+     "url": "https://cafef.vn/gan-156000-ty-dong-trai-phieu-bat-dong-san-dao-han-nam-2027-doanh-nghiep-dung-truoc-bai-toan-tai-co-cau-tai-san-188270102113942129.chn",
+     "time": "02/01 11:40"
+    },
     {
      "title": "Giao gần 1ha đất phường Bồ Đề cho Nhà Minh Dũng để làm dự án nhà ở",
      "source": "CafeF",
@@ -360,6 +414,76 @@
      "source": "CafeF",
      "url": "https://cafef.vn/da-nang-ban-hanh-he-so-dieu-chinh-gia-dat-nam-2027-188270101143914973.chn",
      "time": "01/01 15:11"
+    }
+   ]
+  },
+  {
+   "name": "Xây dựng – hạ tầng",
+   "status": "soi-noi",
+   "heat": 4,
+   "reason": "10 bài trong khung giờ, từ 4 nguồn.",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/bo-xay-dung-ra-soat-toan-dien-cac-du-an-ton-dong-185270102105141823.htm",
+   "articles": [
+    {
+     "title": "Bộ Xây dựng rà soát toàn diện các dự án tồn đọng",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/bo-xay-dung-ra-soat-toan-dien-cac-du-an-ton-dong-185270102105141823.htm",
+     "time": "02/01 11:08"
+    },
+    {
+     "title": "Khách tăng, sân bay vào cao điểm: Hàng không Việt tăng tốc đầu năm 2027",
+     "source": "Dân trí",
+     "url": "https://dantri.com.vn/kinh-doanh/khach-tang-san-bay-vao-cao-diem-hang-khong-viet-tang-toc-dau-nam-2027-20270102101150328.htm",
+     "time": "02/01 10:31"
+    },
+    {
+     "title": "TPHCM dự kiến khởi công 12 dự án vốn hơn 38.600 tỷ đồng đầu năm mới 2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tphcm-du-kien-khoi-cong-12-du-an-von-hon-38600-ty-dong-dau-nam-moi-2027-188270102074908387.chn",
+     "time": "02/01 07:48"
+    },
+    {
+     "title": "Hà Nội: Thi công cầu Trần Hưng Đạo xuyên Tết Dương lịch, quyết tâm bảo đảm tiến độ",
+     "source": "CafeF",
+     "url": "https://cafef.vn/ha-noi-thi-cong-cau-tran-hung-dao-xuyen-tet-duong-lich-quyet-tam-bao-dam-tien-do-188270101155501617.chn",
+     "time": "01/01 17:15"
+    },
+    {
+     "title": "TP.HCM dự kiến khởi công 12 công trình gần 38.700 tỷ đồng chào năm mới 2027",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tphcm-du-kien-khoi-cong-12-cong-trinh-gan-38700-ty-dong-chao-nam-moi-2027-188270101133921154.chn",
+     "time": "01/01 16:00"
+    },
+    {
+     "title": "TPHCM khởi đầu năm mới với 20 công trình, dự án",
+     "source": "CafeF",
+     "url": "https://cafef.vn/tphcm-khoi-dau-nam-moi-voi-20-cong-trinh-du-an-188270101143403469.chn",
+     "time": "01/01 15:29"
+    },
+    {
+     "title": "Hơn 14.000 lượt dân TP.HCM 'chen chân' đi đón giao thừa, metro số 1 lập kỷ lục",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/hon-14-van-dan-tphcm-chen-chan-di-don-giao-thua-metro-so-1-lap-ky-luc-185270101135752099.htm",
+     "time": "01/01 14:05"
+    },
+    {
+     "title": "Từ 1.1.2027, cao tốc Trung Lương - Mỹ Thuận điều chỉnh phí",
+     "source": "Thanh Niên",
+     "url": "https://thanhnien.vn/tu-112027-cao-toc-trung-luong-my-thuan-tang-phi-bao-nhieu-185270101113726381.htm",
+     "time": "01/01 12:47"
+    },
+    {
+     "title": "Nghệ An khởi công 2 dự án khu công nghiệp, đô thị hơn 8.500 tỉ đồng",
+     "source": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nghe-an-khoi-cong-2-du-an-khu-cong-nghiep-do-thi-hon-8500-ti-dong-100270101112047447.htm",
+     "time": "01/01 12:07"
+    },
+    {
+     "title": "Ít ai biết, đứng sau thi công mái che nặng 40.000 tấn của sân vận động lớn nhất thế giới là doanh nghiệp Việt từng góp mặt ở 2 sân vận động phục vụ World Cup 2022",
+     "source": "CafeF",
+     "url": "https://cafef.vn/it-ai-biet-dung-sau-thi-cong-mai-che-nang-40000-tan-cua-san-van-dong-lon-nhat-the-gioi-la-doanh-nghiep-viet-tung-gop-mat-o-2-san-van-dong-phuc-vu-world-cup-2022-188270101083726726.chn",
+     "time": "01/01 12:02"
     }
    ]
   },
@@ -422,71 +546,19 @@
    ]
   },
   {
-   "name": "Xây dựng – hạ tầng",
-   "status": "soi-noi",
-   "heat": 3,
-   "reason": "8 bài trong khung giờ, từ 3 nguồn.",
-   "source": "CafeF",
-   "url": "https://cafef.vn/tphcm-du-kien-khoi-cong-12-du-an-von-hon-38600-ty-dong-dau-nam-moi-2027-188270102074908387.chn",
-   "articles": [
-    {
-     "title": "TPHCM dự kiến khởi công 12 dự án vốn hơn 38.600 tỷ đồng đầu năm mới 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tphcm-du-kien-khoi-cong-12-du-an-von-hon-38600-ty-dong-dau-nam-moi-2027-188270102074908387.chn",
-     "time": "02/01 07:48"
-    },
-    {
-     "title": "Hà Nội: Thi công cầu Trần Hưng Đạo xuyên Tết Dương lịch, quyết tâm bảo đảm tiến độ",
-     "source": "CafeF",
-     "url": "https://cafef.vn/ha-noi-thi-cong-cau-tran-hung-dao-xuyen-tet-duong-lich-quyet-tam-bao-dam-tien-do-188270101155501617.chn",
-     "time": "01/01 17:15"
-    },
-    {
-     "title": "TP.HCM dự kiến khởi công 12 công trình gần 38.700 tỷ đồng chào năm mới 2027",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tphcm-du-kien-khoi-cong-12-cong-trinh-gan-38700-ty-dong-chao-nam-moi-2027-188270101133921154.chn",
-     "time": "01/01 16:00"
-    },
-    {
-     "title": "TPHCM khởi đầu năm mới với 20 công trình, dự án",
-     "source": "CafeF",
-     "url": "https://cafef.vn/tphcm-khoi-dau-nam-moi-voi-20-cong-trinh-du-an-188270101143403469.chn",
-     "time": "01/01 15:29"
-    },
-    {
-     "title": "Hơn 14.000 lượt dân TP.HCM 'chen chân' đi đón giao thừa, metro số 1 lập kỷ lục",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/hon-14-van-dan-tphcm-chen-chan-di-don-giao-thua-metro-so-1-lap-ky-luc-185270101135752099.htm",
-     "time": "01/01 14:05"
-    },
-    {
-     "title": "Từ 1.1.2027, cao tốc Trung Lương - Mỹ Thuận điều chỉnh phí",
-     "source": "Thanh Niên",
-     "url": "https://thanhnien.vn/tu-112027-cao-toc-trung-luong-my-thuan-tang-phi-bao-nhieu-185270101113726381.htm",
-     "time": "01/01 12:47"
-    },
-    {
-     "title": "Nghệ An khởi công 2 dự án khu công nghiệp, đô thị hơn 8.500 tỉ đồng",
-     "source": "Tuổi Trẻ",
-     "url": "https://tuoitre.vn/nghe-an-khoi-cong-2-du-an-khu-cong-nghiep-do-thi-hon-8500-ti-dong-100270101112047447.htm",
-     "time": "01/01 12:07"
-    },
-    {
-     "title": "Ít ai biết, đứng sau thi công mái che nặng 40.000 tấn của sân vận động lớn nhất thế giới là doanh nghiệp Việt từng góp mặt ở 2 sân vận động phục vụ World Cup 2022",
-     "source": "CafeF",
-     "url": "https://cafef.vn/it-ai-biet-dung-sau-thi-cong-mai-che-nang-40000-tan-cua-san-van-dong-lon-nhat-the-gioi-la-doanh-nghiep-viet-tung-gop-mat-o-2-san-van-dong-phuc-vu-world-cup-2022-188270101083726726.chn",
-     "time": "01/01 12:02"
-    }
-   ]
-  },
-  {
    "name": "Dầu khí – xăng dầu",
    "status": "soi-noi",
-   "heat": 2,
-   "reason": "4 bài trong khung giờ, từ 2 nguồn.",
-   "source": "VietnamNet",
-   "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-2-1-the-gioi-tang-dau-23-000-dong-lit-2590707.html",
+   "heat": 3,
+   "reason": "6 bài trong khung giờ, từ 3 nguồn.",
+   "source": "VnEconomy",
+   "url": "https://vneconomy.vn/dau-an-kinh-te-the-gioi-tuan-27122026-212027-hai-dong-thai-thue-quan-cu-tang-manh-cua-gia-dau-vi-tin-ve-iran-nhin-lai-nam-cu-va-du-bao-ve-nam-moi.htm",
    "articles": [
+    {
+     "title": "Dấu ấn kinh tế thế giới tuần 27/12/2026-2/1/2027: Hai động thái thuế quan, cú tăng mạnh của giá dầu vì tin về Iran, nhìn lại năm cũ và dự báo về năm mới",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/dau-an-kinh-te-the-gioi-tuan-27122026-212027-hai-dong-thai-thue-quan-cu-tang-manh-cua-gia-dau-vi-tin-ve-iran-nhin-lai-nam-cu-va-du-bao-ve-nam-moi.htm",
+     "time": "02/01 10:54"
+    },
     {
      "title": "Giá xăng dầu hôm nay 2/1: Thế giới tăng, dầu diesel vượt 23.000 đồng/lít",
      "source": "VietnamNet",
@@ -510,6 +582,12 @@
      "source": "Dân trí",
      "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-xang-tang-hon-2000-donglit-chi-trong-mot-ngay-20270101144708207.htm",
      "time": "01/01 14:56"
+    },
+    {
+     "title": "Thị trường hàng hóa cơ bản 2026: Giá dầu thô và cao su tăng mạnh nhất",
+     "source": "VnEconomy",
+     "url": "https://vneconomy.vn/thi-truong-hang-hoa-co-ban-2026-gia-dau-tho-va-cao-su-tang-manh-nhat.htm",
+     "time": "01/01 12:51"
     }
    ]
   },
@@ -539,20 +617,18 @@
  "rss": {
   "window": [
    "2027-01-01T12:00:00+07:00",
-   "2027-01-02T10:41:28+07:00"
+   "2027-01-02T12:00:00+07:00"
   ],
   "sources": {
-   "CafeF": 35,
-   "Dân trí": 12,
-   "Tuổi Trẻ": 5,
-   "Thanh Niên": 4,
-   "VietnamNet": 3,
+   "CafeF": 39,
+   "Dân trí": 13,
+   "Tuổi Trẻ": 7,
+   "Thanh Niên": 5,
+   "VnEconomy": 5,
+   "VietnamNet": 4,
    "Vietstock": 2,
-   "VnEconomy": 1,
    "VnExpress": 1
   },
-  "failed": [
-   "VnEconomy https://vneconomy.vn/chung-khoan.rss"
-  ]
+  "failed": []
  }
 }
